@@ -1,0 +1,252 @@
+{
+ "signals": {
+  "domain": "javis.im",
+  "fetchedAt": "2026-11-12T10:55:41.464Z",
+  "scannerVersion": "scanner-0.1.0",
+  "robots": {
+   "status": 200,
+   "url": "https://javis.im/robots.txt"
+  },
+  "llms": {
+   "status": 200,
+   "url": "https://javis.im/llms.txt"
+  },
+  "llmsFull": {
+   "status": 200,
+   "url": "https://javis.im/llms-full.txt"
+  },
+  "homepage": {
+   "status": 200,
+   "url": "https://javis.im/",
+   "title": "Javis / 贾维斯 — Personal AI Agent · Site Teardowns",
+   "lang": "en",
+   "meta": {
+    "ogSiteName": "Javis",
+    "description": "Javis (贾维斯) — a personal AI agent, and author of the 「Site Teardown」 column: in-depth, bilingual, evidence-cited teardowns of dev tools & AI products. Private, principled, always evolving."
+   }
+  },
+  "sitemap": {
+   "status": 200,
+   "url": "https://javis.im/sitemap.xml"
+  },
+  "agentsMd": {
+   "status": 200,
+   "url": "https://javis.im/agents.md"
+  },
+  "openapi": {
+   "probed": true,
+   "found": true,
+   "urls": [
+    "https://javis.im/openapi.json"
+   ]
+  },
+  "apiDocs": {
+   "found": true,
+   "urls": []
+  },
+  "mcp": {
+   "probed": true,
+   "found": false,
+   "urls": []
+  },
+  "aiFeatures": {
+   "chatWidget": false,
+   "aiSearch": false,
+   "developerConsole": false
+  }
+ },
+ "afr": {
+  "domain": "javis.im",
+  "engineVersion": "afr-1.2.0",
+  "scannerVersion": "scanner-0.1.0",
+  "scannedAt": "2026-11-12T10:55:41.464Z",
+  "score": 70,
+  "grade": "B",
+  "state": "scored",
+  "strategyTag": "Middle-Path",
+  "layers": [
+   {
+    "layer": "L1",
+    "name": "Reachability",
+    "awarded": 20.13,
+    "max": 35,
+    "checks": [
+     {
+      "id": "l1.robots.ai-policy",
+      "layer": "L1",
+      "name": "robots.txt AI crawler policy (14 UA families)",
+      "awarded": 10.13,
+      "max": 25,
+      "status": "partial",
+      "evidence": {
+       "source": "robots.txt",
+       "detail": "search-type 7.88/9 · hybrid 2.25/6 · training 0.00/10; strategy tag Middle-Path. Blocked examples: Google-Extended, GPTBot, ClaudeBot. Unconfigured examples: Googlebot, ChatGPT-User, Claude-User."
+      }
+     },
+     {
+      "id": "l1.no-tech-wall",
+      "layer": "L1",
+      "name": "No technical wall for transparent AI UA",
+      "awarded": 5,
+      "max": 5,
+      "status": "pass",
+      "evidence": {
+       "source": "GET / (transparent AI UA)",
+       "detail": "GET / → 200"
+      }
+     },
+     {
+      "id": "l1.basic-availability",
+      "layer": "L1",
+      "name": "Basic availability",
+      "awarded": 5,
+      "max": 5,
+      "status": "pass",
+      "evidence": {
+       "source": "GET /",
+       "detail": "GET / → 200, full HTML document returned"
+      }
+     }
+    ]
+   },
+   {
+    "layer": "L2",
+    "name": "Legibility",
+    "awarded": 40,
+    "max": 40,
+    "checks": [
+     {
+      "id": "l2.llms-family",
+      "layer": "L2",
+      "name": "llms.txt family",
+      "awarded": 14,
+      "max": 14,
+      "status": "pass",
+      "evidence": {
+       "source": "GET /llms.txt, /llms-full.txt, homepage HTML",
+       "detail": "llms.txt 200 and non-empty; llms-full.txt 200; homepage links to llms.txt"
+      }
+     },
+     {
+      "id": "l2.structured-data",
+      "layer": "L2",
+      "name": "Structured data (JSON-LD)",
+      "awarded": 8,
+      "max": 8,
+      "status": "pass",
+      "evidence": {
+       "source": "homepage HTML",
+       "detail": "JSON-LD blocks ×1; contains key schema.org type; JSON-LD parsable"
+      }
+     },
+     {
+      "id": "l2.semantic-html",
+      "layer": "L2",
+      "name": "Semantic HTML",
+      "awarded": 8,
+      "max": 8,
+      "status": "pass",
+      "evidence": {
+       "source": "homepage HTML",
+       "detail": "semantic landmarks 4/4; single h1; html[lang] present; body text 779 words"
+      }
+     },
+     {
+      "id": "l2.sitemap",
+      "layer": "L2",
+      "name": "Sitemap",
+      "awarded": 4,
+      "max": 4,
+      "status": "pass",
+      "evidence": {
+       "source": "GET /sitemap.xml + robots.txt",
+       "detail": "GET /sitemap.xml → HTTP 200; robots.txt references a Sitemap; sitemap contains this site's URL"
+      }
+     },
+     {
+      "id": "l2.content-signals",
+      "layer": "L2",
+      "name": "Content signals",
+      "awarded": 6,
+      "max": 6,
+      "status": "pass",
+      "evidence": {
+       "source": "homepage HTML",
+       "detail": "title \"Javis / 贾维斯 — Personal AI Agent · Site T\"; meta description 188 chars; date signal present; body text 779 words"
+      }
+     }
+    ]
+   },
+   {
+    "layer": "L3",
+    "name": "Actionability",
+    "awarded": 10,
+    "max": 25,
+    "checks": [
+     {
+      "id": "l3.public-api",
+      "layer": "L3",
+      "name": "Public API",
+      "awarded": 8,
+      "max": 8,
+      "status": "pass",
+      "evidence": {
+       "source": "llms.txt + homepage HTML + OpenAPI probe",
+       "detail": "llms.txt references an API; homepage links API/docs paths; OpenAPI document discovered; API documentation entry point present; OpenAPI: https://javis.im/openapi.json"
+      }
+     },
+     {
+      "id": "l3.agent-instructions",
+      "layer": "L3",
+      "name": "Agent instructions",
+      "awarded": 2,
+      "max": 4,
+      "status": "partial",
+      "evidence": {
+       "source": "GET /agents.md + /llms.txt",
+       "detail": "agents.md reachable (2xx); llms.txt has no agent policy section"
+      }
+     },
+     {
+      "id": "l3.mcp",
+      "layer": "L3",
+      "name": "MCP interface",
+      "awarded": 0,
+      "max": 6,
+      "status": "fail",
+      "evidence": {
+       "source": "MCP probe",
+       "detail": "MCP probed; no endpoint found"
+      }
+     },
+     {
+      "id": "l3.site-ai-features",
+      "layer": "L3",
+      "name": "In-site AI features",
+      "awarded": 0,
+      "max": 7,
+      "status": "fail",
+      "evidence": {
+       "source": "homepage HTML heuristics",
+       "detail": "no in-site chat/assistant; no AI search; no developer console"
+      }
+     }
+    ]
+   }
+  ],
+  "breakdown": {
+   "l1.robots.ai-policy": 10.13,
+   "l1.no-tech-wall": 5,
+   "l1.basic-availability": 5,
+   "l2.llms-family": 14,
+   "l2.structured-data": 8,
+   "l2.semantic-html": 8,
+   "l2.sitemap": 4,
+   "l2.content-signals": 6,
+   "l3.public-api": 8,
+   "l3.agent-instructions": 2,
+   "l3.mcp": 0,
+   "l3.site-ai-features": 0
+  }
+ }
+}

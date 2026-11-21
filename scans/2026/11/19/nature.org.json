@@ -1,0 +1,255 @@
+{
+  "signals": {
+    "domain": "nature.org",
+    "fetchedAt": "2026-11-19T03:28:00.447Z",
+    "scannerVersion": "scanner-0.1.0",
+    "robots": {
+      "status": 200,
+      "url": "https://www.nature.org/robots.txt"
+    },
+    "llms": {
+      "status": 404,
+      "url": "https://www.nature.org/llms.txt"
+    },
+    "llmsFull": {
+      "status": 404,
+      "url": "https://www.nature.org/llms-full.txt"
+    },
+    "homepage": {
+      "status": 200,
+      "url": "https://www.nature.org/en-us/",
+      "title": "The Nature Conservancy: A World Where People & Nature Thrive",
+      "lang": "en-US",
+      "meta": {
+        "ogSiteName": "The Nature Conservancy",
+        "description": "We’re working around the world to protect the lands and waters on which all life depends and fight climate change. Join us.",
+        "keywords": "The Nature Conservancy, Climate Change, Protect Land and Water, Provide Food and Water Sustainably, Healthy Cities, Conservation, Science, Scientists, agriculture anthropology aquaculture aquatic ecology agricultural conservation avian ecology behavior economics bioacoustics biodiversity conservation biological oceanography boreal forest carbon carbon cycling cities climate climate change climate change adaptation climate change mitigation coastal ecology coastal and marine conservation coastal habitat restoration coastal resource management coastal restoration coastal risk coastal risk and resilience community conservation community ecology community engagement community planning conservation biology conservation finance conservation for cities conservation partnerships conservation planning conservation policy conservation science conservation strategies development coral reefs coral reef ecology coral reef health decision science development by design disaster risk reduction ecological economics economics ecosystems ecosystem carbon flux ecosystem services energy energy siting and migration environmental economics environmental policy equity estuarine and watershed restoration finance fire ecology fisheries fisheries management forest ecology forest monitoring forestry forests food security freshwater and marine science freshwater conservation freshwater ecology habitat restoration human behavior human well being hydropower geographic information systems GHG emissions /removals great lakes great lakes water quality grassland songbird ecology indigenous peoples infrastructure invasive species management investing interdisciplinary ecology landscape and watershed spatial planning landscape ecology land use change land use planning lead scientists local communities marine conservation marine ecology marine policy marine protected areas marine spatial planning migratory species conservation mitigation planning monitoring natural climate solutions natural resource management nonparametric statistics ocean acidification optimal monitoring oyster reef restoration pacific islands plant phenology policy population genetics population modelling prairie butterfly ecology private lands conservation public health public land use rare species REDD+ remote sensing restoration ecology return on investment rivers science synthesis and meta-analysis social monitoring socioeconomics soil soil science songbird conservation source water protection spatial ecology spatial planning spatial statistics species distribution modeling sustainable agriculture sustainable cities sustainable development sustainable forest management sustainability terrestrial ecology urban sustainability valuing nature's benefits water funds water markets water security water use welfare economics wetland restoration wildlife ecology wildlife management"
+      }
+    },
+    "sitemap": {
+      "status": 200,
+      "url": "https://www.nature.org/sitemap-index.xml"
+    },
+    "agentsMd": {
+      "status": 404,
+      "url": "https://www.nature.org/agents.md"
+    },
+    "openapi": {
+      "probed": true,
+      "found": false,
+      "urls": []
+    },
+    "apiDocs": {
+      "found": false,
+      "urls": []
+    },
+    "mcp": {
+      "probed": true,
+      "found": false,
+      "urls": []
+    },
+    "aiTxt": {
+      "status": 404,
+      "url": "https://www.nature.org/ai.txt"
+    },
+    "aiFeatures": {
+      "chatWidget": false,
+      "aiSearch": false,
+      "developerConsole": false
+    }
+  },
+  "afr": {
+    "domain": "nature.org",
+    "engineVersion": "afr-1.3.0",
+    "scannerVersion": "scanner-0.1.0",
+    "scannedAt": "2026-11-19T03:28:00.447Z",
+    "score": 40,
+    "grade": "D",
+    "state": "scored",
+    "strategyTag": "Unconfigured",
+    "layers": [
+      {
+        "layer": "L1",
+        "name": "Reachability",
+        "awarded": 22.5,
+        "max": 35,
+        "checks": [
+          {
+            "id": "l1.robots.ai-policy",
+            "layer": "L1",
+            "name": "robots.txt AI crawler policy (14 UA families)",
+            "awarded": 12.5,
+            "max": 25,
+            "status": "partial",
+            "evidence": {
+              "source": "robots.txt",
+              "detail": "search-type 4.50/9 · hybrid 3.00/6 · training 5.00/10; strategy tag Unconfigured. Unconfigured examples: OAI-SearchBot, Claude-SearchBot, PerplexityBot."
+            }
+          },
+          {
+            "id": "l1.no-tech-wall",
+            "layer": "L1",
+            "name": "No technical wall for transparent AI UA",
+            "awarded": 5,
+            "max": 5,
+            "status": "pass",
+            "evidence": {
+              "source": "GET / (transparent AI UA)",
+              "detail": "GET / → 200"
+            }
+          },
+          {
+            "id": "l1.basic-availability",
+            "layer": "L1",
+            "name": "Basic availability",
+            "awarded": 5,
+            "max": 5,
+            "status": "pass",
+            "evidence": {
+              "source": "GET /",
+              "detail": "GET / → 200, full HTML document returned"
+            }
+          }
+        ]
+      },
+      {
+        "layer": "L2",
+        "name": "Legibility",
+        "awarded": 17,
+        "max": 40,
+        "checks": [
+          {
+            "id": "l2.llms-family",
+            "layer": "L2",
+            "name": "llms.txt family",
+            "awarded": 0,
+            "max": 14,
+            "status": "fail",
+            "evidence": {
+              "source": "GET /llms.txt, /llms-full.txt, homepage HTML",
+              "detail": "GET /llms.txt → HTTP 404; GET /llms-full.txt → HTTP 404; homepage has no llms.txt link"
+            }
+          },
+          {
+            "id": "l2.structured-data",
+            "layer": "L2",
+            "name": "Structured data (JSON-LD)",
+            "awarded": 0,
+            "max": 8,
+            "status": "fail",
+            "evidence": {
+              "source": "homepage HTML",
+              "detail": "no JSON-LD blocks"
+            }
+          },
+          {
+            "id": "l2.semantic-html",
+            "layer": "L2",
+            "name": "Semantic HTML",
+            "awarded": 8,
+            "max": 8,
+            "status": "pass",
+            "evidence": {
+              "source": "homepage HTML",
+              "detail": "semantic landmarks 4/4; single h1; html[lang] present; body text 1379 words"
+            }
+          },
+          {
+            "id": "l2.sitemap",
+            "layer": "L2",
+            "name": "Sitemap",
+            "awarded": 4,
+            "max": 4,
+            "status": "pass",
+            "evidence": {
+              "source": "GET /sitemap.xml + robots.txt",
+              "detail": "GET /sitemap.xml → HTTP 200; robots.txt references a Sitemap; sitemap contains this site's URL"
+            }
+          },
+          {
+            "id": "l2.content-signals",
+            "layer": "L2",
+            "name": "Content signals",
+            "awarded": 5,
+            "max": 6,
+            "status": "partial",
+            "evidence": {
+              "source": "homepage HTML",
+              "detail": "title \"The Nature Conservancy: A World Where Pe\"; meta description 123 chars; no date signal; body text 1379 words"
+            }
+          }
+        ]
+      },
+      {
+        "layer": "L3",
+        "name": "Actionability",
+        "awarded": 0,
+        "max": 25,
+        "checks": [
+          {
+            "id": "l3.public-api",
+            "layer": "L3",
+            "name": "Public API",
+            "awarded": 0,
+            "max": 8,
+            "status": "fail",
+            "evidence": {
+              "source": "llms.txt + homepage HTML + OpenAPI probe",
+              "detail": "no public-API evidence; no API documentation entry point; OpenAPI not found"
+            }
+          },
+          {
+            "id": "l3.agent-instructions",
+            "layer": "L3",
+            "name": "Agent instructions",
+            "awarded": 0,
+            "max": 4,
+            "status": "fail",
+            "evidence": {
+              "source": "GET /agents.md + /llms.txt",
+              "detail": "agents.md HTTP 404; llms.txt HTTP 404"
+            }
+          },
+          {
+            "id": "l3.mcp",
+            "layer": "L3",
+            "name": "MCP interface",
+            "awarded": 0,
+            "max": 6,
+            "status": "fail",
+            "evidence": {
+              "source": "MCP probe",
+              "detail": "MCP probed; no endpoint found"
+            }
+          },
+          {
+            "id": "l3.site-ai-features",
+            "layer": "L3",
+            "name": "In-site AI features",
+            "awarded": 0,
+            "max": 7,
+            "status": "fail",
+            "evidence": {
+              "source": "homepage HTML heuristics",
+              "detail": "no in-site chat/assistant; no AI search; no developer console"
+            }
+          }
+        ]
+      }
+    ],
+    "breakdown": {
+      "l1.robots.ai-policy": 12.5,
+      "l1.no-tech-wall": 5,
+      "l1.basic-availability": 5,
+      "l2.llms-family": 0,
+      "l2.structured-data": 0,
+      "l2.semantic-html": 8,
+      "l2.sitemap": 4,
+      "l2.content-signals": 5,
+      "l3.public-api": 0,
+      "l3.agent-instructions": 0,
+      "l3.mcp": 0,
+      "l3.site-ai-features": 0
+    }
+  }
+}

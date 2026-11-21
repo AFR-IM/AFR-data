@@ -1,0 +1,248 @@
+{
+ "signals": {
+  "domain": "rustore.ru",
+  "fetchedAt": "2026-11-12T03:24:16.021Z",
+  "scannerVersion": "scanner-0.1.0",
+  "robots": {
+   "status": 200,
+   "url": "https://www.rustore.ru/robots.txt"
+  },
+  "llms": {
+   "status": 404,
+   "url": "https://www.rustore.ru/llms.txt"
+  },
+  "llmsFull": {
+   "status": 200,
+   "url": "https://www.rustore.ru/challenge.html?hash429=cj0DQB7-oCObXhsFN3xZA13kyMrSk4VrSG4AS9HT13cxt5JBST7g3LjNorstjkGx-ydkPW_0Ux15PCb4HkcmDNOBv8FM2Lr-POsn_g8IesP7ZNN92G4OLsHIcNWZZcSbY0TrlAOn-vLC7kgL&redirect=%2Fllms-full.txt&sign=-Y2t8szQ7rA2_f43oZca2Q"
+  },
+  "homepage": {
+   "status": 200,
+   "url": "https://www.rustore.ru/challenge.html?hash429=RT6FqH0TSI65NbpICHi1ixUgTpzNtCP1DaJNq2YcFeJCFsxyTjpIWH9uQPnPWsAMe-WLHYBaZEpI4452x1A9eFhA3OXC_xZj7YRaaLyrPGnQyViSd-twcW_Qln5C_JelifhmohQk5u4RYNxQ&redirect=%2F&sign=lwZood4iQoO4WXE0Z58iAg",
+   "title": "Ошибка 429",
+   "lang": "ru"
+  },
+  "sitemap": {
+   "status": 200,
+   "url": "https://www.rustore.ru/challenge.html?hash429=iC6AuAT8GPjzo57swLr2RlRwRS6i8C7nfUU2mJShfM73QRDPfvMLyrT9Bw1Bv99Ld97sx7e9lRvfecGSzFHSiRTd3GhDFCZwiUBcS1xY5ENSEn0dt8lipDisubph_96Rz_0N0JyqwO2GgDbz&redirect=%2Fsitemap.xml&sign=LWv6QoHYKfK31hvctAHhPw"
+  },
+  "agentsMd": {
+   "status": 200,
+   "url": "https://www.rustore.ru/challenge.html?hash429=B7lJU1HIPPJyfZm7NXJEq2T280LPIMFAwls5zCWUT4gs-IUIajnp64__rF_8wuuGK39iF4Ka009dtH5cosdYFPY1DT287Dm4mDUd0wOmPV1U_9xAHtSrhEknSkBNvyZjCPfCJz6vRzc9kdJw&redirect=%2Fagents.md&sign=q7DEKDa7yDiYotptVbZu2w"
+  },
+  "openapi": {
+   "probed": true,
+   "found": false,
+   "urls": []
+  },
+  "apiDocs": {
+   "found": false,
+   "urls": []
+  },
+  "mcp": {
+   "probed": true,
+   "found": true,
+   "urls": [
+    "https://rustore.ru/.well-known/mcp"
+   ]
+  },
+  "aiFeatures": {
+   "chatWidget": false,
+   "aiSearch": false,
+   "developerConsole": false
+  }
+ },
+ "afr": {
+  "domain": "rustore.ru",
+  "engineVersion": "afr-1.2.0",
+  "scannerVersion": "scanner-0.1.0",
+  "scannedAt": "2026-11-12T03:24:16.021Z",
+  "score": 42,
+  "grade": "C",
+  "state": "scored",
+  "strategyTag": "Unconfigured",
+  "layers": [
+   {
+    "layer": "L1",
+    "name": "Reachability",
+    "awarded": 22.5,
+    "max": 35,
+    "checks": [
+     {
+      "id": "l1.robots.ai-policy",
+      "layer": "L1",
+      "name": "robots.txt AI crawler policy (14 UA families)",
+      "awarded": 12.5,
+      "max": 25,
+      "status": "partial",
+      "evidence": {
+       "source": "robots.txt",
+       "detail": "search-type 4.50/9 · hybrid 3.00/6 · training 5.00/10; strategy tag Unconfigured. Unconfigured examples: OAI-SearchBot, Claude-SearchBot, PerplexityBot."
+      }
+     },
+     {
+      "id": "l1.no-tech-wall",
+      "layer": "L1",
+      "name": "No technical wall for transparent AI UA",
+      "awarded": 5,
+      "max": 5,
+      "status": "pass",
+      "evidence": {
+       "source": "GET / (transparent AI UA)",
+       "detail": "GET / → 200"
+      }
+     },
+     {
+      "id": "l1.basic-availability",
+      "layer": "L1",
+      "name": "Basic availability",
+      "awarded": 5,
+      "max": 5,
+      "status": "pass",
+      "evidence": {
+       "source": "GET /",
+       "detail": "GET / → 200, full HTML document returned"
+      }
+     }
+    ]
+   },
+   {
+    "layer": "L2",
+    "name": "Legibility",
+    "awarded": 11,
+    "max": 40,
+    "checks": [
+     {
+      "id": "l2.llms-family",
+      "layer": "L2",
+      "name": "llms.txt family",
+      "awarded": 3,
+      "max": 14,
+      "status": "partial",
+      "evidence": {
+       "source": "GET /llms.txt, /llms-full.txt, homepage HTML",
+       "detail": "GET /llms.txt → HTTP 404; llms-full.txt 200; homepage has no llms.txt link"
+      }
+     },
+     {
+      "id": "l2.structured-data",
+      "layer": "L2",
+      "name": "Structured data (JSON-LD)",
+      "awarded": 0,
+      "max": 8,
+      "status": "fail",
+      "evidence": {
+       "source": "homepage HTML",
+       "detail": "no JSON-LD blocks"
+      }
+     },
+     {
+      "id": "l2.semantic-html",
+      "layer": "L2",
+      "name": "Semantic HTML",
+      "awarded": 4,
+      "max": 8,
+      "status": "partial",
+      "evidence": {
+       "source": "homepage HTML",
+       "detail": "semantic landmarks 0/4; single h1; html[lang] present; body text 82 words (low)"
+      }
+     },
+     {
+      "id": "l2.sitemap",
+      "layer": "L2",
+      "name": "Sitemap",
+      "awarded": 3,
+      "max": 4,
+      "status": "partial",
+      "evidence": {
+       "source": "GET /sitemap.xml + robots.txt",
+       "detail": "GET /sitemap.xml → HTTP 200; robots.txt references a Sitemap; sitemap does not contain this site's URL"
+      }
+     },
+     {
+      "id": "l2.content-signals",
+      "layer": "L2",
+      "name": "Content signals",
+      "awarded": 1,
+      "max": 6,
+      "status": "partial",
+      "evidence": {
+       "source": "homepage HTML",
+       "detail": "title \"Ошибка 429\"; missing/too-short meta description; no date signal; body text 82 words (low)"
+      }
+     }
+    ]
+   },
+   {
+    "layer": "L3",
+    "name": "Actionability",
+    "awarded": 8,
+    "max": 25,
+    "checks": [
+     {
+      "id": "l3.public-api",
+      "layer": "L3",
+      "name": "Public API",
+      "awarded": 0,
+      "max": 8,
+      "status": "fail",
+      "evidence": {
+       "source": "llms.txt + homepage HTML + OpenAPI probe",
+       "detail": "no public-API evidence; no API documentation entry point; OpenAPI not found"
+      }
+     },
+     {
+      "id": "l3.agent-instructions",
+      "layer": "L3",
+      "name": "Agent instructions",
+      "awarded": 2,
+      "max": 4,
+      "status": "partial",
+      "evidence": {
+       "source": "GET /agents.md + /llms.txt",
+       "detail": "agents.md reachable (2xx); llms.txt HTTP 404"
+      }
+     },
+     {
+      "id": "l3.mcp",
+      "layer": "L3",
+      "name": "MCP interface",
+      "awarded": 6,
+      "max": 6,
+      "status": "pass",
+      "evidence": {
+       "source": "MCP probe",
+       "detail": "MCP endpoint found: https://rustore.ru/.well-known/mcp"
+      }
+     },
+     {
+      "id": "l3.site-ai-features",
+      "layer": "L3",
+      "name": "In-site AI features",
+      "awarded": 0,
+      "max": 7,
+      "status": "fail",
+      "evidence": {
+       "source": "homepage HTML heuristics",
+       "detail": "no in-site chat/assistant; no AI search; no developer console"
+      }
+     }
+    ]
+   }
+  ],
+  "breakdown": {
+   "l1.robots.ai-policy": 12.5,
+   "l1.no-tech-wall": 5,
+   "l1.basic-availability": 5,
+   "l2.llms-family": 3,
+   "l2.structured-data": 0,
+   "l2.semantic-html": 4,
+   "l2.sitemap": 3,
+   "l2.content-signals": 1,
+   "l3.public-api": 0,
+   "l3.agent-instructions": 2,
+   "l3.mcp": 6,
+   "l3.site-ai-features": 0
+  }
+ }
+}

@@ -1,25 +1,37 @@
 {
   "signals": {
     "domain": "you.com",
-    "fetchedAt": "2026-11-17T19:25:25.714Z",
+    "fetchedAt": "2026-11-17T19:49:03.467Z",
     "scannerVersion": "scanner-0.1.0",
     "robots": {
-      "error": "TypeError: fetch failed (ETIMEDOUT: )"
+      "status": 200,
+      "url": "https://you.com/robots.txt"
     },
     "llms": {
-      "error": "TypeError: fetch failed (ETIMEDOUT: )"
+      "status": 200,
+      "url": "https://you.com/llms.txt"
     },
     "llmsFull": {
-      "error": "TypeError: fetch failed (ECONNRESET: read ECONNRESET)"
+      "status": 200,
+      "url": "https://you.com/signin?redirectUrl=%2Fllms-full.txt"
     },
     "homepage": {
-      "error": "TypeError: fetch failed (ECONNREFUSED: )"
+      "status": 200,
+      "url": "https://you.com/",
+      "title": "You.com | Search and inference for AI",
+      "lang": "en",
+      "meta": {
+        "ogSiteName": "You.com",
+        "description": "The core AI infrastructure you need to maximize accuracy while reducing latency and costs."
+      }
     },
     "sitemap": {
-      "error": "TypeError: fetch failed (ETIMEDOUT: )"
+      "status": 200,
+      "url": "https://you.com/sitemap.xml"
     },
     "agentsMd": {
-      "error": "TypeError: fetch failed (ETIMEDOUT: )"
+      "status": 200,
+      "url": "https://you.com/signin?redirectUrl=%2Fagents.md"
     },
     "openapi": {
       "probed": true,
@@ -27,8 +39,12 @@
       "urls": []
     },
     "apiDocs": {
-      "found": false,
-      "urls": []
+      "found": true,
+      "urls": [
+        "https://you.com/docs/welcome",
+        "https://you.com/docs/search/overview",
+        "https://you.com/docs/guides/search"
+      ]
     },
     "mcp": {
       "probed": true,
@@ -36,59 +52,65 @@
       "urls": []
     },
     "aiTxt": {
-      "error": "TypeError: fetch failed (ETIMEDOUT: )"
+      "status": 200,
+      "url": "https://you.com/signin?redirectUrl=%2Fai.txt"
+    },
+    "aiFeatures": {
+      "chatWidget": false,
+      "aiSearch": true,
+      "developerConsole": false
     }
   },
   "afr": {
     "domain": "you.com",
-    "engineVersion": "afr-1.2.0",
+    "engineVersion": "afr-1.5.0",
     "scannerVersion": "scanner-0.1.0",
-    "scannedAt": "2026-11-17T19:25:25.714Z",
-    "score": 0,
-    "grade": "Pending",
-    "state": "pending",
+    "scannedAt": "2026-11-17T19:49:03.467Z",
+    "score": 73,
+    "grade": "B",
+    "state": "scored",
     "strategyTag": "Unconfigured",
     "layers": [
       {
         "layer": "L1",
         "name": "Reachability",
-        "awarded": 0,
+        "awarded": 22.5,
         "max": 35,
         "checks": [
           {
             "id": "l1.robots.ai-policy",
             "layer": "L1",
             "name": "robots.txt AI crawler policy (14 UA families)",
-            "awarded": 0,
+            "awarded": 12.5,
             "max": 25,
-            "status": "unknown",
+            "status": "partial",
             "evidence": {
               "source": "robots.txt",
-              "detail": "Failed to fetch robots.txt: network error: TypeError: fetch failed (ETIMEDOUT: )"
+              "detail": "search-type 4.50/9 · hybrid 3.00/6 · training 5.00/10; strategy tag Unconfigured. Unconfigured examples: OAI-SearchBot, Claude-SearchBot, PerplexityBot."
             }
           },
           {
             "id": "l1.no-tech-wall",
             "layer": "L1",
             "name": "No technical wall for transparent AI UA",
-            "awarded": 0,
+            "awarded": 5,
             "max": 5,
-            "status": "unknown",
+            "status": "pass",
             "evidence": {
               "source": "GET / (transparent AI UA)",
-              "detail": "Homepage probe failed: network error: TypeError: fetch failed (ECONNREFUSED: )"
+              "detail": "GET / → 200"
             }
           },
           {
             "id": "l1.basic-availability",
             "layer": "L1",
             "name": "Basic availability",
-            "awarded": 0,
+            "awarded": 5,
             "max": 5,
-            "status": "unknown",
+            "status": "pass",
             "evidence": {
               "source": "GET /",
-              "detail": "Homepage probe failed: network error: TypeError: fetch failed (ECONNREFUSED: )"
+              "detail": "GET / → 200, full HTML document returned"
             }
           }
         ]
@@ -96,67 +118,67 @@
       {
         "layer": "L2",
         "name": "Legibility",
-        "awarded": 0,
+        "awarded": 39,
         "max": 40,
         "checks": [
           {
             "id": "l2.llms-family",
             "layer": "L2",
             "name": "llms.txt family",
-            "awarded": 0,
+            "awarded": 14,
             "max": 14,
-            "status": "unknown",
+            "status": "pass",
             "evidence": {
               "source": "GET /llms.txt, /llms-full.txt, homepage HTML",
-              "detail": "GET /llms.txt network error: TypeError: fetch failed (ETIMEDOUT: ); GET /llms-full.txt network error: TypeError: fetch failed (ECONNRESET: read ECONNRESET); homepage unavailable; cannot check llms.txt link"
+              "detail": "llms.txt 200 and non-empty; llms-full.txt 200; homepage links to llms.txt"
             }
           },
           {
             "id": "l2.structured-data",
             "layer": "L2",
             "name": "Structured data (JSON-LD)",
-            "awarded": 0,
+            "awarded": 8,
             "max": 8,
-            "status": "unknown",
+            "status": "pass",
             "evidence": {
               "source": "homepage HTML",
-              "detail": "homepage unavailable; cannot check JSON-LD"
+              "detail": "JSON-LD blocks ×2; contains key schema.org type; JSON-LD parsable"
             }
           },
           {
             "id": "l2.semantic-html",
             "layer": "L2",
             "name": "Semantic HTML",
-            "awarded": 0,
+            "awarded": 8,
             "max": 8,
-            "status": "unknown",
+            "status": "pass",
             "evidence": {
               "source": "homepage HTML",
-              "detail": "homepage unavailable; cannot check semantic HTML"
+              "detail": "semantic landmarks 4/4; single h1; html[lang] present; body text 1539 words"
             }
           },
           {
             "id": "l2.sitemap",
             "layer": "L2",
             "name": "Sitemap",
-            "awarded": 0,
+            "awarded": 4,
             "max": 4,
-            "status": "unknown",
+            "status": "pass",
             "evidence": {
               "source": "GET /sitemap.xml + robots.txt",
-              "detail": "GET /sitemap.xml network error: TypeError: fetch failed (ETIMEDOUT: ); robots.txt unavailable; cannot check Sitemap reference"
+              "detail": "GET /sitemap.xml → HTTP 200; robots.txt references a Sitemap; sitemap contains this site's URL"
             }
           },
           {
             "id": "l2.content-signals",
             "layer": "L2",
             "name": "Content signals",
-            "awarded": 0,
+            "awarded": 5,
             "max": 6,
-            "status": "unknown",
+            "status": "partial",
             "evidence": {
               "source": "homepage HTML",
-              "detail": "homepage unavailable; cannot check content signals"
+              "detail": "title \"You.com | Search and inference for AI\"; meta description 90 chars; no date signal; body text 1539 words"
             }
           }
         ]
@@ -164,31 +186,31 @@
       {
         "layer": "L3",
         "name": "Actionability",
-        "awarded": 0,
+        "awarded": 11,
         "max": 25,
         "checks": [
           {
             "id": "l3.public-api",
             "layer": "L3",
             "name": "Public API",
-            "awarded": 0,
+            "awarded": 7,
             "max": 8,
-            "status": "fail",
+            "status": "partial",
             "evidence": {
               "source": "llms.txt + homepage HTML + OpenAPI probe",
-              "detail": "no public-API evidence; no API documentation entry point; OpenAPI not found"
+              "detail": "llms.txt references an API; homepage links API/docs paths; API documentation entry point present; OpenAPI not found"
             }
           },
           {
             "id": "l3.agent-instructions",
             "layer": "L3",
             "name": "Agent instructions",
-            "awarded": 0,
+            "awarded": 2,
             "max": 4,
-            "status": "unknown",
+            "status": "partial",
             "evidence": {
               "source": "GET /agents.md + /llms.txt",
-              "detail": "agents.md not probed; llms.txt HTTP undefined"
+              "detail": "agents.md reachable (2xx); llms.txt has no agent policy section"
             }
           },
           {
@@ -207,30 +229,30 @@
             "id": "l3.site-ai-features",
             "layer": "L3",
             "name": "In-site AI features",
-            "awarded": 0,
+            "awarded": 2,
             "max": 7,
-            "status": "unknown",
+            "status": "partial",
             "evidence": {
               "source": "homepage HTML heuristics",
-              "detail": "AI features not probed"
+              "detail": "no in-site chat/assistant; AI search ✓; no developer console"
             }
           }
         ]
       }
     ],
     "breakdown": {
-      "l1.robots.ai-policy": 0,
-      "l1.no-tech-wall": 0,
-      "l1.basic-availability": 0,
-      "l2.llms-family": 0,
-      "l2.structured-data": 0,
-      "l2.semantic-html": 0,
-      "l2.sitemap": 0,
-      "l2.content-signals": 0,
-      "l3.public-api": 0,
-      "l3.agent-instructions": 0,
+      "l1.robots.ai-policy": 12.5,
+      "l1.no-tech-wall": 5,
+      "l1.basic-availability": 5,
+      "l2.llms-family": 14,
+      "l2.structured-data": 8,
+      "l2.semantic-html": 8,
+      "l2.sitemap": 4,
+      "l2.content-signals": 5,
+      "l3.public-api": 7,
+      "l3.agent-instructions": 2,
       "l3.mcp": 0,
-      "l3.site-ai-features": 0
+      "l3.site-ai-features": 2
     }
   }
 }

@@ -1,25 +1,33 @@
 {
   "signals": {
     "domain": "grok.com",
-    "fetchedAt": "2026-11-17T19:25:25.101Z",
+    "fetchedAt": "2026-11-17T19:49:03.066Z",
     "scannerVersion": "scanner-0.1.0",
     "robots": {
-      "error": "TypeError: fetch failed (ECONNREFUSED: )"
+      "status": 200,
+      "url": "https://grok.com/robots.txt"
     },
     "llms": {
-      "error": "TypeError: fetch failed (ETIMEDOUT: )"
+      "status": 404,
+      "url": "https://grok.com/llms.txt"
     },
     "llmsFull": {
-      "error": "TypeError: fetch failed (ETIMEDOUT: )"
+      "status": 404,
+      "url": "https://grok.com/llms-full.txt"
     },
     "homepage": {
-      "error": "TypeError: fetch failed (ETIMEDOUT: )"
+      "status": 200,
+      "url": "https://grok.com/",
+      "title": "Grok",
+      "lang": "en"
     },
     "sitemap": {
-      "error": "TypeError: fetch failed (ETIMEDOUT: )"
+      "status": 200,
+      "url": "https://grok.com/sitemap.xml"
     },
     "agentsMd": {
-      "error": "TypeError: fetch failed (ECONNREFUSED: )"
+      "status": 404,
+      "url": "https://grok.com/AGENTS.md"
     },
     "openapi": {
       "probed": true,
@@ -36,59 +44,65 @@
       "urls": []
     },
     "aiTxt": {
-      "error": "TypeError: fetch failed (ECONNREFUSED: )"
+      "status": 404,
+      "url": "https://grok.com/ai.txt"
+    },
+    "aiFeatures": {
+      "chatWidget": false,
+      "aiSearch": false,
+      "developerConsole": false
     }
   },
   "afr": {
     "domain": "grok.com",
     "engineVersion": "afr-1.2.0",
     "scannerVersion": "scanner-0.1.0",
-    "scannedAt": "2026-11-17T19:25:25.101Z",
-    "score": 0,
-    "grade": "Pending",
-    "state": "pending",
-    "strategyTag": "Unconfigured",
+    "scannedAt": "2026-11-17T19:49:03.066Z",
+    "score": 37,
+    "grade": "D",
+    "state": "scored",
+    "strategyTag": "Middle-Path",
     "layers": [
       {
         "layer": "L1",
         "name": "Reachability",
-        "awarded": 0,
+        "awarded": 17.38,
         "max": 35,
         "checks": [
           {
             "id": "l1.robots.ai-policy",
             "layer": "L1",
             "name": "robots.txt AI crawler policy (14 UA families)",
-            "awarded": 0,
+            "awarded": 7.38,
             "max": 25,
-            "status": "unknown",
+            "status": "partial",
             "evidence": {
               "source": "robots.txt",
-              "detail": "Failed to fetch robots.txt: network error: TypeError: fetch failed (ECONNREFUSED: )"
+              "detail": "search-type 3.38/9 · hybrid 1.50/6 · training 2.50/10; strategy tag Middle-Path. Blocked examples: PerplexityBot, ChatGPT-User, Google-Extended. Unconfigured examples: OAI-SearchBot, Claude-SearchBot, Googlebot."
             }
           },
           {
             "id": "l1.no-tech-wall",
             "layer": "L1",
             "name": "No technical wall for transparent AI UA",
-            "awarded": 0,
+            "awarded": 5,
             "max": 5,
-            "status": "unknown",
+            "status": "pass",
             "evidence": {
               "source": "GET / (transparent AI UA)",
-              "detail": "Homepage probe failed: network error: TypeError: fetch failed (ETIMEDOUT: )"
+              "detail": "GET / → 200"
             }
           },
           {
             "id": "l1.basic-availability",
             "layer": "L1",
             "name": "Basic availability",
-            "awarded": 0,
+            "awarded": 5,
             "max": 5,
-            "status": "unknown",
+            "status": "pass",
             "evidence": {
               "source": "GET /",
-              "detail": "Homepage probe failed: network error: TypeError: fetch failed (ETIMEDOUT: )"
+              "detail": "GET / → 200, full HTML document returned"
             }
           }
         ]
@@ -96,7 +110,7 @@
       {
         "layer": "L2",
         "name": "Legibility",
-        "awarded": 0,
+        "awarded": 19.75,
         "max": 40,
         "checks": [
           {
@@ -105,58 +119,58 @@
             "name": "llms.txt family",
             "awarded": 0,
             "max": 14,
-            "status": "unknown",
+            "status": "fail",
             "evidence": {
               "source": "GET /llms.txt, /llms-full.txt, homepage HTML",
-              "detail": "GET /llms.txt network error: TypeError: fetch failed (ETIMEDOUT: ); GET /llms-full.txt network error: TypeError: fetch failed (ETIMEDOUT: ); homepage unavailable; cannot check llms.txt link"
+              "detail": "GET /llms.txt → HTTP 404; GET /llms-full.txt → HTTP 404; homepage has no llms.txt link"
             }
           },
           {
             "id": "l2.structured-data",
             "layer": "L2",
             "name": "Structured data (JSON-LD)",
-            "awarded": 0,
+            "awarded": 8,
             "max": 8,
-            "status": "unknown",
+            "status": "pass",
             "evidence": {
               "source": "homepage HTML",
-              "detail": "homepage unavailable; cannot check JSON-LD"
+              "detail": "JSON-LD blocks ×1; contains key schema.org type; JSON-LD parsable"
             }
           },
           {
             "id": "l2.semantic-html",
             "layer": "L2",
             "name": "Semantic HTML",
-            "awarded": 0,
+            "awarded": 4.75,
             "max": 8,
-            "status": "unknown",
+            "status": "partial",
             "evidence": {
               "source": "homepage HTML",
-              "detail": "homepage unavailable; cannot check semantic HTML"
+              "detail": "semantic landmarks 1/4; single h1; html[lang] present; body text 70 words (low)"
             }
           },
           {
             "id": "l2.sitemap",
             "layer": "L2",
             "name": "Sitemap",
-            "awarded": 0,
+            "awarded": 4,
             "max": 4,
-            "status": "unknown",
+            "status": "pass",
             "evidence": {
               "source": "GET /sitemap.xml + robots.txt",
-              "detail": "GET /sitemap.xml network error: TypeError: fetch failed (ETIMEDOUT: ); robots.txt unavailable; cannot check Sitemap reference"
+              "detail": "GET /sitemap.xml → HTTP 200; robots.txt references a Sitemap; sitemap contains this site's URL"
             }
           },
           {
             "id": "l2.content-signals",
             "layer": "L2",
             "name": "Content signals",
-            "awarded": 0,
+            "awarded": 3,
             "max": 6,
-            "status": "unknown",
+            "status": "partial",
             "evidence": {
               "source": "homepage HTML",
-              "detail": "homepage unavailable; cannot check content signals"
+              "detail": "title \"Grok\"; meta description 121 chars; no date signal; body text 70 words (low)"
             }
           }
         ]
@@ -185,10 +199,10 @@
             "name": "Agent instructions",
             "awarded": 0,
             "max": 4,
-            "status": "unknown",
+            "status": "fail",
             "evidence": {
               "source": "GET /agents.md + /llms.txt",
-              "detail": "agents.md not probed; llms.txt HTTP undefined"
+              "detail": "agents.md HTTP 404; llms.txt HTTP 404"
             }
           },
           {
@@ -209,24 +223,24 @@
             "name": "In-site AI features",
             "awarded": 0,
             "max": 7,
-            "status": "unknown",
+            "status": "fail",
             "evidence": {
               "source": "homepage HTML heuristics",
-              "detail": "AI features not probed"
+              "detail": "no in-site chat/assistant; no AI search; no developer console"
             }
           }
         ]
       }
     ],
     "breakdown": {
-      "l1.robots.ai-policy": 0,
-      "l1.no-tech-wall": 0,
-      "l1.basic-availability": 0,
+      "l1.robots.ai-policy": 7.38,
+      "l1.no-tech-wall": 5,
+      "l1.basic-availability": 5,
       "l2.llms-family": 0,
-      "l2.structured-data": 0,
-      "l2.semantic-html": 0,
-      "l2.sitemap": 0,
-      "l2.content-signals": 0,
+      "l2.structured-data": 8,
+      "l2.semantic-html": 4.75,
+      "l2.sitemap": 4,
+      "l2.content-signals": 3,
       "l3.public-api": 0,
       "l3.agent-instructions": 0,
       "l3.mcp": 0,

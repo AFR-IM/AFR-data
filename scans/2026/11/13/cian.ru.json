@@ -1,0 +1,255 @@
+{
+ "signals": {
+  "domain": "cian.ru",
+  "fetchedAt": "2026-11-13T03:32:34.645Z",
+  "scannerVersion": "scanner-0.1.0",
+  "robots": {
+   "status": 200,
+   "url": "https://www.cian.ru/robots.txt"
+  },
+  "llms": {
+   "status": 200,
+   "url": "https://www.cian.ru/cian-captcha/?redirect_url=https://www.cian.ru/llms.txt"
+  },
+  "llmsFull": {
+   "status": 200,
+   "url": "https://www.cian.ru/cian-captcha/?redirect_url=https://www.cian.ru/llms-full.txt"
+  },
+  "homepage": {
+   "status": 200,
+   "url": "https://cian.ru/tmgrdfrend/showcaptcha?cc=1&form-fb-hint=1.150&mt=E04B1CF97851BF00054D341D87F53142E16FB4F7F79D98E46757077B862C2371BA4C7A679179A980EC495DE10F88FB5C514C992AB28B0730566EF21656A4832761F2692097F19B8FDB3CCD041131E50158E005E74BEBF5FB4215BB633C8EF6AF7ADDCE0FFA0334B3399308FC81E9E59654F85A18B44589541A10F301ED476BDF233166BD316F7F65E536B81FB0D32429710F3E3F1B237CC15525F5939939D5D494B7B1AF9BB8A53F750EC569E310E2789B56412FDE6EEE0CA4F1504CC466357878AF9232F3F8ED0F5073C2CFDB037A2554D9B85085EBAF9424CBA0106B9702646357E4FBC1A92B4C093CCEB47ABD0B6FF3F588F0E8D676BBC24886E02536C67E5E1A69608E78BC&retpath=aHR0cHM6Ly9jaWFuLnJ1Lw%2C%2C_d779c99487c2ce3f1be4465937b4ebc4&t=7%252F1794540747%252Fa964143a3e3dc4cef71661ee33ed23e9&u=9749126544918053133&s=2253f5dfeb69b0a9a9a593d120996912",
+   "title": "Are you not a robot?",
+   "lang": "en",
+   "meta": {
+    "description": "Finds everything"
+   }
+  },
+  "sitemap": {
+   "status": 200,
+   "url": "https://www.cian.ru/cian-captcha/?redirect_url=https://www.cian.ru/sitemap.xml"
+  },
+  "agentsMd": {
+   "status": 200,
+   "url": "https://www.cian.ru/cian-captcha/?redirect_url=https://www.cian.ru/agents.md"
+  },
+  "openapi": {
+   "probed": true,
+   "found": false,
+   "urls": []
+  },
+  "apiDocs": {
+   "found": false,
+   "urls": []
+  },
+  "mcp": {
+   "probed": true,
+   "found": true,
+   "urls": [
+    "https://cian.ru/.well-known/mcp"
+   ]
+  },
+  "aiTxt": {
+   "status": 200,
+   "url": "https://www.cian.ru/cian-captcha/?redirect_url=https://www.cian.ru/ai.txt"
+  },
+  "aiFeatures": {
+   "chatWidget": false,
+   "aiSearch": false,
+   "developerConsole": false
+  }
+ },
+ "afr": {
+  "domain": "cian.ru",
+  "engineVersion": "afr-1.2.0",
+  "scannerVersion": "scanner-0.1.0",
+  "scannedAt": "2026-11-13T03:32:34.645Z",
+  "score": 50,
+  "grade": "C",
+  "state": "scored",
+  "strategyTag": "Middle-Path",
+  "layers": [
+   {
+    "layer": "L1",
+    "name": "Reachability",
+    "awarded": 23.63,
+    "max": 35,
+    "checks": [
+     {
+      "id": "l1.robots.ai-policy",
+      "layer": "L1",
+      "name": "robots.txt AI crawler policy (14 UA families)",
+      "awarded": 13.63,
+      "max": 25,
+      "status": "partial",
+      "evidence": {
+       "source": "robots.txt",
+       "detail": "search-type 5.63/9 · hybrid 3.00/6 · training 5.00/10; strategy tag Middle-Path. Unconfigured examples: OAI-SearchBot, Claude-SearchBot, PerplexityBot."
+      }
+     },
+     {
+      "id": "l1.no-tech-wall",
+      "layer": "L1",
+      "name": "No technical wall for transparent AI UA",
+      "awarded": 5,
+      "max": 5,
+      "status": "pass",
+      "evidence": {
+       "source": "GET / (transparent AI UA)",
+       "detail": "GET / → 200"
+      }
+     },
+     {
+      "id": "l1.basic-availability",
+      "layer": "L1",
+      "name": "Basic availability",
+      "awarded": 5,
+      "max": 5,
+      "status": "pass",
+      "evidence": {
+       "source": "GET /",
+       "detail": "GET / → 200, full HTML document returned"
+      }
+     }
+    ]
+   },
+   {
+    "layer": "L2",
+    "name": "Legibility",
+    "awarded": 18.75,
+    "max": 40,
+    "checks": [
+     {
+      "id": "l2.llms-family",
+      "layer": "L2",
+      "name": "llms.txt family",
+      "awarded": 12,
+      "max": 14,
+      "status": "partial",
+      "evidence": {
+       "source": "GET /llms.txt, /llms-full.txt, homepage HTML",
+       "detail": "llms.txt 200 and non-empty; llms-full.txt 200; homepage has no llms.txt link"
+      }
+     },
+     {
+      "id": "l2.structured-data",
+      "layer": "L2",
+      "name": "Structured data (JSON-LD)",
+      "awarded": 0,
+      "max": 8,
+      "status": "fail",
+      "evidence": {
+       "source": "homepage HTML",
+       "detail": "no JSON-LD blocks"
+      }
+     },
+     {
+      "id": "l2.semantic-html",
+      "layer": "L2",
+      "name": "Semantic HTML",
+      "awarded": 2.75,
+      "max": 8,
+      "status": "partial",
+      "evidence": {
+       "source": "homepage HTML",
+       "detail": "semantic landmarks 1/4; no h1; html[lang] present; body text 57 words (low)"
+      }
+     },
+     {
+      "id": "l2.sitemap",
+      "layer": "L2",
+      "name": "Sitemap",
+      "awarded": 3,
+      "max": 4,
+      "status": "partial",
+      "evidence": {
+       "source": "GET /sitemap.xml + robots.txt",
+       "detail": "GET /sitemap.xml → HTTP 200; robots.txt references a Sitemap; sitemap does not contain this site's URL"
+      }
+     },
+     {
+      "id": "l2.content-signals",
+      "layer": "L2",
+      "name": "Content signals",
+      "awarded": 1,
+      "max": 6,
+      "status": "partial",
+      "evidence": {
+       "source": "homepage HTML",
+       "detail": "title \"Are you not a robot?\"; missing/too-short meta description; no date signal; body text 57 words (low)"
+      }
+     }
+    ]
+   },
+   {
+    "layer": "L3",
+    "name": "Actionability",
+    "awarded": 8,
+    "max": 25,
+    "checks": [
+     {
+      "id": "l3.public-api",
+      "layer": "L3",
+      "name": "Public API",
+      "awarded": 0,
+      "max": 8,
+      "status": "fail",
+      "evidence": {
+       "source": "llms.txt + homepage HTML + OpenAPI probe",
+       "detail": "no public-API evidence; no API documentation entry point; OpenAPI not found"
+      }
+     },
+     {
+      "id": "l3.agent-instructions",
+      "layer": "L3",
+      "name": "Agent instructions",
+      "awarded": 2,
+      "max": 4,
+      "status": "partial",
+      "evidence": {
+       "source": "GET /agents.md + /llms.txt",
+       "detail": "agents.md reachable (2xx); llms.txt has no agent policy section"
+      }
+     },
+     {
+      "id": "l3.mcp",
+      "layer": "L3",
+      "name": "MCP interface",
+      "awarded": 6,
+      "max": 6,
+      "status": "pass",
+      "evidence": {
+       "source": "MCP probe",
+       "detail": "MCP endpoint found: https://cian.ru/.well-known/mcp"
+      }
+     },
+     {
+      "id": "l3.site-ai-features",
+      "layer": "L3",
+      "name": "In-site AI features",
+      "awarded": 0,
+      "max": 7,
+      "status": "fail",
+      "evidence": {
+       "source": "homepage HTML heuristics",
+       "detail": "no in-site chat/assistant; no AI search; no developer console"
+      }
+     }
+    ]
+   }
+  ],
+  "breakdown": {
+   "l1.robots.ai-policy": 13.63,
+   "l1.no-tech-wall": 5,
+   "l1.basic-availability": 5,
+   "l2.llms-family": 12,
+   "l2.structured-data": 0,
+   "l2.semantic-html": 2.75,
+   "l2.sitemap": 3,
+   "l2.content-signals": 1,
+   "l3.public-api": 0,
+   "l3.agent-instructions": 2,
+   "l3.mcp": 6,
+   "l3.site-ai-features": 0
+  }
+ }
+}
