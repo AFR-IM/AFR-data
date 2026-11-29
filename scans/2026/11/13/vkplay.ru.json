@@ -58,27 +58,27 @@
   "engineVersion": "afr-1.6.0",
   "scannerVersion": "scanner-0.1.0",
   "scannedAt": "2026-11-13T03:33:16.633Z",
-  "score": 42,
-  "grade": "C",
+  "score": 28,
+  "grade": "D",
   "state": "scored",
-  "strategyTag": "Middle-Path",
+  "strategyTag": "Unconfigured",
   "layers": [
    {
     "layer": "L1",
     "name": "Reachability",
-    "awarded": 23.63,
+    "awarded": 20.5,
     "max": 35,
     "checks": [
      {
       "id": "l1.robots.ai-policy",
       "layer": "L1",
       "name": "robots.txt AI crawler policy (14 UA families)",
-      "awarded": 13.63,
+      "awarded": 12.5,
       "max": 25,
       "status": "partial",
       "evidence": {
        "source": "robots.txt",
-       "detail": "search-type 5.63/9 · hybrid 3.00/6 · training 5.00/10; strategy tag Middle-Path. Unconfigured examples: OAI-SearchBot, Claude-SearchBot, PerplexityBot."
+       "detail": "search-type 4.50/9 · hybrid 3.00/6 · training 5.00/10; strategy tag Unconfigured. Unconfigured examples: OAI-SearchBot, Claude-SearchBot, PerplexityBot."
       }
      },
      {
@@ -97,12 +97,12 @@
       "id": "l1.basic-availability",
       "layer": "L1",
       "name": "Basic availability",
-      "awarded": 5,
+      "awarded": 3,
       "max": 5,
-      "status": "pass",
+      "status": "partial",
       "evidence": {
        "source": "GET /",
-       "detail": "GET / → 200, full HTML document returned"
+       "detail": "GET / → 200, not a full HTML document or unconverged redirect"
       }
      }
     ]
@@ -110,19 +110,19 @@
    {
     "layer": "L2",
     "name": "Legibility",
-    "awarded": 16,
+    "awarded": 5,
     "max": 40,
     "checks": [
      {
       "id": "l2.llms-family",
       "layer": "L2",
       "name": "llms.txt family",
-      "awarded": 12,
+      "awarded": 3,
       "max": 14,
       "status": "partial",
       "evidence": {
        "source": "GET /llms.txt, /llms-full.txt, homepage HTML",
-       "detail": "llms.txt 200 and non-empty; llms-full.txt 200; homepage has no llms.txt link"
+       "detail": "llms.txt 200 but empty; llms-full.txt 200; homepage has no llms.txt link"
       }
      },
      {
@@ -153,12 +153,12 @@
       "id": "l2.sitemap",
       "layer": "L2",
       "name": "Sitemap",
-      "awarded": 4,
+      "awarded": 2,
       "max": 4,
-      "status": "pass",
+      "status": "partial",
       "evidence": {
        "source": "GET /sitemap.xml + robots.txt",
-       "detail": "GET /sitemap.xml → HTTP 200; robots.txt references a Sitemap; sitemap contains this site's URL"
+       "detail": "GET /sitemap.xml → HTTP 200; robots.txt does not reference a Sitemap; sitemap does not contain this site's URL"
       }
      },
      {
@@ -233,13 +233,13 @@
    }
   ],
   "breakdown": {
-   "l1.robots.ai-policy": 13.63,
+   "l1.robots.ai-policy": 12.5,
    "l1.no-tech-wall": 5,
-   "l1.basic-availability": 5,
-   "l2.llms-family": 12,
+   "l1.basic-availability": 3,
+   "l2.llms-family": 3,
    "l2.structured-data": 0,
    "l2.semantic-html": 0,
-   "l2.sitemap": 4,
+   "l2.sitemap": 2,
    "l2.content-signals": 0,
    "l3.public-api": 0,
    "l3.agent-instructions": 2,

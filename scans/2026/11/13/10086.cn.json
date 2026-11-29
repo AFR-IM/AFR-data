@@ -53,10 +53,10 @@
  },
  "afr": {
   "domain": "10086.cn",
-  "engineVersion": "afr-1.2.0",
+  "engineVersion": "afr-1.6.0",
   "scannerVersion": "scanner-0.1.0",
   "scannedAt": "2026-11-13T03:28:26.569Z",
-  "score": 35,
+  "score": 33,
   "grade": "D",
   "state": "scored",
   "strategyTag": "Unconfigured",
@@ -64,7 +64,7 @@
    {
     "layer": "L1",
     "name": "Reachability",
-    "awarded": 35,
+    "awarded": 33,
     "max": 35,
     "checks": [
      {
@@ -95,12 +95,12 @@
       "id": "l1.basic-availability",
       "layer": "L1",
       "name": "Basic availability",
-      "awarded": 5,
+      "awarded": 3,
       "max": 5,
-      "status": "pass",
+      "status": "partial",
       "evidence": {
        "source": "GET /",
-       "detail": "GET / → 200, full HTML document returned"
+       "detail": "GET / → 200, not a full HTML document or unconverged redirect"
       }
      }
     ]
@@ -156,7 +156,7 @@
       "status": "unknown",
       "evidence": {
        "source": "GET /sitemap.xml + robots.txt",
-       "detail": "GET /sitemap.xml → HTTP 403; robots.txt does not reference a Sitemap"
+       "detail": "GET /sitemap.xml → HTTP 403; robots.txt unavailable or non-2xx; cannot check Sitemap reference"
       }
      },
      {
@@ -233,7 +233,7 @@
   "breakdown": {
    "l1.robots.ai-policy": 25,
    "l1.no-tech-wall": 5,
-   "l1.basic-availability": 5,
+   "l1.basic-availability": 3,
    "l2.llms-family": 0,
    "l2.structured-data": 0,
    "l2.semantic-html": 0,
