@@ -46,30 +46,30 @@
  },
  "afr": {
   "domain": "patreon.com",
-  "engineVersion": "afr-1.1.0",
+  "engineVersion": "afr-1.6.0",
   "scannerVersion": "scanner-0.1.0",
   "scannedAt": "2026-11-10T11:53:15.954Z",
-  "score": 12,
+  "score": 13,
   "grade": "F",
   "state": "scored",
-  "strategyTag": "Middle-Path",
+  "strategyTag": "Unconfigured",
   "layers": [
    {
     "layer": "L1",
     "name": "Reachability",
-    "awarded": 11.38,
+    "awarded": 12.5,
     "max": 35,
     "checks": [
      {
       "id": "l1.robots.ai-policy",
       "layer": "L1",
       "name": "robots.txt AI crawler policy (14 UA families)",
-      "awarded": 11.38,
+      "awarded": 12.5,
       "max": 25,
       "status": "partial",
       "evidence": {
        "source": "robots.txt",
-       "detail": "search-type 3.38/9 · hybrid 3.00/6 · training 5.00/10; strategy tag Middle-Path. Blocked examples: PerplexityBot. Unconfigured examples: OAI-SearchBot, Claude-SearchBot, Googlebot."
+       "detail": "search-type 4.50/9 · hybrid 3.00/6 · training 5.00/10; strategy tag Unconfigured. Unconfigured examples: OAI-SearchBot, Claude-SearchBot, PerplexityBot."
       }
      },
      {
@@ -101,7 +101,7 @@
    {
     "layer": "L2",
     "name": "Legibility",
-    "awarded": 1,
+    "awarded": 0,
     "max": 40,
     "checks": [
      {
@@ -144,12 +144,12 @@
       "id": "l2.sitemap",
       "layer": "L2",
       "name": "Sitemap",
-      "awarded": 1,
+      "awarded": 0,
       "max": 4,
-      "status": "partial",
+      "status": "unknown",
       "evidence": {
        "source": "GET /sitemap.xml + robots.txt",
-       "detail": "GET /sitemap.xml → HTTP 403; robots.txt references a Sitemap"
+       "detail": "GET /sitemap.xml → HTTP 403; robots.txt does not reference a Sitemap"
       }
      },
      {
@@ -178,10 +178,10 @@
       "name": "Public API",
       "awarded": 0,
       "max": 8,
-      "status": "unknown",
+      "status": "fail",
       "evidence": {
-       "source": "openapi probe + homepage HTML",
-       "detail": "OpenAPI not found; API docs not found; homepage unavailable"
+       "source": "llms.txt + homepage HTML + OpenAPI probe",
+       "detail": "no public-API evidence; no API documentation entry point; OpenAPI not found"
       }
      },
      {
@@ -190,10 +190,10 @@
       "name": "Agent instructions",
       "awarded": 0,
       "max": 4,
-      "status": "unknown",
+      "status": "fail",
       "evidence": {
-       "source": "GET /agents.md, /ai.txt + homepage HTML",
-       "detail": "agents.md HTTP 403; ai.txt not probed; homepage unavailable"
+       "source": "GET /agents.md + /llms.txt",
+       "detail": "agents.md HTTP 403; llms.txt HTTP 403"
       }
      },
      {
@@ -224,13 +224,13 @@
    }
   ],
   "breakdown": {
-   "l1.robots.ai-policy": 11.38,
+   "l1.robots.ai-policy": 12.5,
    "l1.no-tech-wall": 0,
    "l1.basic-availability": 0,
    "l2.llms-family": 0,
    "l2.structured-data": 0,
    "l2.semantic-html": 0,
-   "l2.sitemap": 1,
+   "l2.sitemap": 0,
    "l2.content-signals": 0,
    "l3.public-api": 0,
    "l3.agent-instructions": 0,

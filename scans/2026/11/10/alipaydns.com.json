@@ -38,7 +38,7 @@
  },
  "afr": {
   "domain": "alipaydns.com",
-  "engineVersion": "afr-1.1.0",
+  "engineVersion": "afr-1.6.0",
   "scannerVersion": "scanner-0.1.0",
   "scannedAt": "2026-11-10T11:43:07.035Z",
   "score": 0,
@@ -141,7 +141,7 @@
       "status": "unknown",
       "evidence": {
        "source": "GET /sitemap.xml + robots.txt",
-       "detail": "GET /sitemap.xml network error: TypeError: fetch failed (ERR_TLS_CERT_ALTNAME_INVALID: Hostname/IP does not match certificate's altnames: Host: alipaydns.com. is not in the cert's altnames: DNS:*.alipay.com, DNS:alipay.com, DNS:*.alipay-cloud.com, DNS:alipay-cloud.com, DNS:*.alipayplus.com, DNS:alipayplus.com, DNS:*.alipay-eco.com, DNS:alipay-eco.com, DNS:*.ant-financial.com, DNS:ant-financial.com, DNS:*.ant-open.com, DNS:ant-open.com, DNS:*.ant-biz.com, DNS:ant-biz.com, DNS:*.antfortune.com, DNS:antfortune.com, DNS:*.antgroup.com, DNS:antgroup.com, DNS:*.antsdaq.com, DNS:antsdaq.com, DNS:*.ebuckler.com, DNS:ebuckler.com, DNS:*.mayiyunbao.com, DNS:mayiyunbao.com, DNS:*.mybank.cn, DNS:mybank.cn, DNS:*.fund123.cn, DNS:fund123.cn, DNS:*.zmxy.com.cn, DNS:payment.sinopayment.com.cn, DNS:zmxy.com.cn, DNS:*.zhisheng.com, DNS:*.alipay.hk, DNS:*.antfin.com, DNS:*.xin.xin, DNS:miniapp.open.alipay.com, DNS:*.open.alipay.com, DNS:*.antfin-inc.com, DNS:antfin-inc.com, DNS:ssdata.com, DNS:*.ssdata.com, DNS:*.yidun.com, DNS:yidun.com, DNS:*.huijucai.com, DNS:*.aa.zamcs.com, DNS:*.zamcs.com, DNS:*.alipay.cn, DNS:alipay.cn, DNS:*.antgroup-inc.cn, DNS:antgroup-inc.cn, DNS:*.alipay.com.cn, DNS:alipay.com.cn, DNS:*.open.alipay.com.cn, DNS:open.alipay.com.cn); robots.txt unavailable; cannot check Sitemap reference"
+       "detail": "GET /sitemap.xml network error: TypeError: fetch failed (ERR_TLS_CERT_ALTNAME_INVALID: Hostname/IP does not match certificate's altnames: Host: alipaydns.com. is not in the cert's altnames: DNS:*.alipay.com, DNS:alipay.com, DNS:*.alipay-cloud.com, DNS:alipay-cloud.com, DNS:*.alipayplus.com, DNS:alipayplus.com, DNS:*.alipay-eco.com, DNS:alipay-eco.com, DNS:*.ant-financial.com, DNS:ant-financial.com, DNS:*.ant-open.com, DNS:ant-open.com, DNS:*.ant-biz.com, DNS:ant-biz.com, DNS:*.antfortune.com, DNS:antfortune.com, DNS:*.antgroup.com, DNS:antgroup.com, DNS:*.antsdaq.com, DNS:antsdaq.com, DNS:*.ebuckler.com, DNS:ebuckler.com, DNS:*.mayiyunbao.com, DNS:mayiyunbao.com, DNS:*.mybank.cn, DNS:mybank.cn, DNS:*.fund123.cn, DNS:fund123.cn, DNS:*.zmxy.com.cn, DNS:payment.sinopayment.com.cn, DNS:zmxy.com.cn, DNS:*.zhisheng.com, DNS:*.alipay.hk, DNS:*.antfin.com, DNS:*.xin.xin, DNS:miniapp.open.alipay.com, DNS:*.open.alipay.com, DNS:*.antfin-inc.com, DNS:antfin-inc.com, DNS:ssdata.com, DNS:*.ssdata.com, DNS:*.yidun.com, DNS:yidun.com, DNS:*.huijucai.com, DNS:*.aa.zamcs.com, DNS:*.zamcs.com, DNS:*.alipay.cn, DNS:alipay.cn, DNS:*.antgroup-inc.cn, DNS:antgroup-inc.cn, DNS:*.alipay.com.cn, DNS:alipay.com.cn, DNS:*.open.alipay.com.cn, DNS:open.alipay.com.cn); robots.txt unavailable or non-2xx; cannot check Sitemap reference"
       }
      },
      {
@@ -170,10 +170,10 @@
       "name": "Public API",
       "awarded": 0,
       "max": 8,
-      "status": "unknown",
+      "status": "fail",
       "evidence": {
-       "source": "openapi probe + homepage HTML",
-       "detail": "OpenAPI not found; API docs not found; homepage unavailable"
+       "source": "llms.txt + homepage HTML + OpenAPI probe",
+       "detail": "no public-API evidence; no API documentation entry point; OpenAPI not found"
       }
      },
      {
@@ -184,8 +184,8 @@
       "max": 4,
       "status": "unknown",
       "evidence": {
-       "source": "GET /agents.md, /ai.txt + homepage HTML",
-       "detail": "agents.md not probed; ai.txt not probed; homepage unavailable"
+       "source": "GET /agents.md + /llms.txt",
+       "detail": "agents.md not probed; llms.txt HTTP undefined"
       }
      },
      {
