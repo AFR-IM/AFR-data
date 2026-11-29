@@ -1,0 +1,262 @@
+{
+  "signals": {
+    "domain": "metacpan.org",
+    "fetchedAt": "2026-11-29T04:25:37.912Z",
+    "scannerVersion": "scanner-0.3.0",
+    "robots": {
+      "status": 200,
+      "body": "# Stop anything going into these locations\nUser-agent: *\nDisallow: /login/\nDisallow: */diff/\nDisallow: */source/\nDisallow: */source\nDisallow: */raw/\nDisallow: /account/\nDisallow: /search\n\n# Do not allow changing the default per page as is not useful\nDisallow: /*?*size=*\n\nSitemap: https://metacpan.org/sitemap-authors.xml.gz\nSitemap: https://metacpan.org/sitemap-releases.xml.gz\n\n# Stop the bots - using signalsciences to block",
+      "url": "https://metacpan.org/robots.txt"
+    },
+    "llms": {
+      "status": 200,
+      "body": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta\n      http-equiv=\"Content-Security-Policy\"\n      content=\"default-src 'self'; img-src 'self' data:; media-src 'self' data:; object-src 'none'; style-src 'self' 'sha256-o4vzfmmUENEg4chMjjRP9EuW9ucGnGIGVdbl8d0SHQQ='; script-src 'self' 'sha256-a9bHdQGvRzDwDVzx8m+Rzw+0FHZad8L0zjtBwkxOIz4=';\"\n    />\n    <link\n      href=\"/_fs-ch-1T1wmsGaOgGaSxcX/assets/inter-var.woff2\"\n      rel=\"preload\"\n      as=\"font\"\n      type=\"font/woff2\"\n      crossorigin\n    />\n    <link href=\"/_fs-ch-1T1wmsGaOgGaSxcX/assets/styles.css\" rel=\"stylesheet\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <title>Client Challenge</title>\n    <style>\n      #loading-error {\n        font-size: 16px;\n        font-family: 'Inter', sans-serif;\n        margin-top: 10px;\n        margin-left: 10px;\n        display: none;\n      }\n    </style>\n  </head>\n  <body>\n    <noscript>\n      <div class=\"noscript-container\">\n        <div class=\"noscript-content\">\n          <img\n            src=\"/_fs-ch-1T1wmsGaOgGaSxcX/assets/errorIcon.svg\"\n            alt=\"\"\n            role=\"presentation\"\n            class=\"error-icon\"\n          />\n          <span class=\"noscript-span\"\n            >JavaScript is disabled in your browser.</span\n          >\n          <p>Please enable JavaScript to proceed.</p>\n        </div>\n      </div>\n    </noscript>\n    <div id=\"loading-error\" role=\"alert\" aria-live=\"polite\">\n      A required part of this site couldn’t load. This may be due to a browser\n      extension, network issues, or browser settings. Please check your\n      connection, disable any ad blockers, or try using a different browser.\n    </div>\n    <script>\n      function loadScript(src) {\n        return new Promise((resolve, reject) => {\n          const script = document.createElement('script');\n          script.onload = resolve;\n          script.onerror = (event) => {\n            console.error('Script load error event:', event);\n            document.getElementById('loading-error').style.display = 'block';\n            reject(\n              new Error(\n                `Failed to load script: ${src}, Please contact the service administrator.`\n              )\n            );\n          };\n          script.src = src;\n          document.body.appendChild(script);\n        });\n      }\n\n      loadScript('/_fs-ch-1T1wmsGaOgGaSxcX/errors.js')\n        .then(() => {\n          const script = document.createElement('script');\n          script.src = '/_fs-ch-1T1wmsGaOgGaSxcX/script.js?reload=true';\n          script.onerror = (event) => {\n            console.error('Script load error event:', event);\n            const errorMsg = new Error(\n              `Failed to load script: ${script.src}. Please contact the service administrator.`\n            );\n            console.error(errorMsg);\n            handleScriptError();\n          };\n          document.body.appendChild(script);\n        })\n        .catch((error) => {\n          console.error(error);\n        });\n    </script>\n  </body>\n</html>\n",
+      "url": "https://metacpan.org/llms.txt"
+    },
+    "llmsFull": {
+      "status": 200,
+      "body": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta\n      http-equiv=\"Content-Security-Policy\"\n      content=\"default-src 'self'; img-src 'self' data:; media-src 'self' data:; object-src 'none'; style-src 'self' 'sha256-o4vzfmmUENEg4chMjjRP9EuW9ucGnGIGVdbl8d0SHQQ='; script-src 'self' 'sha256-a9bHdQGvRzDwDVzx8m+Rzw+0FHZad8L0zjtBwkxOIz4=';\"\n    />\n    <link\n      href=\"/_fs-ch-1T1wmsGaOgGaSxcX/assets/inter-var.woff2\"\n      rel=\"preload\"\n      as=\"font\"\n      type=\"font/woff2\"\n      crossorigin\n    />\n    <link href=\"/_fs-ch-1T1wmsGaOgGaSxcX/assets/styles.css\" rel=\"stylesheet\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <title>Client Challenge</title>\n    <style>\n      #loading-error {\n        font-size: 16px;\n        font-family: 'Inter', sans-serif;\n        margin-top: 10px;\n        margin-left: 10px;\n        display: none;\n      }\n    </style>\n  </head>\n  <body>\n    <noscript>\n      <div class=\"noscript-container\">\n        <div class=\"noscript-content\">\n          <img\n            src=\"/_fs-ch-1T1wmsGaOgGaSxcX/assets/errorIcon.svg\"\n            alt=\"\"\n            role=\"presentation\"\n            class=\"error-icon\"\n          />\n          <span class=\"noscript-span\"\n            >JavaScript is disabled in your browser.</span\n          >\n          <p>Please enable JavaScript to proceed.</p>\n        </div>\n      </div>\n    </noscript>\n    <div id=\"loading-error\" role=\"alert\" aria-live=\"polite\">\n      A required part of this site couldn’t load. This may be due to a browser\n      extension, network issues, or browser settings. Please check your\n      connection, disable any ad blockers, or try using a different browser.\n    </div>\n    <script>\n      function loadScript(src) {\n        return new Promise((resolve, reject) => {\n          const script = document.createElement('script');\n          script.onload = resolve;\n          script.onerror = (event) => {\n            console.error('Script load error event:', event);\n            document.getElementById('loading-error').style.display = 'block';\n            reject(\n              new Error(\n                `Failed to load script: ${src}, Please contact the service administrator.`\n              )\n            );\n          };\n          script.src = src;\n          document.body.appendChild(script);\n        });\n      }\n\n      loadScript('/_fs-ch-1T1wmsGaOgGaSxcX/errors.js')\n        .then(() => {\n          const script = document.createElement('script');\n          script.src = '/_fs-ch-1T1wmsGaOgGaSxcX/script.js?reload=true';\n          script.onerror = (event) => {\n            console.error('Script load error event:', event);\n            const errorMsg = new Error(\n              `Failed to load script: ${script.src}. Please contact the service administrator.`\n            );\n            console.error(errorMsg);\n            handleScriptError();\n          };\n          document.body.appendChild(script);\n        })\n        .catch((error) => {\n          console.error(error);\n        });\n    </script>\n  </body>\n</html>\n",
+      "url": "https://metacpan.org/llms-full.txt"
+    },
+    "homepage": {
+      "status": 200,
+      "body": "<!DOCTYPE html>\n<html lang=\"en-US\">\n    <head>\n        <script src=\"/static/js/theme-init.js\" blocking=\"render\"></script>\n        <title>Search the CPAN - metacpan.org</title>\n        <link rel=\"preload\" as=\"fetch\" href=\"/account/login_status\" crossorigin=\"anonymous\" />\n        <link href=\"/assets/style-LKDWQC6I.css\" rel=\"stylesheet\" type=\"text/css\">\n        <script src=\"/assets/main-XRSXHD5G.js\" type=\"module\"></script>\n        <link rel=\"alternate\" type=\"application/rss+xml\" title=\"Recent CPAN Uploads - MetaCPAN\" href=\"/recent.rss\" />\n        <link rel=\"canonical\" href=\"https://metacpan.org/\" />\n        <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=5\">\n        <link rel=\"shortcut icon\" href=\"/static/icons/favicon.ico\">\n        <link rel=\"apple-touch-icon\" sizes=\"152x152\" href=\"/static/icons/apple-touch-icon.png\">\n        <link rel=\"search\" href=\"/static/opensearch.xml\" type=\"application/opensearchdescription+xml\" title=\"MetaCPAN\">\n<meta property=\"og:site_name\"   content=\"MetaCPAN\" />\n<meta name=\"twitter:site\"       content=\"@metacpan\" />\n<meta property=\"og:type\"        content=\"article\" />\n<meta name=\"twitter:card\"       content=\"summary\" />\n<meta property=\"og:url\"         content=\"https://metacpan.org/\" />\n<meta property=\"og:title\"       content=\"\" />\n<meta property=\"og:image\"       content=\"https://metacpan.org/static/images/og.png\" />\n    </head>\n    <body>\n        <nav class=\"navbar\" aria-label=\"Main navigation\">\n            <div class=\"header-logo-large d-none d-sm-block\">\n              <a href=\"/\" tabindex=\"0\">\n                <svg class=\"logo\" role=\"img\" aria-label=\"MetaCPAN\">\n                  <use class=\"logo\" href=\"/static/images/metacpan-logo.svg#logo\" />\n                </svg>\n              </a>\n            </div>\n            <div class=\"header-logo-icon d-block d-sm-none\">\n              <a href=\"/\">\n                <svg class=\"logo\" role=\"img\" aria-label=\"MetaCPAN\">\n                  <use class=\"logo\" href=\"/static/images/metacpan-logo.svg#dots\" />\n                </svg>\n              </a>\n            </div>\n            <ul class=\"nav navbar-nav navbar-right ms-auto\">\n                <li>\n                    <button type=\"button\" class=\"theme-toggle\" aria-label=\"Toggle dark mode\">\n                        <i class=\"fas fa-moon\" aria-hidden=\"true\"></i>\n                    </button>\n                </li>\n                <li class=\"d-block d-md-none\">\n                    <button type=\"button\" class=\"searchbar-btn\" aria-label=\"Search\">\n                        <i class=\"fa fa-search button-fa-icon\" aria-hidden=\"true\"></i>\n                    </button>\n                </li>\n                <li class=\"dropdown login-dropdown show-logged-in\">\n                    <button type=\"button\" class=\"dropdown-toggle\" data-bs-toggle=\"dropdown\" aria-label=\"Account\" aria-expanded=\"false\">\n                      <i class=\"fa fa-user button-fa-icon logged-in-icon\" aria-hidden=\"true\"></i>\n                      <i class=\"fas fa-chevron-down\" aria-hidden=\"true\"></i>\n                    </button>\n                    <ul class=\"dropdown-menu dropdown-menu-end\">\n                        <li><a class=\"dropdown-item\" href=\"/account/identities\">Identities</a></li>\n                        <li><a class=\"dropdown-item\" href=\"/account/profile\">Profile</a></li>\n                        <li><a class=\"dropdown-item\" href=\"/account/favorite/list\">Favorites</a></li>\n                        <li>\n                            <button type=\"button\" class=\"dropdown-item logout-button\">\n                              Logout\n                            </button>\n                        </li>\n                    </ul>\n                </li>\n                <li class=\"dropdown login-dropdown show-logged-out\">\n                    <button type=\"button\" class=\"dropdown-toggle\" data-bs-toggle=\"dropdown\" aria-label=\"Login\" aria-expanded=\"false\">\n                      <i class=\"fa fa-user button-fa-icon avatar-placeholder\" aria-hidden=\"true\"></i>\n                      <i class=\"fas fa-chevron-down\" aria-hidden=\"true\"></i>\n                    </button>\n                    <ul class=\"dropdown-menu dropdown-menu-end\">\n                        <li>\n                            <a class=\"dropdown-item\" href=\"/login/github\">\n                                <i class=\"fab fa-github fa-fw\" aria-hidden=\"true\"></i>\n                                GitHub\n                            </a>\n                        </li>\n                        <li>\n                            <a class=\"dropdown-item\" href=\"/login/google\">\n                                <i class=\"fab fa-google fa-fw\" aria-hidden=\"true\"></i>\n                                Google\n                            </a>\n                        </li>\n                    </ul>\n                </li>\n                <li class=\"dropdown login-dropdown hide-logged-in hide-logged-out\">\n                    <button aria-label=\"Account\">\n                      <i class=\"fa fa-user button-fa-icon\" aria-hidden=\"true\"></i>\n                    </button>\n                </li>\n            </ul>\n        </nav>\n        <div class=\"page-content \">\n          <div id=\"perl-ad-target\" class=\"top-notify-banner perl-ad-target\">\n          </div>\n          <nav class=\"sidebar\" aria-label=\"Section navigation\">\n          </nav>\n          <div class=\"content-navigation\">\n          </div>\n          <main class=\" home\">\n<script type=\"application/ld+json\">\n[\n  {\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"WebSite\",\n    \"name\": \"MetaCPAN\",\n    \"url\": \"/\",\n    \"image\": \"/static/images/dots.svg\",\n    \"potentialAction\": {\n      \"@type\": \"SearchAction\",\n      \"target\": \"/search?q={query}\",\n      \"query-input\": \"required name=query\",\n      \"query\": \"required\"\n    }\n  }\n]\n</script>\n\n  <div class=\"home-hero\">\n    <div class=\"hero-logo\">\n      <img src=\"/static/images/metacpan-logo.svg\" alt=\"MetaCPAN\" />\n    </div>\n    <h4>A search engine for <a href=\"https://www.cpan.org\">CPAN</a></h4>\n    <form action=\"/search\" class=\"search-form\" role=\"search\">\n      <input type=\"hidden\" name=\"size\" id=\"metacpan_search-size\" value=\"20\">\n      <div class=\"mb-3\">\n          <div class=\"search-group\">\n            <i class=\"fa fa-search\" aria-hidden=\"true\"></i>\n            <input type=\"text\" name=\"q\" placeholder=\"Search the CPAN\" size=\"41\" autofocus=\"autofocus\" autocorrect=\"off\" autocapitalize=\"off\" spellcheck=\"false\" id=\"metacpan_search-input\" class=\"form-control\">\n          </div>\n      </div>\n      <a href=\"#\" class=\"keyboard-shortcuts\">Keyboard Shortcuts</a>\n    </form>\n\n    <div>\n      <div class=\"row text-center justify-content-center\">\n         <div class=\"alert alert-info d-inline-block w-auto\">\n              <strong><a href=\"/about/sponsors/become\">Help us - Sponsor MetaCPAN</a></strong>\n         </div>\n      </div>\n    </div>\n\n    <span class=\"helper-blurb\">Just getting started with Perl? Try these <a target=\"_blank\" rel=\"noopener\" href=\"https://www.perl.org/learn.html\">free learning resources</a> from the Perl community</span>\n  </div>\n          </main>\n          <div class=\"content-pagination\">\n          </div>\n        </div>\n        <footer class=\"footer\">\n          <div class=\"footer-container\">\n            <div class=\"footer-social\">\n              <div class=\"footer-link footer-logo\">\n                <a href=\"/\">\n                  <svg class=\"logo\" role=\"img\" aria-label=\"MetaCPAN\">\n                    <use href=\"/static/images/metacpan-logo.svg#logo\" />\n                  </svg>\n                </a>\n              </div>\n              <a class=\"footer-social-link\" href=\"https://github.com/metacpan\" aria-label=\"MetaCPAN on GitHub\">\n                <i class=\"fab fa-github-square\" aria-hidden=\"true\"></i>\n              </a>\n              <a class=\"footer-social-link\" href=\"https://fosstodon.org/@metacpan\" aria-label=\"MetaCPAN on Mastodon\">\n                <i class=\"fab fa-mastodon\" aria-hidden=\"true\"></i>\n              </a>\n            </div>\n            <div class=\"footer-links\">\n              <div class=\"footer-link\">\n                  <a href=\"/about\">About</a>\n              </div>\n              <div class=\"footer-link\">\n                  <a href=\"/about/sponsors\">Sponsor</a>\n              </div>\n              <div class=\"footer-link\">\n                  <a href=\"https://grep.metacpan.org\">grep::cpan</a>\n              </div>\n              <div class=\"footer-link\">\n                  <a href=\"/recent\">Recent</a>\n              </div>\n              <div class=\"footer-link\">\n                  <a href=\"/about/faq\">FAQ</a>\n              </div>\n              <div class=\"footer-link\">\n                  <a href=\"/tools\">Tools</a>\n              </div>\n              <div class=\"footer-link\">\n                  <a href=\"https://api.metacpan.org/\">API</a>\n              </div>\n              <div class=\"footer-link\">\n                  <a href=\"https://www.perl.org/\">Perl.org</a>\n              </div>\n            </div>\n            <div class=\"footer-sponsors\">\n              <div class=\"footer-sponsor-row\">\n                <!-- Keep until at least June 22, 2026 -->\n                <a class=\"footer-sponsor-link\" target=\"_blank\" href=\"https://www.bairesdev.com/sponsoring-open-source-projects/\" rel=\"noopener\" title=\"BairesDev\">\n                  <img class=\"footer-sponsor-bairesdev\" src=\"/static/images/sponsors/bairesdev.svg\" alt=\"BairesDev\" loading=\"lazy\">\n                </a>\n                <a class=\"footer-sponsor-link\" target=\"_blank\" href=\"https://www.bytemark.co.uk/\" rel=\"noopener\" title=\"Bytemark\">\n                  <img class=\"footer-sponsor-bytemark\" src=\"/static/images/sponsors/bytemark_logo.svg\" alt=\"Bytemark\" loading=\"lazy\">\n                </a>\n                <a class=\"footer-sponsor-link\" target=\"_blank\" href=\"https://www.datadoghq.com/\" rel=\"noopener\" title=\"Datadog\">\n                  <img class=\"footer-sponsor-datadog\" src=\"/static/images/sponsors/datadog.svg\" alt=\"Datadog\" loading=\"lazy\">\n                </a>\n                <a class=\"footer-sponsor-link\" target=\"_blank\" href=\"https://deriv.com/careers/\" rel=\"noopener\" title=\"Deriv\">\n                  <img class=\"footer-sponsor-deriv\" src=\"/static/images/sponsors/deriv.svg\" alt=\"Deriv\" loading=\"lazy\">\n                </a>\n                <a class=\"footer-sponsor-link\" target=\"_blank\" href=\"https://www.elastic.co/\" rel=\"noopener\" title=\"Elastic\">\n                  <img class=\"footer-sponsor-elastic\" src=\"/static/images/sponsors/elastic.svg\" alt=\"Elastic\" loading=\"lazy\">\n                </a>\n                <a class=\"footer-sponsor-link\" target=\"_blank\" href=\"https://www.fastly.com/\" rel=\"noopener\" title=\"Fastly\">\n                  <img class=\"footer-sponsor-fastly\" src=\"/static/images/sponsors/fastly_logo.svg\" alt=\"Fastly\" loading=\"lazy\">\n                </a>\n              </div>\n              <div class=\"footer-sponsor-row\">\n                <a class=\"footer-sponsor-link\" target=\"_blank\" href=\"https://geocode.xyz\" rel=\"noopener\" title=\"Geolytica\">\n                  <img class=\"footer-sponsor-geocode\" src=\"/static/images/sponsors/geocodelogo.svg\" alt=\"Geolytica\" loading=\"lazy\">\n                </a>\n                <a class=\"footer-sponsor-link\" target=\"_blank\" href=\"https://www.iban.com/\" rel=\"noopener\" title=\"IBAN\">\n                  <img class=\"footer-sponsor-iban\" src=\"/static/images/sponsors/iban-logo.png\" alt=\"IBAN\" loading=\"lazy\">\n                </a>\n                <!-- Keep until at least September 22, 2026 -->\n                <a class=\"footer-sponsor-link\" target=\"_blank\" href=\"https://www.instant-famous.com/\" rel=\"noopener\" title=\"Instant Famous\">\n                  <img class=\"footer-sponsor-instant-famous\" src=\"/static/images/sponsors/instant-famous-badge.svg\" alt=\"Instant Famous\" loading=\"lazy\">\n                </a>\n                <a class=\"footer-sponsor-link\" target=\"_blank\" href=\"https://www.liquidweb.com/\" rel=\"noopener\" title=\"Liquid Web\">\n                  <img class=\"footer-sponsor-liquidweb\" src=\"/static/images/sponsors/liquidweb_logo.png\" alt=\"Liquid Web\" loading=\"lazy\">\n                </a>\n                <a class=\"footer-sponsor-link\" target=\"_blank\" href=\"https://opencagedata.com\" rel=\"noopener\" title=\"OpenCage\">\n                  <img class=\"footer-sponsor-opencage\" src=\"/static/images/sponsors/open-cage.svg\" alt=\"OpenCage\" loading=\"lazy\">\n                </a>\n                <!-- Keep until at least March 1, 2027 -->\n                <a class=\"footer-sponsor-link\" target=\"_blank\" href=\"https://www.perlfoundation.org/\" rel=\"noopener\" title=\"The Perl and Raku Foundation\">\n                  <img class=\"footer-sponsor-tprf\" src=\"/static/images/sponsors/perl-onion.svg\" alt=\"The Perl and Raku Foundation\" loading=\"lazy\">\n                </a>\n              </div>\n            </div>\n          </div>\n        </footer>\n        <div class=\"modal fade\" tabindex=\"-1\" id=\"metacpan_keyboard-shortcuts\" aria-labelledby=\"keyboard-shortcuts-title\">\n          <div class=\"modal-dialog\">\n            <div class=\"modal-content\">\n              <div class=\"modal-header\">\n                <h4 class=\"modal-title\" id=\"keyboard-shortcuts-title\">Keyboard Shortcuts</h4>\n                <button type=\"button\" class=\"btn-close\" data-bs-dismiss=\"modal\" aria-label=\"Close\"></button>\n              </div>\n              <div class=\"modal-body row\">\n<div class=\"col-md-6\">\n  <table class=\"table keyboard-shortcuts\">\n    <thead>\n      <tr>\n        <th></th>\n        <th>Global</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td class=\"keys\">\n          <kbd>s</kbd>\n        </td>\n        <td>Focus search bar</td>\n      </tr>\n      <tr>\n        <td class=\"keys\">\n          <kbd>?</kbd>\n        </td>\n        <td>Bring up this help dialog</td>\n      </tr>\n    </tbody>\n  </table>\n\n  <table class=\"table keyboard-shortcuts\">\n    <thead>\n      <tr>\n        <th></th>\n        <th>GitHub</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td class=\"keys\">\n          <kbd>g</kbd> <kbd>p</kbd>\n        </td>\n        <td>Go to pull requests</td>\n      </tr>\n      <tr>\n        <td class=\"keys\">\n          <kbd>g</kbd> <kbd>i</kbd>\n        </td>\n        <td>Go to GitHub issues (only if GitHub is preferred repository)</td>\n      </tr>\n    </tbody>\n  </table>\n</div>\n\n<div class=\"col-md-6\">\n  <table class=\"table keyboard-shortcuts\">\n    <thead>\n      <tr>\n        <th></th>\n        <th>POD</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td class=\"keys\">\n          <kbd>g</kbd> <kbd>a</kbd>\n        </td>\n        <td>Go to author</td>\n      </tr>\n      <tr>\n        <td class=\"keys\">\n          <kbd>g</kbd> <kbd>c</kbd>\n        </td>\n        <td>Go to changes</td>\n      </tr>\n      <tr>\n        <td class=\"keys\">\n          <kbd>g</kbd> <kbd>i</kbd>\n        </td>\n        <td>Go to issues</td>\n      </tr>\n      <tr>\n        <td class=\"keys\">\n          <kbd>g</kbd> <kbd>d</kbd>\n        </td>\n        <td>Go to dist</td>\n      </tr>\n      <tr>\n        <td class=\"keys\">\n          <kbd>g</kbd> <kbd>r</kbd>\n        </td>\n        <td>Go to repository/SCM</td>\n      </tr>\n      <tr>\n        <td class=\"keys\">\n          <kbd>g</kbd> <kbd>s</kbd>\n        </td>\n        <td>Go to source</td>\n      </tr>\n      <tr>\n        <td class=\"keys\">\n          <kbd>g</kbd> <kbd>b</kbd>\n        </td>\n        <td>Go to file browse</td>\n      </tr>\n\n    </tbody>\n  </table>\n</div>\n\n<div class=\"col-md-12\">\n  <table class=\"table keyboard-shortcuts\">\n    <thead>\n      <tr>\n        <th>Search terms</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td><em>module:</em> (e.g. <a href=\"/search?q=module%3APlugin\">module:Plugin</a>)</td>\n      </tr>\n      <tr>\n        <td><em>distribution:</em> (e.g. <a href=\"/search?q=distribution%3ADancer+auth\">distribution:Dancer auth</a>)</td>\n      </tr>\n      <tr>\n        <td><em>author:</em> (e.g. <a href=\"/search?q=author%3ASONGMU+Redis\">author:SONGMU Redis</a>)</td>\n      </tr>\n      <tr>\n        <td><em>version:</em> (e.g. <a href=\"/search?q=version%3A1.00\">version:1.00</a>)</td>\n      </tr>\n    </tbody>\n  </table>\n</div>\n              </div>\n\n            </div>\n          </div>\n        </div>\n    </body>\n</html>\n",
+      "url": "https://metacpan.org/",
+      "title": "Search the CPAN - metacpan.org",
+      "lang": "en-US",
+      "meta": {
+        "ogSiteName": "MetaCPAN"
+      }
+    },
+    "sitemap": {
+      "status": 200,
+      "body": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta\n      http-equiv=\"Content-Security-Policy\"\n      content=\"default-src 'self'; img-src 'self' data:; media-src 'self' data:; object-src 'none'; style-src 'self' 'sha256-o4vzfmmUENEg4chMjjRP9EuW9ucGnGIGVdbl8d0SHQQ='; script-src 'self' 'sha256-a9bHdQGvRzDwDVzx8m+Rzw+0FHZad8L0zjtBwkxOIz4=';\"\n    />\n    <link\n      href=\"/_fs-ch-1T1wmsGaOgGaSxcX/assets/inter-var.woff2\"\n      rel=\"preload\"\n      as=\"font\"\n      type=\"font/woff2\"\n      crossorigin\n    />\n    <link href=\"/_fs-ch-1T1wmsGaOgGaSxcX/assets/styles.css\" rel=\"stylesheet\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <title>Client Challenge</title>\n    <style>\n      #loading-error {\n        font-size: 16px;\n        font-family: 'Inter', sans-serif;\n        margin-top: 10px;\n        margin-left: 10px;\n        display: none;\n      }\n    </style>\n  </head>\n  <body>\n    <noscript>\n      <div class=\"noscript-container\">\n        <div class=\"noscript-content\">\n          <img\n            src=\"/_fs-ch-1T1wmsGaOgGaSxcX/assets/errorIcon.svg\"\n            alt=\"\"\n            role=\"presentation\"\n            class=\"error-icon\"\n          />\n          <span class=\"noscript-span\"\n            >JavaScript is disabled in your browser.</span\n          >\n          <p>Please enable JavaScript to proceed.</p>\n        </div>\n      </div>\n    </noscript>\n    <div id=\"loading-error\" role=\"alert\" aria-live=\"polite\">\n      A required part of this site couldn’t load. This may be due to a browser\n      extension, network issues, or browser settings. Please check your\n      connection, disable any ad blockers, or try using a different browser.\n    </div>\n    <script>\n      function loadScript(src) {\n        return new Promise((resolve, reject) => {\n          const script = document.createElement('script');\n          script.onload = resolve;\n          script.onerror = (event) => {\n            console.error('Script load error event:', event);\n            document.getElementById('loading-error').style.display = 'block';\n            reject(\n              new Error(\n                `Failed to load script: ${src}, Please contact the service administrator.`\n              )\n            );\n          };\n          script.src = src;\n          document.body.appendChild(script);\n        });\n      }\n\n      loadScript('/_fs-ch-1T1wmsGaOgGaSxcX/errors.js')\n        .then(() => {\n          const script = document.createElement('script');\n          script.src = '/_fs-ch-1T1wmsGaOgGaSxcX/script.js?reload=true';\n          script.onerror = (event) => {\n            console.error('Script load error event:', event);\n            const errorMsg = new Error(\n              `Failed to load script: ${script.src}. Please contact the service administrator.`\n            );\n            console.error(errorMsg);\n            handleScriptError();\n          };\n          document.body.appendChild(script);\n        })\n        .catch((error) => {\n          console.error(error);\n        });\n    </script>\n  </body>\n</html>\n",
+      "url": "https://metacpan.org/sitemap-authors.xml.gz"
+    },
+    "agentsMd": {
+      "status": 200,
+      "body": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta\n      http-equiv=\"Content-Security-Policy\"\n      content=\"default-src 'self'; img-src 'self' data:; media-src 'self' data:; object-src 'none'; style-src 'self' 'sha256-o4vzfmmUENEg4chMjjRP9EuW9ucGnGIGVdbl8d0SHQQ='; script-src 'self' 'sha256-a9bHdQGvRzDwDVzx8m+Rzw+0FHZad8L0zjtBwkxOIz4=';\"\n    />\n    <link\n      href=\"/_fs-ch-1T1wmsGaOgGaSxcX/assets/inter-var.woff2\"\n      rel=\"preload\"\n      as=\"font\"\n      type=\"font/woff2\"\n      crossorigin\n    />\n    <link href=\"/_fs-ch-1T1wmsGaOgGaSxcX/assets/styles.css\" rel=\"stylesheet\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <title>Client Challenge</title>\n    <style>\n      #loading-error {\n        font-size: 16px;\n        font-family: 'Inter', sans-serif;\n        margin-top: 10px;\n        margin-left: 10px;\n        display: none;\n      }\n    </style>\n  </head>\n  <body>\n    <noscript>\n      <div class=\"noscript-container\">\n        <div class=\"noscript-content\">\n          <img\n            src=\"/_fs-ch-1T1wmsGaOgGaSxcX/assets/errorIcon.svg\"\n            alt=\"\"\n            role=\"presentation\"\n            class=\"error-icon\"\n          />\n          <span class=\"noscript-span\"\n            >JavaScript is disabled in your browser.</span\n          >\n          <p>Please enable JavaScript to proceed.</p>\n        </div>\n      </div>\n    </noscript>\n    <div id=\"loading-error\" role=\"alert\" aria-live=\"polite\">\n      A required part of this site couldn’t load. This may be due to a browser\n      extension, network issues, or browser settings. Please check your\n      connection, disable any ad blockers, or try using a different browser.\n    </div>\n    <script>\n      function loadScript(src) {\n        return new Promise((resolve, reject) => {\n          const script = document.createElement('script');\n          script.onload = resolve;\n          script.onerror = (event) => {\n            console.error('Script load error event:', event);\n            document.getElementById('loading-error').style.display = 'block';\n            reject(\n              new Error(\n                `Failed to load script: ${src}, Please contact the service administrator.`\n              )\n            );\n          };\n          script.src = src;\n          document.body.appendChild(script);\n        });\n      }\n\n      loadScript('/_fs-ch-1T1wmsGaOgGaSxcX/errors.js')\n        .then(() => {\n          const script = document.createElement('script');\n          script.src = '/_fs-ch-1T1wmsGaOgGaSxcX/script.js?reload=true';\n          script.onerror = (event) => {\n            console.error('Script load error event:', event);\n            const errorMsg = new Error(\n              `Failed to load script: ${script.src}. Please contact the service administrator.`\n            );\n            console.error(errorMsg);\n            handleScriptError();\n          };\n          document.body.appendChild(script);\n        })\n        .catch((error) => {\n          console.error(error);\n        });\n    </script>\n  </body>\n</html>\n",
+      "url": "https://metacpan.org/agents.md"
+    },
+    "openapi": {
+      "probed": true,
+      "found": false,
+      "urls": []
+    },
+    "apiDocs": {
+      "found": false,
+      "urls": []
+    },
+    "mcp": {
+      "probed": true,
+      "found": true,
+      "urls": [
+        "https://metacpan.org/.well-known/mcp"
+      ]
+    },
+    "aiTxt": {
+      "status": 200,
+      "body": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta\n      http-equiv=\"Content-Security-Policy\"\n      content=\"default-src 'self'; img-src 'self' data:; media-src 'self' data:; object-src 'none'; style-src 'self' 'sha256-o4vzfmmUENEg4chMjjRP9EuW9ucGnGIGVdbl8d0SHQQ='; script-src 'self' 'sha256-a9bHdQGvRzDwDVzx8m+Rzw+0FHZad8L0zjtBwkxOIz4=';\"\n    />\n    <link\n      href=\"/_fs-ch-1T1wmsGaOgGaSxcX/assets/inter-var.woff2\"\n      rel=\"preload\"\n      as=\"font\"\n      type=\"font/woff2\"\n      crossorigin\n    />\n    <link href=\"/_fs-ch-1T1wmsGaOgGaSxcX/assets/styles.css\" rel=\"stylesheet\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    <title>Client Challenge</title>\n    <style>\n      #loading-error {\n        font-size: 16px;\n        font-family: 'Inter', sans-serif;\n        margin-top: 10px;\n        margin-left: 10px;\n        display: none;\n      }\n    </style>\n  </head>\n  <body>\n    <noscript>\n      <div class=\"noscript-container\">\n        <div class=\"noscript-content\">\n          <img\n            src=\"/_fs-ch-1T1wmsGaOgGaSxcX/assets/errorIcon.svg\"\n            alt=\"\"\n            role=\"presentation\"\n            class=\"error-icon\"\n          />\n          <span class=\"noscript-span\"\n            >JavaScript is disabled in your browser.</span\n          >\n          <p>Please enable JavaScript to proceed.</p>\n        </div>\n      </div>\n    </noscript>\n    <div id=\"loading-error\" role=\"alert\" aria-live=\"polite\">\n      A required part of this site couldn’t load. This may be due to a browser\n      extension, network issues, or browser settings. Please check your\n      connection, disable any ad blockers, or try using a different browser.\n    </div>\n    <script>\n      function loadScript(src) {\n        return new Promise((resolve, reject) => {\n          const script = document.createElement('script');\n          script.onload = resolve;\n          script.onerror = (event) => {\n            console.error('Script load error event:', event);\n            document.getElementById('loading-error').style.display = 'block';\n            reject(\n              new Error(\n                `Failed to load script: ${src}, Please contact the service administrator.`\n              )\n            );\n          };\n          script.src = src;\n          document.body.appendChild(script);\n        });\n      }\n\n      loadScript('/_fs-ch-1T1wmsGaOgGaSxcX/errors.js')\n        .then(() => {\n          const script = document.createElement('script');\n          script.src = '/_fs-ch-1T1wmsGaOgGaSxcX/script.js?reload=true';\n          script.onerror = (event) => {\n            console.error('Script load error event:', event);\n            const errorMsg = new Error(\n              `Failed to load script: ${script.src}. Please contact the service administrator.`\n            );\n            console.error(errorMsg);\n            handleScriptError();\n          };\n          document.body.appendChild(script);\n        })\n        .catch((error) => {\n          console.error(error);\n        });\n    </script>\n  </body>\n</html>\n",
+      "url": "https://metacpan.org/ai.txt"
+    },
+    "aiFeatures": {
+      "chatWidget": false,
+      "aiSearch": false,
+      "developerConsole": false
+    }
+  },
+  "afr": {
+    "domain": "metacpan.org",
+    "engineVersion": "afr-1.6.0",
+    "scannerVersion": "scanner-0.3.0",
+    "scannedAt": "2026-11-29T04:25:37.912Z",
+    "score": 53,
+    "grade": "C",
+    "state": "scored",
+    "strategyTag": "Unconfigured",
+    "layers": [
+      {
+        "layer": "L1",
+        "name": "Reachability",
+        "awarded": 22.5,
+        "max": 35,
+        "checks": [
+          {
+            "id": "l1.robots.ai-policy",
+            "layer": "L1",
+            "name": "robots.txt AI crawler policy (14 UA families)",
+            "awarded": 12.5,
+            "max": 25,
+            "status": "partial",
+            "evidence": {
+              "source": "robots.txt",
+              "detail": "search-type 4.50/9 · hybrid 3.00/6 · training 5.00/10; strategy tag Unconfigured. Unconfigured examples: OAI-SearchBot, Claude-SearchBot, PerplexityBot."
+            }
+          },
+          {
+            "id": "l1.no-tech-wall",
+            "layer": "L1",
+            "name": "No technical wall for transparent AI UA",
+            "awarded": 5,
+            "max": 5,
+            "status": "pass",
+            "evidence": {
+              "source": "GET / (transparent AI UA)",
+              "detail": "GET / → 200"
+            }
+          },
+          {
+            "id": "l1.basic-availability",
+            "layer": "L1",
+            "name": "Basic availability",
+            "awarded": 5,
+            "max": 5,
+            "status": "pass",
+            "evidence": {
+              "source": "GET /",
+              "detail": "GET / → 200, full HTML document returned"
+            }
+          }
+        ]
+      },
+      {
+        "layer": "L2",
+        "name": "Legibility",
+        "awarded": 28.25,
+        "max": 40,
+        "checks": [
+          {
+            "id": "l2.llms-family",
+            "layer": "L2",
+            "name": "llms.txt family",
+            "awarded": 12,
+            "max": 14,
+            "status": "partial",
+            "evidence": {
+              "source": "GET /llms.txt, /llms-full.txt, homepage HTML",
+              "detail": "llms.txt 200 and non-empty; llms-full.txt 200; homepage has no llms.txt link"
+            }
+          },
+          {
+            "id": "l2.structured-data",
+            "layer": "L2",
+            "name": "Structured data (JSON-LD)",
+            "awarded": 8,
+            "max": 8,
+            "status": "pass",
+            "evidence": {
+              "source": "homepage HTML",
+              "detail": "JSON-LD blocks ×1; contains key schema.org type; JSON-LD parsable"
+            }
+          },
+          {
+            "id": "l2.semantic-html",
+            "layer": "L2",
+            "name": "Semantic HTML",
+            "awarded": 4.25,
+            "max": 8,
+            "status": "partial",
+            "evidence": {
+              "source": "homepage HTML",
+              "detail": "semantic landmarks 3/4; no h1; html[lang] present; body text 134 words (low)"
+            }
+          },
+          {
+            "id": "l2.sitemap",
+            "layer": "L2",
+            "name": "Sitemap",
+            "awarded": 3,
+            "max": 4,
+            "status": "partial",
+            "evidence": {
+              "source": "GET /sitemap.xml + robots.txt",
+              "detail": "GET /sitemap.xml → HTTP 200; robots.txt references a Sitemap; sitemap does not contain this site's URL"
+            }
+          },
+          {
+            "id": "l2.content-signals",
+            "layer": "L2",
+            "name": "Content signals",
+            "awarded": 1,
+            "max": 6,
+            "status": "partial",
+            "evidence": {
+              "source": "homepage HTML",
+              "detail": "title \"Search the CPAN - metacpan.org\"; missing/too-short meta description; no date signal; body text 134 words (low)"
+            }
+          }
+        ]
+      },
+      {
+        "layer": "L3",
+        "name": "Actionability",
+        "awarded": 2,
+        "max": 25,
+        "checks": [
+          {
+            "id": "l3.public-api",
+            "layer": "L3",
+            "name": "Public API",
+            "awarded": 0,
+            "max": 8,
+            "status": "fail",
+            "evidence": {
+              "source": "llms.txt + homepage HTML + OpenAPI probe",
+              "detail": "no public-API evidence; no API documentation entry point; OpenAPI not found"
+            }
+          },
+          {
+            "id": "l3.agent-instructions",
+            "layer": "L3",
+            "name": "Agent instructions",
+            "awarded": 2,
+            "max": 4,
+            "status": "partial",
+            "evidence": {
+              "source": "GET /agents.md + /llms.txt",
+              "detail": "agents.md reachable (2xx); llms.txt has no agent policy section"
+            }
+          },
+          {
+            "id": "l3.mcp",
+            "layer": "L3",
+            "name": "MCP interface",
+            "awarded": 0,
+            "max": 6,
+            "status": "unknown",
+            "evidence": {
+              "source": "MCP probe",
+              "detail": "MCP endpoint discovered: https://metacpan.org/.well-known/mcp — no verified tools/list handshake"
+            }
+          },
+          {
+            "id": "l3.site-ai-features",
+            "layer": "L3",
+            "name": "In-site AI features",
+            "awarded": 0,
+            "max": 7,
+            "status": "fail",
+            "evidence": {
+              "source": "homepage HTML heuristics",
+              "detail": "no in-site chat/assistant; no AI search; no developer console"
+            }
+          }
+        ]
+      }
+    ],
+    "breakdown": {
+      "l1.robots.ai-policy": 12.5,
+      "l1.no-tech-wall": 5,
+      "l1.basic-availability": 5,
+      "l2.llms-family": 12,
+      "l2.structured-data": 8,
+      "l2.semantic-html": 4.25,
+      "l2.sitemap": 3,
+      "l2.content-signals": 1,
+      "l3.public-api": 0,
+      "l3.agent-instructions": 2,
+      "l3.mcp": 0,
+      "l3.site-ai-features": 0
+    }
+  }
+}

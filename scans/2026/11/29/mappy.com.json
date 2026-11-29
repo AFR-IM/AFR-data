@@ -1,0 +1,261 @@
+{
+  "signals": {
+    "domain": "mappy.com",
+    "fetchedAt": "2026-11-29T05:18:28.044Z",
+    "scannerVersion": "scanner-0.3.0",
+    "robots": {
+      "status": 200,
+      "body": "\n\n# www.robotstxt.org/\n# www.google.com/support/webmasters/bin/answer.py?hl=en&answer=156449\n# Last update : 2024-11-25\n\nUser-agent: *\nDisallow: /utilisateur/\nDisallow: /roadbook\nDisallow: /geoentity/\nDisallow: /*/1000$\n\n# Bloquer les ressources à Adsbot\n\nUser-agent: AdsBot-Google\nDisallow: /assets/\n\nUser-agent: AdsBot-Google-Mobile\nDisallow: /assets/\n\n# Bloquer les robots des IA\n\nUser-agent: OAI-SearchBot\nDisallow: /poi/\nDisallow: /activite/\n\nUser-agent: ChatGPT-User\nDisallow: /poi/\nDisallow: /activite/\n\nUser-agent: GPTBot\nDisallow: /poi/\nDisallow: /activite/\n\nUser-agent: Google-Extended\nDisallow: /poi/\nDisallow: /activite/\n\nUser-agent: PerplexityBot\nDisallow: /poi/\nDisallow: /activite/\n\nUser-agent: ClaudeBot\nDisallow: /poi/\nDisallow: /activite/\n\nUser-agent: Claude-Web\nDisallow: /poi/\nDisallow: /activite/\n\nUser-agent: CCBot\nDisallow: /poi/\nDisallow: /activite/\n\nUser-agent: Anthropic\nDisallow: /poi/\nDisallow: /activite/\n\nUser-agent: Applebot-Extended\nDisallow: /poi/\nDisallow: /activite/\n\nUser-agent: Bytespider\nDisallow: /poi/\nDisallow: /activite/\n\nUser-agent: cohere-ai\nDisallow: /poi/\nDisallow: /activite/\n\nUser-agent: Diffbot\nDisallow: /poi/\nDisallow: /activite/\n\nUser-agent: FacebookBot\nDisallow: /poi/\nDisallow: /activite/\n",
+      "url": "https://en.mappy.com/robots.txt"
+    },
+    "llms": {
+      "status": 404,
+      "body": "<!DOCTYPE html>\n<html lang=\"fr\">\n  <head>\n    <title>Mappy - Page non trouvée</title>\n    <meta\n      name=\"viewport\"\n      content=\"width=device-width, minimum-scale=1.0, maximum-scale=1.0, initial-scale=1.0, user-scalable=no\"\n    />\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"https://assets.mappy.net/assets/css/app.217d8798c0f6f781f05f.css\" integrity=\"sha384-7b3NSVB8mv4ccnmeLDCpQ29pM49ResqGQ5wS2fxC9jd9slcAO8gmvAtZMvjCIKph\" crossorigin=\"anonymous\" />\n    <style type=\"text/css\">\n      .link {\n        text-decoration: none;\n        color: white;\n        cursor: default;\n        font: 14px 'Fira Sans';\n      }\n      .logo {\n        padding: 20px 0 17px 100px;\n        cursor: pointer;\n      }\n\n      @media screen and (max-width: 999px) {\n        .logo {\n          padding: 20px 0 17px;\n          text-align: center;\n        }\n      }\n      .bgLinear {\n        background: linear-gradient(to bottom, #63ad5b 0, #44a9bb 100%);\n      }\n      .content {\n        background: url('/assets/images/error404.c41bcd1a7594e2d5a70e.png') center no-repeat;\n        height: 572px;\n        text-align: center;\n      }\n      @media screen and (max-width: 999px) {\n        .content {\n          background-position: 30% center;\n        }\n      }\n      .message {\n        margin: 0 auto;\n        padding-top: 100px;\n      }\n      h1 {\n        display: block;\n        margin-bottom: 10px;\n        font-size: 44px;\n      }\n      h2 {\n        display: block;\n        font-size: 24px;\n        margin-bottom: 30px;\n      }\n      .button {\n        display: inline-block;\n        padding: 4px 8px;\n        height: 24px;\n        border-radius: 14px;\n        background: white;\n        font-weight: 500;\n        text-transform: uppercase;\n        color: #27a75b;\n        font-size: 14px;\n        line-height: 18px;\n        cursor: pointer;\n      }\n      .button:hover {\n        background: #51d558;\n        color: white;\n      }\n    </style>\n  </head>\n  <body>\n    <a href=\"/\" class=\"link\">\n      <div class=\"logo\">\n        <img src=\"/assets/images/logo-mappy.8da17bf4513914e43409.svg\" width=\"145\" height=\"33\" />\n      </div>\n      <div class=\"bgLinear\">\n        <div class=\"content\">\n          <div class=\"message\">\n            <h1>Oooups !</h1>\n            <h2>il semble que vous soyez perdu</h2>\n            <div class=\"button\">Retour à l'accueil</div>\n          </div>\n        </div>\n      </div>\n    </a>\n    \n    <script async src=\"https://tag.aticdn.net/509857/smarttag.js\"></script>\n    <script>\n      window.addEventListener('load', () => {\n        const tag = new window.ATInternet.Tracker.Tag({\n          secure: true,\n          cookieDomain: location.hostname.substring(location.hostname.indexOf('.')),\n          site: '509857'\n        })\n        const audienceTracking = localStorage.getItem('trackingOptOut')\n        if (audienceTracking === 'optout') {\n          tag.privacy?.setVisitorOptout()\n        } else if (audienceTracking === 'optin') {\n          tag.privacy?.setVisitorOptin()\n        } else {\n          tag.privacy?.setVisitorMode('cnil', 'exempt')\n        }\n        setTimeout(function () {\n          tag.events.send('page.display', {\"tag_version\":\"V3\",\"page\":\"Erreur404\",\"site_level2\":\"5\"});\n        }, 500);\n      }, false)\n    </script>\n\n  </body>\n</html>\n",
+      "url": "https://en.mappy.com/llms.txt"
+    },
+    "llmsFull": {
+      "status": 404,
+      "body": "<!DOCTYPE html>\n<html lang=\"fr\">\n  <head>\n    <title>Mappy - Page non trouvée</title>\n    <meta\n      name=\"viewport\"\n      content=\"width=device-width, minimum-scale=1.0, maximum-scale=1.0, initial-scale=1.0, user-scalable=no\"\n    />\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"https://assets.mappy.net/assets/css/app.217d8798c0f6f781f05f.css\" integrity=\"sha384-7b3NSVB8mv4ccnmeLDCpQ29pM49ResqGQ5wS2fxC9jd9slcAO8gmvAtZMvjCIKph\" crossorigin=\"anonymous\" />\n    <style type=\"text/css\">\n      .link {\n        text-decoration: none;\n        color: white;\n        cursor: default;\n        font: 14px 'Fira Sans';\n      }\n      .logo {\n        padding: 20px 0 17px 100px;\n        cursor: pointer;\n      }\n\n      @media screen and (max-width: 999px) {\n        .logo {\n          padding: 20px 0 17px;\n          text-align: center;\n        }\n      }\n      .bgLinear {\n        background: linear-gradient(to bottom, #63ad5b 0, #44a9bb 100%);\n      }\n      .content {\n        background: url('/assets/images/error404.c41bcd1a7594e2d5a70e.png') center no-repeat;\n        height: 572px;\n        text-align: center;\n      }\n      @media screen and (max-width: 999px) {\n        .content {\n          background-position: 30% center;\n        }\n      }\n      .message {\n        margin: 0 auto;\n        padding-top: 100px;\n      }\n      h1 {\n        display: block;\n        margin-bottom: 10px;\n        font-size: 44px;\n      }\n      h2 {\n        display: block;\n        font-size: 24px;\n        margin-bottom: 30px;\n      }\n      .button {\n        display: inline-block;\n        padding: 4px 8px;\n        height: 24px;\n        border-radius: 14px;\n        background: white;\n        font-weight: 500;\n        text-transform: uppercase;\n        color: #27a75b;\n        font-size: 14px;\n        line-height: 18px;\n        cursor: pointer;\n      }\n      .button:hover {\n        background: #51d558;\n        color: white;\n      }\n    </style>\n  </head>\n  <body>\n    <a href=\"/\" class=\"link\">\n      <div class=\"logo\">\n        <img src=\"/assets/images/logo-mappy.8da17bf4513914e43409.svg\" width=\"145\" height=\"33\" />\n      </div>\n      <div class=\"bgLinear\">\n        <div class=\"content\">\n          <div class=\"message\">\n            <h1>Oooups !</h1>\n            <h2>il semble que vous soyez perdu</h2>\n            <div class=\"button\">Retour à l'accueil</div>\n          </div>\n        </div>\n      </div>\n    </a>\n    \n    <script async src=\"https://tag.aticdn.net/509857/smarttag.js\"></script>\n    <script>\n      window.addEventListener('load', () => {\n        const tag = new window.ATInternet.Tracker.Tag({\n          secure: true,\n          cookieDomain: location.hostname.substring(location.hostname.indexOf('.')),\n          site: '509857'\n        })\n        const audienceTracking = localStorage.getItem('trackingOptOut')\n        if (audienceTracking === 'optout') {\n          tag.privacy?.setVisitorOptout()\n        } else if (audienceTracking === 'optin') {\n          tag.privacy?.setVisitorOptin()\n        } else {\n          tag.privacy?.setVisitorMode('cnil', 'exempt')\n        }\n        setTimeout(function () {\n          tag.events.send('page.display', {\"tag_version\":\"V3\",\"page\":\"Erreur404\",\"site_level2\":\"5\"});\n        }, 500);\n      }, false)\n    </script>\n\n  </body>\n</html>\n",
+      "url": "https://en.mappy.com/llms-full.txt"
+    },
+    "homepage": {
+      "status": 200,
+      "body": "<!DOCTYPE html><html lang=\"en\" prefix=\"og: http://ogp.me/ns#\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, minimum-scale=1.0, maximum-scale=1.0, initial-scale=1.0, user-scalable=no\"/><script async=\"\" type=\"text/javascript\" src=\"/front-services/detect-browser\"></script><script async=\"\" src=\"https://tag.aticdn.net/509857/smarttag.js\"></script><title>Mappy - Street plans, routes and maps in the United Kingdom</title><meta name=\"description\" content=\"Search for addresses, places, plan routes to prepare your journeys all over the United Kingdom\"/><meta property=\"og:title\" content=\"Mappy - Street plans, routes and maps in the United Kingdom\"/><meta property=\"og:description\" content=\"Search for addresses, places, plan routes to prepare your journeys all over the United Kingdom\"/><meta property=\"og:locale\" content=\"en-gb\"/><meta property=\"og:type\" content=\"website\"/><meta property=\"og:image\" content=\"https://en.mappy.com/assets/images/Mappy-310.9d24bd616bd88ba5371a.png\"/><link rel=\"alternate\" href=\"https://fr.mappy.com/\" hrefLang=\"fr\"/><link rel=\"alternate\" href=\"https://nl-be.mappy.com/\" hrefLang=\"nl\"/><link rel=\"alternate\" href=\"https://fr-be.mappy.com/\" hrefLang=\"fr-be\"/><link rel=\"alternate\" href=\"https://en.mappy.com/\" hrefLang=\"en\"/><link rel=\"canonical\" href=\"https://en.mappy.com/\"/><link rel=\"preload\" as=\"fetch\" crossorigin=\"anonymous\" href=\"/front-services/geoip\" media=\"(min-width: 999px)\"/><link rel=\"preconnect\" href=\"https://poiassets.mappy.net\"/><link rel=\"preconnect\" href=\"https://cdn.adgtw.orangeads.fr\"/><link rel=\"preload\" href=\"https://assets.mappy.net/assets/fonts/fira-sans-v16-latin-regular.684226288210a40c6acc.woff2\" as=\"font\" type=\"font/woff2\" crossorigin=\"anonymous\"/><link rel=\"preload\" href=\"https://assets.mappy.net/assets/fonts/fira-sans-v16-latin-500.6f2008a3bdf4b85d393b.woff2\" as=\"font\" type=\"font/woff2\" crossorigin=\"anonymous\"/><link rel=\"preload\" href=\"https://assets.mappy.net/assets/css/server.a2f93592b7102f64d536.css\" as=\"style\" integrity=\"sha384-0E1WpKoAQ0l4veg6/yvpmR41M00uNvlhkwWo5Ne8H0IGnyktp+YW5ZoZp+PrD5b3\" crossorigin=\"anonymous\"/><link data-chunk=\"ROUTE_HOME\" rel=\"preload\" as=\"style\" href=\"https://assets.mappy.net/assets/css/1604.507496ed71357945a9cc.css\" crossorigin=\"anonymous\"/><link data-chunk=\"ROUTE_HOME\" rel=\"preload\" as=\"style\" href=\"https://assets.mappy.net/assets/css/2286.71b95f04579d80a1ee62.css\" crossorigin=\"anonymous\"/><link rel=\"manifest\" href=\"/manifest.json\"/><meta name=\"theme-color\" content=\"#4bc394\"/><meta name=\"application-name\" content=\"Mappy\"/><meta name=\"apple-mobile-web-app-title\" content=\"Mappy\"/><link rel=\"icon\" href=\"https://assets.mappy.net/assets/images/favicon-48.dd8072b2dba0ef28e9d6.ico\"/><link rel=\"icon\" type=\"image/png\" href=\"https://assets.mappy.net/assets/images/favicon-192.1971de0ee0ed334d4023.png\" sizes=\"192x192\"/><link rel=\"icon\" type=\"image/png\" href=\"https://assets.mappy.net/assets/images/favicon-32.80cc4808cc8b54d3e2c7.png\" sizes=\"32x32\"/><link rel=\"apple-touch-icon\" href=\"https://assets.mappy.net/assets/images/favicon-180.b683cbb53b6f6aa6bfa8.png\"/><script defer=\"\" type=\"text/javascript\" src=\"/front-services/translations/1.0-20261117T1615-23ea0a09cf/en-GB.js\"></script><link rel=\"stylesheet\" href=\"https://assets.mappy.net/assets/css/server.a2f93592b7102f64d536.css\" integrity=\"sha384-0E1WpKoAQ0l4veg6/yvpmR41M00uNvlhkwWo5Ne8H0IGnyktp+YW5ZoZp+PrD5b3\" crossorigin=\"anonymous\"/><link data-chunk=\"ROUTE_HOME\" rel=\"stylesheet\" href=\"https://assets.mappy.net/assets/css/2286.71b95f04579d80a1ee62.css\" crossorigin=\"anonymous\"/><link data-chunk=\"ROUTE_HOME\" rel=\"stylesheet\" href=\"https://assets.mappy.net/assets/css/1604.507496ed71357945a9cc.css\" crossorigin=\"anonymous\"/><script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"url\":\"https://en.mappy.com/\",\"logo\":\"https://en.mappy.com/assets/images/logo-mappy.8da17bf4513914e43409.svg\"}</script></head><body class=\"\" style=\"margin:0\"><div id=\"app\"><link rel=\"preload\" as=\"image\" href=\"/assets/images/arrow-left.f199b9e2d54e54c35018.svg\"/><link rel=\"preload\" as=\"image\" href=\"/assets/images/lock.4d8b4a563af9e8549719.svg\"/><link rel=\"preload\" as=\"image\" href=\"/assets/images/tooltip-right.cf1015630e68ac99783a.svg\"/><link rel=\"preload\" as=\"image\" href=\"/assets/images/down.dff89806fc18e7ee9d08.svg\"/><link rel=\"preload\" as=\"image\" href=\"/assets/images/question.e331c0d06a989e074726.svg\"/><link rel=\"preload\" as=\"image\" href=\"/assets/images/french-flag.7854a0340b65fd410696.svg\"/><script async=\"\" type=\"text/javascript\" id=\"gimii\" src=\"https://static.gimii.fr/gimii.js\" data-raiser-id=\"raiser_8c921657\" data-ad-servers=\"google-ads\"></script><div class=\"SearchHomePage withToaster\"><header class=\"VYaek\" style=\"height:70px\"><div class=\"Oj56O withHeaderButton\" style=\"height:70px\"><nav><button class=\"EXGrh\"><img src=\"/assets/images/arrow-left.f199b9e2d54e54c35018.svg\" class=\"ssrImageGrey\" alt=\"\" width=\"24\" height=\"24\"/></button></nav><form class=\"lx8xP\"><div class=\"i7nEr ptu98\"><input type=\"text\" id=\"SearchInput0\" class=\"SLh43 o0B0M\" placeholder=\"Where are we going?\" disabled=\"\" autoComplete=\"off\" value=\"\"/></div></form><div class=\"uzKXE\"><div class=\"icon mfQZu\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 36 36\"><path d=\"M12.6 13.7c0 .3 0 .7.2 1l.6.8a2.6 2.6 0 0 0 1.9.8H22v2.5a1.5 1.5 0 0 1-.4.4 1.7 1.7 0 0 1-.4.3 1.3 1.3 0 0 1-.6.1H6.8a5.2 5.2 0 0 0-.3-.1 1.5 1.5 0 0 1-.3-.2 2.8 2.8 0 0 1-.4-.2 7.5 7.5 0 0 1-.4-.3 6.2 6.2 0 0 1-.6-.5A26.7 26.7 0 0 1 3.5 17a8 8 0 0 0-.7-.5 6.8 6.8 0 0 0-.4-.4l-.5-.4a6.4 6.4 0 0 1-.4-.4l-.2-.2.2-.4.6-.6A26.1 26.1 0 0 0 4 12.7l.5-.5.5-.4a8.8 8.8 0 0 1 1-.6A1 1 0 0 1 6 11a1 1 0 0 0 .2-.1l.2-.1a.5.5 0 0 0 .1 0l.2-.2h6v3zm2.1-9.2a1.1 1.1 0 0 1-.4 0 1.3 1.3 0 0 1-.7-.7 1.1 1.1 0 0 1 0-1 1.3 1.3 0 0 1 .3-.3 1.3 1.3 0 0 1 .4-.3 1.1 1.1 0 0 1 .4 0h5.1c.2 0 .3.2.4.3a.9.9 0 0 1 .3.4v.9a1.3 1.3 0 0 1-.3.4 1.3 1.3 0 0 1-.4.2 1.1 1.1 0 0 1-.5.1h-4.6zM33 9a30 30 0 0 1 1.2 1l.4.4.1.2-.2.3a8.1 8.1 0 0 1-.7.5 16.1 16.1 0 0 1-1.7 1.6l-.5.4-.5.4a6 6 0 0 0-.4.4 2.5 2.5 0 0 1-.5.3 1 1 0 0 1-.2.1 1 1 0 0 0-.2.2h-.2a.5.5 0 0 0 0 .1 1.2 1.2 0 0 1-.2 0 .3.3 0 0 0-.1.1H14.7a1.3 1.3 0 0 1-.4-.4 2.5 2.5 0 0 1-.3-.4 1.2 1.2 0 0 1-.1-.5V6.9l.4-.5.4-.3h14.6l.3.1.3.2.4.3a21.7 21.7 0 0 1 1.4 1l.7.7.6.6zM15.5 32.2V20.9H19v11.9l-.5.6-.5.3a1.6 1.6 0 0 1-.7.2 1.6 1.6 0 0 1-.6-.2 2.5 2.5 0 0 1-.6-.3 1.6 1.6 0 0 1-.4-.6 1.8 1.8 0 0 1 0-.6z\"/></svg>\n</div><div class=\"IDx1g\">Directions</div></div></div><div class=\"ujdtY\"><a href=\"/\" class=\"PBvRE\" title=\"Mappy\">Mappy</a><div class=\"yq0fl\"><a href=\"/itineraire\" class=\"GNXC0\"><div class=\"cMzyx\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 36 36\"><path d=\"M12.6 13.7c0 .3 0 .7.2 1l.6.8a2.6 2.6 0 0 0 1.9.8H22v2.5a1.5 1.5 0 0 1-.4.4 1.7 1.7 0 0 1-.4.3 1.3 1.3 0 0 1-.6.1H6.8a5.2 5.2 0 0 0-.3-.1 1.5 1.5 0 0 1-.3-.2 2.8 2.8 0 0 1-.4-.2 7.5 7.5 0 0 1-.4-.3 6.2 6.2 0 0 1-.6-.5A26.7 26.7 0 0 1 3.5 17a8 8 0 0 0-.7-.5 6.8 6.8 0 0 0-.4-.4l-.5-.4a6.4 6.4 0 0 1-.4-.4l-.2-.2.2-.4.6-.6A26.1 26.1 0 0 0 4 12.7l.5-.5.5-.4a8.8 8.8 0 0 1 1-.6A1 1 0 0 1 6 11a1 1 0 0 0 .2-.1l.2-.1a.5.5 0 0 0 .1 0l.2-.2h6v3zm2.1-9.2a1.1 1.1 0 0 1-.4 0 1.3 1.3 0 0 1-.7-.7 1.1 1.1 0 0 1 0-1 1.3 1.3 0 0 1 .3-.3 1.3 1.3 0 0 1 .4-.3 1.1 1.1 0 0 1 .4 0h5.1c.2 0 .3.2.4.3a.9.9 0 0 1 .3.4v.9a1.3 1.3 0 0 1-.3.4 1.3 1.3 0 0 1-.4.2 1.1 1.1 0 0 1-.5.1h-4.6zM33 9a30 30 0 0 1 1.2 1l.4.4.1.2-.2.3a8.1 8.1 0 0 1-.7.5 16.1 16.1 0 0 1-1.7 1.6l-.5.4-.5.4a6 6 0 0 0-.4.4 2.5 2.5 0 0 1-.5.3 1 1 0 0 1-.2.1 1 1 0 0 0-.2.2h-.2a.5.5 0 0 0 0 .1 1.2 1.2 0 0 1-.2 0 .3.3 0 0 0-.1.1H14.7a1.3 1.3 0 0 1-.4-.4 2.5 2.5 0 0 1-.3-.4 1.2 1.2 0 0 1-.1-.5V6.9l.4-.5.4-.3h14.6l.3.1.3.2.4.3a21.7 21.7 0 0 1 1.4 1l.7.7.6.6zM15.5 32.2V20.9H19v11.9l-.5.6-.5.3a1.6 1.6 0 0 1-.7.2 1.6 1.6 0 0 1-.6-.2 2.5 2.5 0 0 1-.6-.3 1.6 1.6 0 0 1-.4-.6 1.8 1.8 0 0 1 0-.6z\"/></svg>\n</div><div class=\"Lp0vv\">Directions</div></a></div></div></header><main class=\"YAz35 RTSI4\"><div class=\"t9_nH\"></div><div class=\"Phk2T\"></div><div class=\"_6M6JB\"><div class=\"MPe_H\"><div class=\"MnsFf\"><div style=\"min-height:250px;width:300px\" class=\"kfcQF MzVrQ\"><div id=\"map_r1_300x250_hp.lieux\" class=\"\"></div></div></div><div class=\"ZjBI9\"><div style=\"min-height:113px\" class=\"kfcQF\"><div id=\"map_i1m_1x1_hp.lieux.bloc.pagessponso\" class=\"nL4Ol\"></div></div></div></div><div class=\"hl0XH\"><div class=\"ugOBB zM9Vd\"><div class=\"QECe9\"><ol itemScope=\"\" itemType=\"https://schema.org/BreadcrumbList\" class=\"ElTrW\"><li itemProp=\"itemListElement\" itemScope=\"\" itemType=\"https://schema.org/ListItem\" class=\"r3WBM\"><a class=\"pfDNZ\" itemProp=\"item\" href=\"/\"><span itemProp=\"name\">Mappy</span></a><meta itemProp=\"position\" content=\"0\"/></li></ol></div><div id=\"FooterPrivacy\" class=\"JxW6E\"><span class=\"ssrFooterImg\"><img class=\"LzpY6 ssrImageGrey\" src=\"/assets/images/lock.4d8b4a563af9e8549719.svg\" alt=\"\" width=\"24\" height=\"18\"/></span><button class=\"JahP_\">Privacy settings</button> | <a class=\"JahP_\" href=\"/consentement-audience\">Audience measurement</a> | <a class=\"JahP_\" target=\"_blank\" href=\"https://blog.mappy.com/gerer-utiq\" rel=\"nofollow noopener noreferrer\">Manage Utiq</a></div><details open=\"\" class=\"PTcWj g8qaV\"><summary class=\"H0Zjx\"><span><span class=\"ssrFooterImg\"><img class=\"LzpY6 ssrImageGrey\" src=\"/assets/images/tooltip-right.cf1015630e68ac99783a.svg\" alt=\"\" width=\"24\" height=\"18\"/></span>Info, help</span><span class=\"foapW ELG48\"><span><img class=\"LzpY6 ssrImageGrey\" src=\"/assets/images/down.dff89806fc18e7ee9d08.svg\" alt=\"\" width=\"24\" height=\"24\"/></span></span></summary><div class=\"Kbb01\"><div class=\"HyCVJ\"><div class=\"bptyn\"><div><a class=\"gXpPZ click-event\" target=\"_blank\" href=\"https://faq.mappy.com/#at_medium=self_promotion&amp;at_campaign=faq_web\" rel=\"noopener nofollow\"><span class=\"ssrFooterImg\"><img class=\"LzpY6 ssrImageGrey\" src=\"/assets/images/question.e331c0d06a989e074726.svg\" alt=\"\" width=\"24\" height=\"18\"/></span>Need help?</a></div></div><div class=\"bptyn\"><div class=\"Sd1SL\">Access other versions of Mappy</div><ul><li><a href=\"https://fr.mappy.com/\"><span class=\"TZiRn MZkqe\"></span>France</a></li><li><a href=\"https://fr-be.mappy.com/\"><span class=\"TZiRn m6tGi\"></span>Belgique (Français)</a></li><li><a href=\"https://nl-be.mappy.com/\"><span class=\"TZiRn m6tGi\"></span>België (Nederlands)</a></li><li><a href=\"https://en.mappy.com/\"><span class=\"TZiRn xCe7w\"></span>United Kingdom</a></li></ul></div><div class=\"bptyn\"><div class=\"Sd1SL\">About Mappy</div><ul><li><a target=\"_blank\" href=\"https://blog.mappy.com/entreprise/\" rel=\"nofollow noopener\">Who are we?</a></li><li><a target=\"_blank\" href=\"https://blog.mappy.com/entreprise/conditions-dutilisations/\" rel=\"nofollow noopener\">Terms of use</a> </li><li><a target=\"_blank\" href=\"https://blog.mappy.com/entreprise/conditions-dutilisations/cookies/\" rel=\"nofollow noopener\">Cookies</a></li><li><a target=\"_blank\" href=\"https://faq.mappy.com/#at_medium=self_promotion&amp;at_campaign=faq_web\" rel=\"nofollow noopener noreferrer\">Contact us</a></li></ul></div><div class=\"eA3Rq\"><a target=\"_blank\" href=\"https://www.bonjour-ratp.fr/\" rel=\"noreferrer noopener\"><img src=\"/assets/images/logo_bonjour.f6816c68196b517c2be7.svg\" width=\"72\" height=\"22\" loading=\"lazy\" alt=\"Bonjour RATP\"/></a><a class=\"hJG03\" target=\"_blank\" href=\"https://www.mappy.com/\" rel=\"noreferrer noopener\"><img src=\"/assets/images/logo-mappy.8da17bf4513914e43409.svg\" width=\"66\" height=\"15\" loading=\"lazy\" alt=\"Mappy\"/></a><a target=\"_blank\" href=\"https://www.ratp.fr/groupe-ratp\" rel=\"noreferrer noopener\"><img src=\"/assets/images/logo-ratp-group-en.6f193cd89c4cee360624.png\" width=\"43\" height=\"23\" loading=\"lazy\" alt=\"RATP Group\"/></a><a target=\"_blank\" href=\"https://www.ratpsmartsystems.com/\" rel=\"noreferrer noopener\"><img src=\"/assets/images/logo-ratp-ss.a8a388048f3efedfac83.png\" width=\"100\" height=\"22\" loading=\"lazy\" alt=\"RATP Smart Systems\"/></a></div></div></div></details></div><div class=\"vEsdL\"><div class=\"qo_Zj\"><img src=\"/assets/images/french-flag.7854a0340b65fd410696.svg\" alt=\"drapeau Français\" width=\"16\" height=\"16\"/></div>Mappy is made in France</div></div></div></main></div></div><script>window.__PRELOADED_STATE__={\"abtest\":{\"status\":\"AB_TEST_STATUS_INITIAL\",\"config\":[],\"enrollment\":[]},\"ad\":{\"adData\":[]},\"address\":{\"addresses\":[],\"blog\":{\"links\":[]}},\"suggest\":{\"inputValue\":\"\",\"serviceSuggestions\":[],\"lastRequestTime\":0},\"map\":{\"geoip\":true,\"bbox\":[[-12.935437,49.079093],[6.268663,59.555068]],\"theme\":\"normal\",\"mode\":\"neutral\",\"fullscreen\":false,\"status\":\"none\",\"popup\":{\"type\":null}},\"ui\":{\"headerHeight\":70,\"searchDialog\":{\"isDisplayed\":false},\"suggest\":{\"isDisplayed\":false},\"menuPE\":{\"isDisplayed\":false},\"drawerClientTop\":0,\"geoentity\":{\"filters\":{}},\"itinerary\":{},\"itineraryOptionsDialog\":{\"isDisplayed\":false},\"itineraryTimeOptionsDialog\":{\"isDisplayed\":false},\"allFiltersDialog\":{\"isDisplayed\":false},\"popin\":{\"isDisplayed\":false},\"outdoor\":{\"status\":\"none\"},\"displayedModalIds\":[],\"user\":{\"isDisplayed\":false,\"screen\":{\"name\":\"default\"}},\"filEdito\":{\"shouldBeDisplayed\":true},\"adBanner\":{\"isDisplayed\":false},\"mapToolsPE\":{\"isDisplayed\":false},\"cmp\":{\"isDisplayed\":false},\"alertBanner\":{\"isDisplayed\":true}},\"search\":{\"parameters\":{},\"searchHistory\":[],\"terms\":\"\"},\"incentive\":{\"poisOnRoute\":{\"lastTimeDisplayed\":0},\"haveAnElectricCar\":{\"lastTimeDisplayed\":0},\"push\":{\"lastTimeDisplayed\":0},\"survey\":{\"lastTimeDisplayed\":0},\"userAccount\":{\"lastTimeDisplayedItineraryResults\":0,\"lastTimeDisplayedPopin\":0,\"preferencesDisplayed\":false}},\"itinerary\":{\"computedCount\":0,\"currentRouteId\":0,\"isComputingDone\":true,\"isRoadbookExpired\":false,\"providers\":[],\"routes\":[],\"steps\":[{\"ui\":{\"stepId\":\"departure\"}},{\"ui\":{\"stepId\":\"arrival\"}}]},\"itineraryOptions\":{\"preferredOptions\":{},\"defaultOptions\":{\"vehiclesOptions\":[],\"fuelPrices\":{},\"transportModes\":[]},\"timeOptions\":{\"when\":\"NOW\"},\"showRefuellingStationsOnMap\":true},\"history\":{\"route\":\"ROUTE_HOME\",\"fullRoute\":\"/\",\"routeOptions\":{\"reqUrl\":\"/\"},\"prevFullRouteNonPageLess\":\"/\",\"params\":{},\"prevRoute\":\"ROUTE_HOME\"},\"geoentity\":{\"extendBbox\":false,\"isWaitingForRequestedGeoentities\":false,\"pois\":[],\"visited\":[]},\"geolocation\":{\"status\":\"disabled\"},\"poiassets\":{},\"cmp\":{},\"seo\":{\"arrivalCityDescription\":\"\",\"breadcrumbs\":[{\"labelKey\":\"breadcrumb.homepage\",\"url\":\"/\"}],\"displayTopSearchLinks\":false,\"citiesToDiscoverLinks\":[],\"rubric\":{},\"rubricLinks\":{},\"blockCanonical\":false,\"cmsContent\":{}},\"tools\":{\"radius\":10000},\"userAccount\":{\"favorites\":{}},\"quiz\":{\"cities\":null,\"currentCityIndex\":0},\"navigation\":{\"device\":\"pe\",\"locale\":\"en-GB\",\"isOnBoardingContext\":true,\"visitCount\":0}};window.__SVG_TIMESTAMP__=\"202611171615\";window.__APP_VERSION__=\"1.0-20261117T1615-23ea0a09cf\";window.__ASSET_ORIGIN__=\"https://assets.mappy.net\";window.__MAPPY_API_KEY__=\"f2wjQp1eFdTe26YcAP3K92m7d9cV8x1Z\";window.__DATADOG_RUM_APP_ID__=\"5bf09c89-907e-4495-949e-32b5d017b715\";window.__DATADOG_RUM_CLIENT_TOKEN__=\"pubc68746258fea708f8a97364f78659407\";window.__DATADOG_RUM_SESSION_SAMPLE_RATE__=100;window.__DATADOG_RUM_SESSION_REPLAY_SAMPLE_RATE__=0;window.__BATCH_PUSH_API_KEY__=\"332F011C31794CC2961AFA9826FB6225\";window.__BATCH_PUSH_AUTH_KEY__=\"2./0CQUSDmuh7NLhb1j0NrBH/ca9y+Lm0PL0L+YPpAGaA=\";window.__BATCH_PUSH_VAPID_PUBLIC_KEY__=\"BBxanGaU32loSG+nZt67APa4aYk8lyJoiXmlWcv2cIHU1LwccwWatCRfT2PSRA465DkHirBCiA3RY24zrWSwiu8=\";window.DOMAIN=\"mappy\";window.LOCALE=\"en-GB\";</script><script defer=\"\" src=\"https://assets.mappy.net/assets/js/app.a79509c892ed80e75cf1.js\" integrity=\"sha384-AHJJt9GK1p04jpexxe+f+hl7QM5UkEZAjxvKxNUKYEpXntkqOjv6yL+CHSe/a/Kg\" crossorigin=\"anonymous\"></script><div><!-- built at 2026-11-29T05:13:33.030Z --></div></body></html>",
+      "url": "https://en.mappy.com/",
+      "title": "Mappy - Street plans, routes and maps in the United Kingdom",
+      "lang": "en",
+      "meta": {
+        "appName": "Mappy",
+        "description": "Search for addresses, places, plan routes to prepare your journeys all over the United Kingdom"
+      }
+    },
+    "sitemap": {
+      "status": 404,
+      "body": "<!DOCTYPE html>\n<html lang=\"fr\">\n  <head>\n    <title>Mappy - Page non trouvée</title>\n    <meta\n      name=\"viewport\"\n      content=\"width=device-width, minimum-scale=1.0, maximum-scale=1.0, initial-scale=1.0, user-scalable=no\"\n    />\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"https://assets.mappy.net/assets/css/app.217d8798c0f6f781f05f.css\" integrity=\"sha384-7b3NSVB8mv4ccnmeLDCpQ29pM49ResqGQ5wS2fxC9jd9slcAO8gmvAtZMvjCIKph\" crossorigin=\"anonymous\" />\n    <style type=\"text/css\">\n      .link {\n        text-decoration: none;\n        color: white;\n        cursor: default;\n        font: 14px 'Fira Sans';\n      }\n      .logo {\n        padding: 20px 0 17px 100px;\n        cursor: pointer;\n      }\n\n      @media screen and (max-width: 999px) {\n        .logo {\n          padding: 20px 0 17px;\n          text-align: center;\n        }\n      }\n      .bgLinear {\n        background: linear-gradient(to bottom, #63ad5b 0, #44a9bb 100%);\n      }\n      .content {\n        background: url('/assets/images/error404.c41bcd1a7594e2d5a70e.png') center no-repeat;\n        height: 572px;\n        text-align: center;\n      }\n      @media screen and (max-width: 999px) {\n        .content {\n          background-position: 30% center;\n        }\n      }\n      .message {\n        margin: 0 auto;\n        padding-top: 100px;\n      }\n      h1 {\n        display: block;\n        margin-bottom: 10px;\n        font-size: 44px;\n      }\n      h2 {\n        display: block;\n        font-size: 24px;\n        margin-bottom: 30px;\n      }\n      .button {\n        display: inline-block;\n        padding: 4px 8px;\n        height: 24px;\n        border-radius: 14px;\n        background: white;\n        font-weight: 500;\n        text-transform: uppercase;\n        color: #27a75b;\n        font-size: 14px;\n        line-height: 18px;\n        cursor: pointer;\n      }\n      .button:hover {\n        background: #51d558;\n        color: white;\n      }\n    </style>\n  </head>\n  <body>\n    <a href=\"/\" class=\"link\">\n      <div class=\"logo\">\n        <img src=\"/assets/images/logo-mappy.8da17bf4513914e43409.svg\" width=\"145\" height=\"33\" />\n      </div>\n      <div class=\"bgLinear\">\n        <div class=\"content\">\n          <div class=\"message\">\n            <h1>Oooups !</h1>\n            <h2>il semble que vous soyez perdu</h2>\n            <div class=\"button\">Retour à l'accueil</div>\n          </div>\n        </div>\n      </div>\n    </a>\n    \n    <script async src=\"https://tag.aticdn.net/509857/smarttag.js\"></script>\n    <script>\n      window.addEventListener('load', () => {\n        const tag = new window.ATInternet.Tracker.Tag({\n          secure: true,\n          cookieDomain: location.hostname.substring(location.hostname.indexOf('.')),\n          site: '509857'\n        })\n        const audienceTracking = localStorage.getItem('trackingOptOut')\n        if (audienceTracking === 'optout') {\n          tag.privacy?.setVisitorOptout()\n        } else if (audienceTracking === 'optin') {\n          tag.privacy?.setVisitorOptin()\n        } else {\n          tag.privacy?.setVisitorMode('cnil', 'exempt')\n        }\n        setTimeout(function () {\n          tag.events.send('page.display', {\"tag_version\":\"V3\",\"page\":\"Erreur404\",\"site_level2\":\"5\"});\n        }, 500);\n      }, false)\n    </script>\n\n  </body>\n</html>\n",
+      "url": "https://en.mappy.com/sitemap.xml"
+    },
+    "agentsMd": {
+      "status": 404,
+      "body": "<!DOCTYPE html>\n<html lang=\"fr\">\n  <head>\n    <title>Mappy - Page non trouvée</title>\n    <meta\n      name=\"viewport\"\n      content=\"width=device-width, minimum-scale=1.0, maximum-scale=1.0, initial-scale=1.0, user-scalable=no\"\n    />\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"https://assets.mappy.net/assets/css/app.217d8798c0f6f781f05f.css\" integrity=\"sha384-7b3NSVB8mv4ccnmeLDCpQ29pM49ResqGQ5wS2fxC9jd9slcAO8gmvAtZMvjCIKph\" crossorigin=\"anonymous\" />\n    <style type=\"text/css\">\n      .link {\n        text-decoration: none;\n        color: white;\n        cursor: default;\n        font: 14px 'Fira Sans';\n      }\n      .logo {\n        padding: 20px 0 17px 100px;\n        cursor: pointer;\n      }\n\n      @media screen and (max-width: 999px) {\n        .logo {\n          padding: 20px 0 17px;\n          text-align: center;\n        }\n      }\n      .bgLinear {\n        background: linear-gradient(to bottom, #63ad5b 0, #44a9bb 100%);\n      }\n      .content {\n        background: url('/assets/images/error404.c41bcd1a7594e2d5a70e.png') center no-repeat;\n        height: 572px;\n        text-align: center;\n      }\n      @media screen and (max-width: 999px) {\n        .content {\n          background-position: 30% center;\n        }\n      }\n      .message {\n        margin: 0 auto;\n        padding-top: 100px;\n      }\n      h1 {\n        display: block;\n        margin-bottom: 10px;\n        font-size: 44px;\n      }\n      h2 {\n        display: block;\n        font-size: 24px;\n        margin-bottom: 30px;\n      }\n      .button {\n        display: inline-block;\n        padding: 4px 8px;\n        height: 24px;\n        border-radius: 14px;\n        background: white;\n        font-weight: 500;\n        text-transform: uppercase;\n        color: #27a75b;\n        font-size: 14px;\n        line-height: 18px;\n        cursor: pointer;\n      }\n      .button:hover {\n        background: #51d558;\n        color: white;\n      }\n    </style>\n  </head>\n  <body>\n    <a href=\"/\" class=\"link\">\n      <div class=\"logo\">\n        <img src=\"/assets/images/logo-mappy.8da17bf4513914e43409.svg\" width=\"145\" height=\"33\" />\n      </div>\n      <div class=\"bgLinear\">\n        <div class=\"content\">\n          <div class=\"message\">\n            <h1>Oooups !</h1>\n            <h2>il semble que vous soyez perdu</h2>\n            <div class=\"button\">Retour à l'accueil</div>\n          </div>\n        </div>\n      </div>\n    </a>\n    \n    <script async src=\"https://tag.aticdn.net/509857/smarttag.js\"></script>\n    <script>\n      window.addEventListener('load', () => {\n        const tag = new window.ATInternet.Tracker.Tag({\n          secure: true,\n          cookieDomain: location.hostname.substring(location.hostname.indexOf('.')),\n          site: '509857'\n        })\n        const audienceTracking = localStorage.getItem('trackingOptOut')\n        if (audienceTracking === 'optout') {\n          tag.privacy?.setVisitorOptout()\n        } else if (audienceTracking === 'optin') {\n          tag.privacy?.setVisitorOptin()\n        } else {\n          tag.privacy?.setVisitorMode('cnil', 'exempt')\n        }\n        setTimeout(function () {\n          tag.events.send('page.display', {\"tag_version\":\"V3\",\"page\":\"Erreur404\",\"site_level2\":\"5\"});\n        }, 500);\n      }, false)\n    </script>\n\n  </body>\n</html>\n",
+      "url": "https://en.mappy.com/AGENTS.md"
+    },
+    "openapi": {
+      "probed": true,
+      "found": false,
+      "urls": []
+    },
+    "apiDocs": {
+      "found": false,
+      "urls": []
+    },
+    "mcp": {
+      "probed": true,
+      "found": false,
+      "urls": []
+    },
+    "aiTxt": {
+      "status": 404,
+      "body": "<!DOCTYPE html>\n<html lang=\"fr\">\n  <head>\n    <title>Mappy - Page non trouvée</title>\n    <meta\n      name=\"viewport\"\n      content=\"width=device-width, minimum-scale=1.0, maximum-scale=1.0, initial-scale=1.0, user-scalable=no\"\n    />\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"https://assets.mappy.net/assets/css/app.217d8798c0f6f781f05f.css\" integrity=\"sha384-7b3NSVB8mv4ccnmeLDCpQ29pM49ResqGQ5wS2fxC9jd9slcAO8gmvAtZMvjCIKph\" crossorigin=\"anonymous\" />\n    <style type=\"text/css\">\n      .link {\n        text-decoration: none;\n        color: white;\n        cursor: default;\n        font: 14px 'Fira Sans';\n      }\n      .logo {\n        padding: 20px 0 17px 100px;\n        cursor: pointer;\n      }\n\n      @media screen and (max-width: 999px) {\n        .logo {\n          padding: 20px 0 17px;\n          text-align: center;\n        }\n      }\n      .bgLinear {\n        background: linear-gradient(to bottom, #63ad5b 0, #44a9bb 100%);\n      }\n      .content {\n        background: url('/assets/images/error404.c41bcd1a7594e2d5a70e.png') center no-repeat;\n        height: 572px;\n        text-align: center;\n      }\n      @media screen and (max-width: 999px) {\n        .content {\n          background-position: 30% center;\n        }\n      }\n      .message {\n        margin: 0 auto;\n        padding-top: 100px;\n      }\n      h1 {\n        display: block;\n        margin-bottom: 10px;\n        font-size: 44px;\n      }\n      h2 {\n        display: block;\n        font-size: 24px;\n        margin-bottom: 30px;\n      }\n      .button {\n        display: inline-block;\n        padding: 4px 8px;\n        height: 24px;\n        border-radius: 14px;\n        background: white;\n        font-weight: 500;\n        text-transform: uppercase;\n        color: #27a75b;\n        font-size: 14px;\n        line-height: 18px;\n        cursor: pointer;\n      }\n      .button:hover {\n        background: #51d558;\n        color: white;\n      }\n    </style>\n  </head>\n  <body>\n    <a href=\"/\" class=\"link\">\n      <div class=\"logo\">\n        <img src=\"/assets/images/logo-mappy.8da17bf4513914e43409.svg\" width=\"145\" height=\"33\" />\n      </div>\n      <div class=\"bgLinear\">\n        <div class=\"content\">\n          <div class=\"message\">\n            <h1>Oooups !</h1>\n            <h2>il semble que vous soyez perdu</h2>\n            <div class=\"button\">Retour à l'accueil</div>\n          </div>\n        </div>\n      </div>\n    </a>\n    \n    <script async src=\"https://tag.aticdn.net/509857/smarttag.js\"></script>\n    <script>\n      window.addEventListener('load', () => {\n        const tag = new window.ATInternet.Tracker.Tag({\n          secure: true,\n          cookieDomain: location.hostname.substring(location.hostname.indexOf('.')),\n          site: '509857'\n        })\n        const audienceTracking = localStorage.getItem('trackingOptOut')\n        if (audienceTracking === 'optout') {\n          tag.privacy?.setVisitorOptout()\n        } else if (audienceTracking === 'optin') {\n          tag.privacy?.setVisitorOptin()\n        } else {\n          tag.privacy?.setVisitorMode('cnil', 'exempt')\n        }\n        setTimeout(function () {\n          tag.events.send('page.display', {\"tag_version\":\"V3\",\"page\":\"Erreur404\",\"site_level2\":\"5\"});\n        }, 500);\n      }, false)\n    </script>\n\n  </body>\n</html>\n",
+      "url": "https://en.mappy.com/ai.txt"
+    },
+    "aiFeatures": {
+      "chatWidget": false,
+      "aiSearch": false,
+      "developerConsole": false
+    }
+  },
+  "afr": {
+    "domain": "mappy.com",
+    "engineVersion": "afr-1.6.0",
+    "scannerVersion": "scanner-0.3.0",
+    "scannedAt": "2026-11-29T05:18:28.044Z",
+    "score": 46,
+    "grade": "C",
+    "state": "scored",
+    "strategyTag": "Middle-Path",
+    "layers": [
+      {
+        "layer": "L1",
+        "name": "Reachability",
+        "awarded": 30.42,
+        "max": 35,
+        "checks": [
+          {
+            "id": "l1.robots.ai-policy",
+            "layer": "L1",
+            "name": "robots.txt AI crawler policy (14 UA families)",
+            "awarded": 20.42,
+            "max": 25,
+            "status": "partial",
+            "evidence": {
+              "source": "robots.txt",
+              "detail": "search-type 6.75/9 · hybrid 4.50/6 · training 9.17/10; strategy tag Middle-Path. Unconfigured examples: Claude-SearchBot, Googlebot, Claude-User."
+            }
+          },
+          {
+            "id": "l1.no-tech-wall",
+            "layer": "L1",
+            "name": "No technical wall for transparent AI UA",
+            "awarded": 5,
+            "max": 5,
+            "status": "pass",
+            "evidence": {
+              "source": "GET / (transparent AI UA)",
+              "detail": "GET / → 200"
+            }
+          },
+          {
+            "id": "l1.basic-availability",
+            "layer": "L1",
+            "name": "Basic availability",
+            "awarded": 5,
+            "max": 5,
+            "status": "pass",
+            "evidence": {
+              "source": "GET /",
+              "detail": "GET / → 200, full HTML document returned"
+            }
+          }
+        ]
+      },
+      {
+        "layer": "L2",
+        "name": "Legibility",
+        "awarded": 15.25,
+        "max": 40,
+        "checks": [
+          {
+            "id": "l2.llms-family",
+            "layer": "L2",
+            "name": "llms.txt family",
+            "awarded": 0,
+            "max": 14,
+            "status": "fail",
+            "evidence": {
+              "source": "GET /llms.txt, /llms-full.txt, homepage HTML",
+              "detail": "GET /llms.txt → HTTP 404; GET /llms-full.txt → HTTP 404; homepage has no llms.txt link"
+            }
+          },
+          {
+            "id": "l2.structured-data",
+            "layer": "L2",
+            "name": "Structured data (JSON-LD)",
+            "awarded": 8,
+            "max": 8,
+            "status": "pass",
+            "evidence": {
+              "source": "homepage HTML",
+              "detail": "JSON-LD blocks ×1; contains key schema.org type; JSON-LD parsable"
+            }
+          },
+          {
+            "id": "l2.semantic-html",
+            "layer": "L2",
+            "name": "Semantic HTML",
+            "awarded": 4.25,
+            "max": 8,
+            "status": "partial",
+            "evidence": {
+              "source": "homepage HTML",
+              "detail": "semantic landmarks 3/4; no h1; html[lang] present; body text 55 words (low)"
+            }
+          },
+          {
+            "id": "l2.sitemap",
+            "layer": "L2",
+            "name": "Sitemap",
+            "awarded": 0,
+            "max": 4,
+            "status": "unknown",
+            "evidence": {
+              "source": "GET /sitemap.xml + robots.txt",
+              "detail": "GET /sitemap.xml → HTTP 404; robots.txt does not reference a Sitemap"
+            }
+          },
+          {
+            "id": "l2.content-signals",
+            "layer": "L2",
+            "name": "Content signals",
+            "awarded": 3,
+            "max": 6,
+            "status": "partial",
+            "evidence": {
+              "source": "homepage HTML",
+              "detail": "title \"Mappy - Street plans, routes and maps in\"; meta description 94 chars; no date signal; body text 55 words (low)"
+            }
+          }
+        ]
+      },
+      {
+        "layer": "L3",
+        "name": "Actionability",
+        "awarded": 0,
+        "max": 25,
+        "checks": [
+          {
+            "id": "l3.public-api",
+            "layer": "L3",
+            "name": "Public API",
+            "awarded": 0,
+            "max": 8,
+            "status": "fail",
+            "evidence": {
+              "source": "llms.txt + homepage HTML + OpenAPI probe",
+              "detail": "no public-API evidence; no API documentation entry point; OpenAPI not found"
+            }
+          },
+          {
+            "id": "l3.agent-instructions",
+            "layer": "L3",
+            "name": "Agent instructions",
+            "awarded": 0,
+            "max": 4,
+            "status": "fail",
+            "evidence": {
+              "source": "GET /agents.md + /llms.txt",
+              "detail": "agents.md HTTP 404; llms.txt HTTP 404"
+            }
+          },
+          {
+            "id": "l3.mcp",
+            "layer": "L3",
+            "name": "MCP interface",
+            "awarded": 0,
+            "max": 6,
+            "status": "fail",
+            "evidence": {
+              "source": "MCP probe",
+              "detail": "MCP probed; no endpoint found"
+            }
+          },
+          {
+            "id": "l3.site-ai-features",
+            "layer": "L3",
+            "name": "In-site AI features",
+            "awarded": 0,
+            "max": 7,
+            "status": "fail",
+            "evidence": {
+              "source": "homepage HTML heuristics",
+              "detail": "no in-site chat/assistant; no AI search; no developer console"
+            }
+          }
+        ]
+      }
+    ],
+    "breakdown": {
+      "l1.robots.ai-policy": 20.42,
+      "l1.no-tech-wall": 5,
+      "l1.basic-availability": 5,
+      "l2.llms-family": 0,
+      "l2.structured-data": 8,
+      "l2.semantic-html": 4.25,
+      "l2.sitemap": 0,
+      "l2.content-signals": 3,
+      "l3.public-api": 0,
+      "l3.agent-instructions": 0,
+      "l3.mcp": 0,
+      "l3.site-ai-features": 0
+    }
+  }
+}

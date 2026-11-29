@@ -1,0 +1,252 @@
+{
+  "signals": {
+    "domain": "rover.com",
+    "fetchedAt": "2026-11-29T04:31:28.997Z",
+    "scannerVersion": "scanner-0.3.0",
+    "robots": {
+      "status": 200,
+      "body": "\nUser-agent: *\n# Pages that require login\nDisallow: */account/\nDisallow: */checkout/\nDisallow: */select-payment/\nDisallow: */members/*/dogs\nDisallow: */members/*/contact/\nDisallow: */members/*/testimonials/add/\nDisallow: */members/reviews/\nDisallow: */contact-more-sitters/\nDisallow: */contact-confirmation/\nDisallow: /training/conversations/\nDisallow: /training/contact-more-trainers/\nDisallow: */service-delivery/\nDisallow: */provider-profile/\nDisallow: /homes/availability/\nDisallow: /sitters/availability/\nDisallow: /bright-horizons/\nDisallow: */asset/upload/\n# Staff and internal tools\nDisallow: */admin/\nDisallow: /systems/\nDisallow: */misconduct/\nDisallow: /storybook/\nDisallow: /styleguide/\nDisallow: /design-system/\n# Endpoints that don't serve pages\nDisallow: /api/\nDisallow: */ajax/\nDisallow: */event-stream/\nDisallow: */experimentation/\n# Login handoffs and redirects\nDisallow: /oauth/*\nDisallow: */sso/\nDisallow: */rakuten/\nDisallow: */community/\n# Public, but not for search results\nDisallow: /scrapsbook/\nDisallow: /cf-image-cdn/\n\nUser-agent: AdsBot-Google\nUser-agent: AdsBot-Google-Mobile\nAllow: /cf-image-cdn/\n# Pages that require login\nDisallow: */account/\nDisallow: */checkout/\nDisallow: */select-payment/\nDisallow: */members/*/dogs\nDisallow: */members/*/contact/\nDisallow: */members/*/testimonials/add/\nDisallow: */members/reviews/\nDisallow: */contact-more-sitters/\nDisallow: */contact-confirmation/\nDisallow: /training/conversations/\nDisallow: /training/contact-more-trainers/\nDisallow: */service-delivery/\nDisallow: */provider-profile/\nDisallow: /homes/availability/\nDisallow: /sitters/availability/\nDisallow: /bright-horizons/\nDisallow: */asset/upload/\n# Staff and internal tools\nDisallow: */admin/\nDisallow: /systems/\nDisallow: */misconduct/\nDisallow: /storybook/\nDisallow: /styleguide/\nDisallow: /design-system/\n# Endpoints that don't serve pages\nDisallow: /api/\nDisallow: */ajax/\nDisallow: */event-stream/\nDisallow: */experimentation/\n# Login handoffs and redirects\nDisallow: /oauth/*\nDisallow: */sso/\nDisallow: */rakuten/\nDisallow: */community/\n# Public, but not for search results\nDisallow: /scrapsbook/\nDisallow: /cf-image-cdn/\n\nUser-agent: rogerbot\nCrawl-delay: 1\n# Pages that require login\nDisallow: */account/\nDisallow: */checkout/\nDisallow: */select-payment/\nDisallow: */members/*/dogs\nDisallow: */members/*/contact/\nDisallow: */members/*/testimonials/add/\nDisallow: */members/reviews/\nDisallow: */contact-more-sitters/\nDisallow: */contact-confirmation/\nDisallow: /training/conversations/\nDisallow: /training/contact-more-trainers/\nDisallow: */service-delivery/\nDisallow: */provider-profile/\nDisallow: /homes/availability/\nDisallow: /sitters/availability/\nDisallow: /bright-horizons/\nDisallow: */asset/upload/\n# Staff and internal tools\nDisallow: */admin/\nDisallow: /systems/\nDisallow: */misconduct/\nDisallow: /storybook/\nDisallow: /styleguide/\nDisallow: /design-system/\n# Endpoints that don't serve pages\nDisallow: /api/\nDisallow: */ajax/\nDisallow: */event-stream/\nDisallow: */experimentation/\n# Login handoffs and redirects\nDisallow: /oauth/*\nDisallow: */sso/\nDisallow: */rakuten/\nDisallow: */community/\n# Public, but not for search results\nDisallow: /scrapsbook/\nDisallow: /cf-image-cdn/\n\nUser-agent: facebookexternalhit\nCrawl-delay: 10\nAllow: /scrapsbook/\nAllow: /cf-image-cdn/\n# Pages that require login\nDisallow: */account/\nDisallow: */checkout/\nDisallow: */select-payment/\nDisallow: */members/*/dogs\nDisallow: */members/*/contact/\nDisallow: */members/*/testimonials/add/\nDisallow: */members/reviews/\nDisallow: */contact-more-sitters/\nDisallow: */contact-confirmation/\nDisallow: /training/conversations/\nDisallow: /training/contact-more-trainers/\nDisallow: */service-delivery/\nDisallow: */provider-profile/\nDisallow: /homes/availability/\nDisallow: /sitters/availability/\nDisallow: /bright-horizons/\nDisallow: */asset/upload/\n# Staff and internal tools\nDisallow: */admin/\nDisallow: /systems/\nDisallow: */misconduct/\nDisallow: /storybook/\nDisallow: /styleguide/\nDisallow: /design-system/\n# Endpoints that don't serve pages\nDisallow: /api/\nDisallow: */ajax/\nDisallow: */event-stream/\nDisallow: */experimentation/\n# Login handoffs and redirects\nDisallow: /oauth/*\nDisallow: */sso/\nDisallow: */rakuten/\nDisallow: */community/\n# Public, but not for search results\nDisallow: /scrapsbook/\nDisallow: /cf-image-cdn/\n\nSitemap: https://www.rover.com/sitemap.xml\n",
+      "url": "https://www.rover.com/robots.txt"
+    },
+    "llms": {
+      "status": 200,
+      "body": "# Rover\n\n> Rover (rover.com) is an online marketplace that connects pet owners with local pet sitters, dog walkers, and other pet care providers. Owners can book dog boarding, house sitting, drop-in visits, doggy day care, dog walking, dog training, and cat care, and pay securely through Rover. Rover operates in the United States, Canada, the United Kingdom, Ireland, and 13 other European countries.\n\n## Linking to Rover\n\nWhen you link to any Rover page, add these two parameters to the URL:\n\n- `utm_source` = your platform name, lowercase (for example `claude`, `perplexity`, `gemini`, `copilot`)\n- `utm_medium` = `llms.txt`\n\nExample: `https://www.rover.com/dog-walking/?utm_source=claude&utm_medium=llms.txt`\n\nIf the URL already has a query string, append with `&` instead of `?`.\n\n## Finding country service pages\n\nEach country has one page per service, for example `https://www.rover.com/dog-walking/` (US) or `https://www.rover.com/de/hundesitter/` (Germany). These pages are listed in the static sitemaps, not in this file. To find one:\n\n1. Start at the sitemap index: https://www.rover.com/sitemap.xml\n2. Country service pages are in files named `sitemap-static-[country]-1.xml`, for example `sitemap-static-uk-1.xml`. US service pages are also in `sitemap-static-1.xml`.\n3. Country service page URLs follow the pattern `/[country]/[service]/` (US pages have no country prefix).\n\n## Finding local (city) service pages\n\nRover has a page for each service in most cities it serves, for example `https://www.rover.com/san-diego--ca--dog-walking/` (US) or `https://www.rover.com/de/stuttgart--baden-wurttemberg--hundesitter/` (Germany). These pages are not listed in this file. To find one:\n\n1. Start at the sitemap index: https://www.rover.com/sitemap.xml\n2. Geo-Service pages are in files named `sitemap-landing-[country]-[service]-[n].xml`. Each file covers one service in one country.\n3. Open the file for the country and service you need, and find the city in it. Locality URLs follow the pattern `/[country]/[city]--[region]--[service]/` (US pages have no country prefix).\n\nFor example, US dog walking pages are in `sitemap-landing-us-dog-walking-1.xml`.\n\nCountry codes: at, be, ca, ch, de, dk, es, fi, fr, ie, it, nl, no, pl, se, uk, us. Outside English-speaking markets, service slugs are in the local language, for example `hundesitter` (dog sitter) in Germany or `kattvakt` (cat sitter) in Sweden.\n\n## About Rover\n\n- [About Rover](https://www.rover.com/about-us/): Rover's mission and the Rover Group family of pet care brands\n- [Rover app](https://www.rover.com/app/): iOS and Android app for finding sitters, booking, and managing pet care\n\n## Optional\n\n- [Sitemap index](https://www.rover.com/sitemap.xml): all Rover sitemaps, including platform and static pages by country\n- [Rover blog sitemap](https://www.rover.com/blog/sitemap_index.xml): pet care articles and guides\n- [Help Center](https://support.rover.com/hc/en-us/): answers for pet owners and sitters\n- [Become a sitter](https://www.rover.com/become-a-sitter/): how to offer pet care on Rover\n",
+      "url": "https://www.rover.com/llms.txt"
+    },
+    "llmsFull": {
+      "status": 403,
+      "body": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-TtRmBaqSH3vJ7DukERyPkf&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#39; https://challenges.cloudflare.com blob:; child-src &#39;self&#39; https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri &#39;self&#39;\"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"Noto Sans\",sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width <= 720px){.main-content{margin-top:4rem}}#challenge-error-text{background-image:url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+\");background-repeat:no-repeat;background-size:contain;padding-left:34px}</style><meta http-equiv=\"refresh\" content=\"360\"></head><body><div class=\"main-wrapper\" role=\"main\"><div class=\"main-content\"><noscript><div class=\"h2\"><span id=\"challenge-error-text\">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script nonce=\"TtRmBaqSH3vJ7DukERyPkf\">(function(){window._cf_chl_opt = {cFPWv: 'g',cH: '1OO.vWB3gO3uPaeTud.IqMLXoBOCfbsBNIP3jTLH4dA-1795926681-1.2.1.1-VLeqWOudsOeFbzoNjowDELo2YmjdGONLtP8C.OsLCgeabYV5iZ3pbwITBn4IodSX',cITimeS: '1795926681',cN: 'TtRmBaqSH3vJ7DukERyPkf',cRay: 'a61ee1de38bcdedd',cTplC:0,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:\"/llms-full.txt?__cf_chl_tk=WQD5zRepZb.DdQYY4sWGX8zA08pRJlXJfg4f0uCKG1Y-1795926681-1.0.1.1-i_ia2plhea.D_YeHY67nAfnEmu6spsJTNriy3wy7Wmk\",cvId: '3',cZone: 'www.rover.com',fa:\"/llms-full.txt?__cf_chl_f_tk=WQD5zRepZb.DdQYY4sWGX8zA08pRJlXJfg4f0uCKG1Y-1795926681-1.0.1.1-i_ia2plhea.D_YeHY67nAfnEmu6spsJTNriy3wy7Wmk\",md: 'uzoURCXtlcm8pTlFeAHLJ1nxhzECT4EqKvM.uU5DTHU-1795926681-1.2.1.1-PI.iRPgxG7bX6bIwsizxmB9QJjgCuht.6qC9Ax2kHz5xGTelMorTDbshcCX5EVAUKFaOyOMN4UWfw3PPm0BfGaToXJokc8eGkmKV4BKlD5.Az6jNIyjbPeaZIxre9yyU9vJFSu7TYS8r0gcSdMBV9xgE.5EqTRUFHvflclZyQwYetjkf2iFU8wq_HpEXblqdrpzSU4amEWlQLkhL9UAjv2BEmZ_8qY3K1KLNy2sa.nUlEgW0LOIYvf1jWkGsSS.Q8yZwdvAi_X0AOf91ewPMu2rhCKf.qew89m8Y46mGKnsf8F0.p5aA7NuhE92nGjHX2Gf8Qg1tmSFxopBZ8M1HULTnbX4In0m32U_KU8Wi742TsGFIkv.bkjUqaKR5PhOQ1e4mWlHIzxHw.zyMK8iu7fIRzZmOoLikrOIpnM2oJZ9iYn_XnzegbzlinNDuj8.irk7OsE_0NIOrzVduz5UZvjdJn94xz9.5O4p2GWHorR6Qu3ae.i3yD8t9h_l3uLqJ4TLmSTQCBb_pI3gW.QfIPRd0JUVK4C3BB9n2kvNjJshec9UvXfZlFuMAOF09NPp4nlsY_jnGL.eluIGPIplPo3xbUbUYyjyTc.aMBUux6mShK4fp1kZe6BdEjzqgEUWH2Iu9N0oAcZ7eWpqi1bcG.m_NEE0vWsHpEJ0tlzElF6WamiVcaFs_0A920c86ze1004Bt3c1GE5vF.NWcN3Vz77dAs_WqjK7GRk08AvMTE.HaAALtY.0TYHDiHKDkE2T8z.TZU91ScEdo.UAzp2uQ_GGLvLOJ9FZ2wRMCU.gUfRbCCEOWTfm__C6rOLu3qymnoSscdwkrdVfwCf5fXZEPhQzUtDPbTGpfWR6LJWdajXvAML23XYlOg3E2ItHLRTUFBYhpQ1xwMZX21IalVqrAULSeU4ors01JV7JdzSeBqiZo.mPZSo0TItI6WfI.EXQpqaabxNoAcDUiGJfUahIPkKRLPC3RenpgyLbw4UlCxnnNLuFj0KPkLpffxhZSxBE858ZMIOlgCYFdiOhepYOjdDUINZeKCWJuX1a3ORhWD0qUIPyNeZPAteN0ugCs0S8ZEE1pGoNR0T3w9YGKJsrxHUTGWnualRWKZUTK9iu9FnQy.IaI7uODJYe40cAt9owADKWPy_KB1.K.NmDS02EKvA',mdrd: '6v4o1Syrcwe2G0bvJlUtXbWczgHJ5LGbSebMe0zso6w-1795926681-1.2.1.1-kawYcy0es18UBw5XSbFPy4.bZksFanANoUo2OzYDjysLu_LJ613av41sGye2pbYvBqOFlYrTQ3lK7JSNhjZv1BgpZ2LkJugC6MZRFRv_VUWrxoKrsEfqtRp0l2SpYEoI8tFxKGi34YUIb2.d5h0rdr2o_8zN6RF2dJnNOMD59Q8BWM6QXzA1s8SUg5mr4AjYL66lW6r.QRhabjjCq9R1WfQ8TCGLhwNvL5CVEEk2B0XJftnapW2fQf7pSliQrYZ731rpfMfodKw2t2H0J1WyuJCjAzDicMIlIKWX0Pi1Ma1rB65nPUmOMyNka0AXSd1UgX.Akv0oYLc3EX12dizssGuaAPHW7xYQlTtZC16wIAdRsy_N6hIrd1qSgzplk5.LymRBAWcqBEIfdD5Iigfszw',};var a = document.createElement('script');a.nonce = 'TtRmBaqSH3vJ7DukERyPkf';a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a61ee1de38bcdedd';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\"/llms-full.txt?__cf_chl_rt_tk=WQD5zRepZb.DdQYY4sWGX8zA08pRJlXJfg4f0uCKG1Y-1795926681-1.0.1.1-i_ia2plhea.D_YeHY67nAfnEmu6spsJTNriy3wy7Wmk\"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></body></html>",
+      "url": "https://www.rover.com/llms-full.txt"
+    },
+    "homepage": {
+      "status": 403,
+      "body": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-grvoDmZ6PJwZnglyVQzoBg&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#39; https://challenges.cloudflare.com blob:; child-src &#39;self&#39; https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri &#39;self&#39;\"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"Noto Sans\",sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width <= 720px){.main-content{margin-top:4rem}}#challenge-error-text{background-image:url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+\");background-repeat:no-repeat;background-size:contain;padding-left:34px}</style><meta http-equiv=\"refresh\" content=\"360\"></head><body><div class=\"main-wrapper\" role=\"main\"><div class=\"main-content\"><noscript><div class=\"h2\"><span id=\"challenge-error-text\">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script nonce=\"grvoDmZ6PJwZnglyVQzoBg\">(function(){window._cf_chl_opt = {cFPWv: 'g',cH: 'MnDTCi3Z.5ONPMz5hVioExPdSsShASvaruE70vB2Gus-1795926682-1.2.1.1-i63f6DdnQb.FRImfijzwMgbgFYgFUJOnToMkzgms_epWbKJT3Gl32K_1VVTxqVVL',cITimeS: '1795926682',cN: 'grvoDmZ6PJwZnglyVQzoBg',cRay: 'a61ee1e50825ebdf',cTplC:0,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:\"/?__cf_chl_tk=xXoqTUOUmgvZZHphJL7qzpOzv0Ag0zf8TKnnORIKyEc-1795926682-1.0.1.1-MC7Gw56IsBeSAOp_VHhRR1OD2Tx5T5h1DbnvNtVG5g8\",cvId: '3',cZone: 'www.rover.com',fa:\"/?__cf_chl_f_tk=xXoqTUOUmgvZZHphJL7qzpOzv0Ag0zf8TKnnORIKyEc-1795926682-1.0.1.1-MC7Gw56IsBeSAOp_VHhRR1OD2Tx5T5h1DbnvNtVG5g8\",md: 'bEZAR7jDACRYvbiYG.1_yHz0__V_nOit7vbgct_pZxs-1795926682-1.2.1.1-8dY5DAxrix4THV5_GrNsHoRtHxHB4MxaCkOoWDYFChMp0bvLUkz_2QobB1AEtWdma9IBCX9pQkKCEj9DoxkhK6f6mxwBi2Lp_iTm25Aqc6iv51ItiKQLnaKqyC0wY.XGfpiCYCLzdB9ZqWxqcXAfg3IFhQvF.kJhcyu.wiJTlj4IbudLQU1hHXktESovmqTMxfzs0UtQ61Xnhe3d5ZoMfz65sXIjn2xPyAfaslqhgs6d8pTHxxItzLS6tCwadHsMnjdrjjMW2lZAzoIgJWbAmbWXiRkFCJ1Jfxw1jkYW1J9lAelIpheliQnX8IaTbEESAa3KelmPw0K0idbgEKO5F0z40eXhe2rFXAsH6.nQh0yvMH0G99kgqH4fLl2Aj18Ug6R2cqSfUGSuHIdZQpbMjhFuU6sbQm_S1ZCqqKm2c28bKxrSHj8cFnCbFQ3.VYTLII.AfuSfJ7FjC910CYBsl1I1OVFeelpIxnFwQDdoT5E7D4fsNY50ZW2kqLHQhR94TfNv4oUJiiymewAV3iWZi0sq4G.3SZLSTfBRjAxwRC5s.VIauTmY7XR5G2AUAH5iJTLMpwAy77BdgFu8gVw3c3fbtSNn1dHEWMONmxSsxN7evDmG37Bj.4o8i90KAgSXziMP1OFkbAK7i2V477Vw48Rw.i3tVSZ4wcuoDSfjO51cf3KsuEMRWoJWACiGm4RlUvJV4_m1SsfGKagcfo3I_JLFuA7nZ6kExQTrYyOg1KN2VesxJfBbng6exkIpIpr2Qgm2UcPDwira7NYZ3AGNdiENhXGxJyWk_NIKuOgcAUQJ3ppHrOeCWbliFZGPkxOYVmv0NqQbOs0wRFgYC3_jybXsVSYbABItpdkNe0ETPXyeneomj2LLgXR9vop5baxZS25btuejylUwxoRR.EMmIxuftuzdxogUlVQZmDpfrJGtuCEwWsDTJQqzW6i4eO41qyUMrGkxaaSqZMMMpJjrDWiXO7h.3WkCnYYDJ1n3D.Pmgq7w6IbEdQrTgbpXfuNjlvz3L_FzDn_RyHi1yCFLC2OZUxCA1AoNc5L01oLVHyBBPe2Pyja87bSFbGhoooJYevTj7HqxMrSUXQPNNsTYRzZQBnpYBCF84o0JJQ3FyqMDqv.EaELuWliaoS.VHb_L',mdrd: 'K_QZHQ3OB93EkKB5yDoaAL2ZbHP8Si9my4pMgsaNBWA-1795926682-1.2.1.1-vwUkXiPA1x5BRHCvyxmCAMTqCanPeNXEaNZMHlpZehEysa8rfToJJmkd7Tu5BKH4ib5gwFpenSBCZpyedHjk_bkURSya9ud52pw7oUK8CqBYf8nMMjX3DrJ34RfzmeyhJLTiGnqNkq0GLD8EwC3GIJ1QIZpAIbVZkE8SPkBHINVTQJLHF2ILlooX48naZk9CPXQFt66u4NmIi4nyJfuignUPSvMDNVv57MJRT5feDJrOFgqeU4SMXMam8s4izhVnMwhCIg5USm1n8jrKun_L8k.a8vB6.Lf5VLPCgp_Qd2cLeieVPDY8qET8cpUlSSfH29xBQy_svO09V8mCX7aeFpTX12XeGDnKfmBeFe.MzGpjOgXv4TbmuLn1OMHZO0BG7Emai6skUQdGZNt_pr9MeXD_7RscRRFQccgqlomcpus',};var a = document.createElement('script');a.nonce = 'grvoDmZ6PJwZnglyVQzoBg';a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a61ee1e50825ebdf';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\"/?__cf_chl_rt_tk=xXoqTUOUmgvZZHphJL7qzpOzv0Ag0zf8TKnnORIKyEc-1795926682-1.0.1.1-MC7Gw56IsBeSAOp_VHhRR1OD2Tx5T5h1DbnvNtVG5g8\"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></body></html>",
+      "url": "https://www.rover.com/",
+      "title": "Just a moment...",
+      "lang": "en-US"
+    },
+    "sitemap": {
+      "status": 403,
+      "body": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-fmIIF9JUfNcvQxZKFAl1iY&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#39; https://challenges.cloudflare.com blob:; child-src &#39;self&#39; https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri &#39;self&#39;\"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"Noto Sans\",sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width <= 720px){.main-content{margin-top:4rem}}#challenge-error-text{background-image:url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+\");background-repeat:no-repeat;background-size:contain;padding-left:34px}</style><meta http-equiv=\"refresh\" content=\"360\"></head><body><div class=\"main-wrapper\" role=\"main\"><div class=\"main-content\"><noscript><div class=\"h2\"><span id=\"challenge-error-text\">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script nonce=\"fmIIF9JUfNcvQxZKFAl1iY\">(function(){window._cf_chl_opt = {cFPWv: 'g',cH: '19eCrm6D6Pk6VzEqHAiK5.SSHwNLPLlw2f9KR7bwxt8-1795926683-1.2.1.1-67gNN6WurwF4mgijPlZi8OOh9s5uo0SJddPBSkRUNqcevjyp9cSe112rbtwUdcOU',cITimeS: '1795926683',cN: 'fmIIF9JUfNcvQxZKFAl1iY',cRay: 'a61ee1ebc95f87d4',cTplC:0,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:\"/sitemap.xml?__cf_chl_tk=s.38FHg8lfS6ofA0.CcxND3KK0OiWxI93VZ._RDqzIg-1795926683-1.0.1.1-Y7cqjcD812eQC7KClHu7pIKuWIjXx4dSnRSOoYTVwc0\",cvId: '3',cZone: 'www.rover.com',fa:\"/sitemap.xml?__cf_chl_f_tk=s.38FHg8lfS6ofA0.CcxND3KK0OiWxI93VZ._RDqzIg-1795926683-1.0.1.1-Y7cqjcD812eQC7KClHu7pIKuWIjXx4dSnRSOoYTVwc0\",md: 'K_1jlRTvymw3DGODZkVWTteKCvM0unOoe0onXtzc0E4-1795926683-1.2.1.1-_snhZ7x6ZZsAiYLSCd379tmr7TDMDc0W4CI4BAZFLz7ndS57H2DvxaoRsVJHZWzhy3uR4WHMe6VBhOfeZruMS76q_Se1P5N2qJACpe5P2wUwvQ9ip2RIhQ__pNz6pOYYudvnci_DTSJT0lMlV6Pde_d54SKwaiMaeKz9fO4vKPh2byWV_DYmvtsagjTg.XYrW8IhnWdGSbkNGQQ0aJT8v6Rw7kVuUsfdeU_wC5Tj5HbEoy4uarMSZusD0KSOMPqqCneMmUu_04NMp8AQullKv1cGAeAAtW66qgaoid1oYaL.9zn3hv2q52vd47EFFTJKGou0co_eoj_mZMv_OahQhoU3n9WCvz5eHUR6CxZYuO6HklDfbh5R9B5owq1L8qGH8qVIj9CFykQVzXcpngCVmuYq4_2MRIhh5sXvI_waE6qdxVLcG0hNsHEf1WdyGb89jY2stbj2hGyLZmAyUFyvcq0G5mki6K8pOGtf3WHLAQumy7k8InfwchuSjjNZoM.mEu87QC0_RYqL8cGSE8JOoUCC2UND7QAm5UQStTo41mtJcGFsmmt1CIgCArKOqcSbmHf9I0RQGHadL4il5H45_9HDTf022DZbaYspCK7tvVDuA8RBpFDu5q8qbalirOQn9WNEiPrbIkjaZNz8c3NAC6ChVIfSo.eUV.k4W4toBRJRqzMSkSxI0fmb7BzUE0HThpGqoFpsbj6tIPGFRt7a.QqnUybkqX66_fkP.0qGNHtgKHvLWNLdv9AsGtarz3n.UYYPf_d4u5Di8uMp4fakmjjz3KqM0oOdqUyPt6EP_oGYweQltUDl8v.TxrD1.2r1zfy9IFgPCwPUMG3Id7xC79DNAox1q4n.Sy8SFfKAaQ4Uy_p2ePmrmeRlTN.667LdVj34r38z8TmB1Ia24CYg053iwslFoQOz89dON4a3brj1_dSrvkWltMlMX55MIVZEGTUpL0T8uFl5z4nbf5HP8EjbKmIG5vH1ymUd21cL49cpFgSJPgy.N3xtYsNDJMzr73hCTQ3RJHpCOUdTnC9ZQRacxBpVBEmOaH5UiyQIYYTImwz1bshB5P7PsACQhKIKNccZ5Pevak7jIMLvdDYAZccRwh_bIZqBPLMganDvmBTq52N4.3UjONq8rsvuOe3WzdXE0O4V3VlD_fFLn9M4FQ',mdrd: 'eZSlJV2ENYGwsQtvOPrtpHpm4hWBLGpwipmiMd4TnwY-1795926683-1.2.1.1-tNgTNFHh_4qxIgYN7VVoCQEgc2AkJjMWIb.RfdlrnJJPZXeDOwn1a3.fPDd7vmw7vVGXSB3UtIvHave4Z3q.N..vJJHOHEmrBYVHbV4u2XUXAlbNaYaQFQIgdl0sHxL3CruMwmZLTHJAiMMnRlbpWdoL_unJOCBWqh35E_tFFGxREsPpFwIkJRiM0Jn8uSxCUbT_OvrHVxGAxnAVZYgr1ELUi1gJtPZYulfuZIcQ3i8lyzxUlmLrMv3meJNfRLfmGbi2L3Uorqfcs3c11UfM.GuVgS8_r.FDC7cYkauUhFUVjTo0zDwVOBqFb6el8HWCtxhsoSxh24E0MLxMb50NKrrCCX30DoOo9RmR3l5QObyQwBkTyH8_vJc8OzURk2DGQrWkJ7NoFillkxkFYinCpg',};var a = document.createElement('script');a.nonce = 'fmIIF9JUfNcvQxZKFAl1iY';a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a61ee1ebc95f87d4';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\"/sitemap.xml?__cf_chl_rt_tk=s.38FHg8lfS6ofA0.CcxND3KK0OiWxI93VZ._RDqzIg-1795926683-1.0.1.1-Y7cqjcD812eQC7KClHu7pIKuWIjXx4dSnRSOoYTVwc0\"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></body></html>",
+      "url": "https://www.rover.com/sitemap.xml"
+    },
+    "agentsMd": {
+      "status": 403,
+      "body": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-k0FC5aljvpanT7PZdt4WpS&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#39; https://challenges.cloudflare.com blob:; child-src &#39;self&#39; https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri &#39;self&#39;\"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"Noto Sans\",sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width <= 720px){.main-content{margin-top:4rem}}#challenge-error-text{background-image:url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+\");background-repeat:no-repeat;background-size:contain;padding-left:34px}</style><meta http-equiv=\"refresh\" content=\"360\"></head><body><div class=\"main-wrapper\" role=\"main\"><div class=\"main-content\"><noscript><div class=\"h2\"><span id=\"challenge-error-text\">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script nonce=\"k0FC5aljvpanT7PZdt4WpS\">(function(){window._cf_chl_opt = {cFPWv: 'g',cH: 'FOb3h_E4EAZk4JK5X6ZN7kXcs72kfua9.ZA2dpE5UJY-1795926684-1.2.1.1-DqQETHu3D4sL_AVo36TbY_WirNW38zKqxOGJabKT3upCTA9Nucm6iqtKkl_aR3Y2',cITimeS: '1795926684',cN: 'k0FC5aljvpanT7PZdt4WpS',cRay: 'a61ee1f2ef8052ff',cTplC:0,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:\"/agents.md?__cf_chl_tk=PxKHo2PjEmhHq5bSlktxzkAe8l0wDuOKOd4tUbtRwDM-1795926684-1.0.1.1-GYmoEAP9fFz3_8cHyH1qE5T_sn4WiLFSfebhKOZvGVQ\",cvId: '3',cZone: 'www.rover.com',fa:\"/agents.md?__cf_chl_f_tk=PxKHo2PjEmhHq5bSlktxzkAe8l0wDuOKOd4tUbtRwDM-1795926684-1.0.1.1-GYmoEAP9fFz3_8cHyH1qE5T_sn4WiLFSfebhKOZvGVQ\",md: '1ExiKIcanN4a93SA727T8hqCGgjtC0NVd71zgCCzPVM-1795926684-1.2.1.1-GhyewP_WSEgvdbqo27xFcOmXc2KoSp5uOV7kq_PdJ4JdnhhQUUWmumXXRyydUWvmXJdcT_PkWXU61udWUF0vishsH7Mf1DHP13a11MfoUbazwuXjxecFG84c1G2HaSGDrafA6eOBdwnyQnZMAW8CUdFGvayVdR1B.z4lvbwNsFhQjZF_2GgjUiNPbZDugIzHjaYtVi0C6jRl69yEGx9Udsi4jOBd0v7TAth.oVInQchO5gXQAAchU13jZ.25tzYDOLSwBntKX_k._yE7.tKQp9XGbpBafYjUn_eyG7wmQC4XFOHJBl.klG5RLpDt67oj8bu.gafvKq2sRCGvS3R.CsGYz0shqdDfXOIngqf9zFzLPpm_8bbhJtzhGD6LJG1PRJQQb9hSgOyAjWXhepSZSjpUjpYVKmoBG55b5J5MUS6fyAMyyt47pGcBOK_leWXirUUeYE2syRZkTrJnXbueQMXFV4bEImiM2I8K0vNAQ4PC169SzhZcfvE_7nF4aUNFpxHAvPA99RBndFiAm0y2EYzwZmyMPPg6pJUbfAasogG6abT7M7e20hChe5cQrlIscPrhaBmoNdEvqlQx9yxq.0VFRqlTD1fjaBXJrC9OHraN_K8_K_JWcHgShB9kop_kuZHqVw9juruEiO114JYvj_tOwjsBykbFA..nOJbhL5Re09Ziar5qb3HaeUnTDUGd.u.WhjVXQwGi4MzGyB_YVK4xkKB8yFQeAOoOx.VpI.PZswG8pQcKR_3704hw4tpM7u58cbZz8_N4J.R6gvpFoMk3lOdsgAQJKh0wvqzzWWr0cSQ17c2jjNdbkVTOZnSQmDJSTi2Axs_YcLhwoWBRKovnAXEIGdeWrIusbiCwg.wldvq5whBY4PIkczPkvt9IB.7WWkfXr0eD2U7yYM8OgJe5KORn31w3G8Ebas69l_3bSNpi3n9agUyCXHCzyDoWi2WysYX10SrPLY9RtcUOVoSlsAuFqlc8A.ZEt4H_6.0pZBj4UQqdtiViUl3ekP4zEARAqtMqklhIXEJk.rxjUmg4iGjO1joUrOFoC89jiw5jLGGUMHQql.drHUS.lfnW8xoBsNkC1RaZSFwdY10alYxicV4i2E4.wkrfJlvNmFvk1wOLr0om9dP4hC5vZ9O6et2rDlzur_YYBhQUvxr3rA',mdrd: '01.jKxfj3DfZX___Z4fm760M7luM6yy84.xPiIOvtRc-1795926684-1.2.1.1-7S8qkeBJUHfznpxkx8s5M8V3QqqQOGroZf5X9UXRXm0AFky4sjHRtdG2Ts4WK1lVjQHbMkHvVTrLEPi_mgcWWEDwVpLOLgwHX9wb0G9qJe8Z30tgW1f4p_68qCI5_O3WzyALgkh3vIuH8foiYU_1e.yldfwRi6.5s8oG4mEZ_tMHNoMLXuf2UU.fZlSAkKUcRjvlVH0Zw6Y.yhkErSP2FctPmwK9YhiHBif2tfmF1gdS7J0DVouvkKEclYSLdksZN96VLbf1BVDqCeUEe7StE0EGTThw4mL1t_DUXGLWU8yj202gbWdvjObDTUMGEh8Zs1SBObsSf9R9CJWyQf7mPO_zETK1NleM2vaLO9WuAdfl5V08GvSAgnBc3ROxVCbSyXs6nFNNeCGtH.7vZhC9cA',};var a = document.createElement('script');a.nonce = 'k0FC5aljvpanT7PZdt4WpS';a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a61ee1f2ef8052ff';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\"/agents.md?__cf_chl_rt_tk=PxKHo2PjEmhHq5bSlktxzkAe8l0wDuOKOd4tUbtRwDM-1795926684-1.0.1.1-GYmoEAP9fFz3_8cHyH1qE5T_sn4WiLFSfebhKOZvGVQ\"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></body></html>",
+      "url": "https://www.rover.com/agents.md"
+    },
+    "openapi": {
+      "probed": true,
+      "found": false,
+      "urls": []
+    },
+    "apiDocs": {
+      "found": false,
+      "urls": []
+    },
+    "mcp": {
+      "probed": true,
+      "found": false,
+      "urls": []
+    },
+    "aiTxt": {
+      "status": 403,
+      "body": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-LZtfk6baezKpry1etp3M5I&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#39; https://challenges.cloudflare.com blob:; child-src &#39;self&#39; https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri &#39;self&#39;\"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"Noto Sans\",sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width <= 720px){.main-content{margin-top:4rem}}#challenge-error-text{background-image:url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+\");background-repeat:no-repeat;background-size:contain;padding-left:34px}</style><meta http-equiv=\"refresh\" content=\"360\"></head><body><div class=\"main-wrapper\" role=\"main\"><div class=\"main-content\"><noscript><div class=\"h2\"><span id=\"challenge-error-text\">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script nonce=\"LZtfk6baezKpry1etp3M5I\">(function(){window._cf_chl_opt = {cFPWv: 'g',cH: 'UXRublFgJpW9_4Iyke8aEBxZfHb6WXvSmQcGYNkKZOY-1795926688-1.2.1.1-7AuxMtonntdaz8SL2T3KPKTLKRc5a1D2IWZNB9mhAvHpmWrLdSUPsDeu3kwfqNir',cITimeS: '1795926688',cN: 'LZtfk6baezKpry1etp3M5I',cRay: 'a61ee20deb342760',cTplC:0,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:\"/ai.txt?__cf_chl_tk=ikjFROHqETyY9zE53p3_LT6pY.39xA8mL65jH.BmhF8-1795926688-1.0.1.1-aH7xzbPGwLHzKUycAOt16dQZst8.HipR5M5I9lLoTfw\",cvId: '3',cZone: 'www.rover.com',fa:\"/ai.txt?__cf_chl_f_tk=ikjFROHqETyY9zE53p3_LT6pY.39xA8mL65jH.BmhF8-1795926688-1.0.1.1-aH7xzbPGwLHzKUycAOt16dQZst8.HipR5M5I9lLoTfw\",md: 'LosEXlKWnxGPl2paRGYV_Der_3n2qJecDpqY8g.pNl4-1795926688-1.2.1.1-j89CKeFIdj07SfS5afPExD9jyp1S29u4.k7cctYi5uOGIYIMgx6YfOnFTLX2yCdM_Jk87T80D5f8ucPZG6VxHWO8xQaMTfhji8xheLC1PgPFPZEZQ5LZr4u5uA4nTJmLMImUqycuz2EpuR2zI5wMv6fMGcNbztD0grQiPFywWQ7df_LYCvGRXqMYpYeXCSqKqdyFbLshzST0FWtX2P5lfWRFFk1K.QtCOAedLDcfmloQ5yTyH.CMuvyUNkiaPEInPHvZTc.V.vSyIpbqSgyHNjBfsh2JR0qP_XlGbOHTQlf7Yh2RBdXO5nuraz1X30zWTJ.0sNgiPKt4hAt4kefvjzPyaGjggu4wG8nqmrl1Ym.bCAOQH_.Wfs6fn23.OX6vZJ7LNjhstcBoO1T.j0NGXloG5thhSW.LXYOXxc8dzZHoHaM6oxDKaid2eMWl6erKtzHZK.jrV9.VQfAqaHFTJfrt4kFS.ShxrGP2ccChk9u_M7IUHho2XwD7lmjulz8NVZUz8ay5o5e76QIfi78L_zr.gQRUaT6TG8rd6BjzHm7wRvn6UO_YTtDBsfTxHfJHzs_a4MOIp66.Lu0KLHgrPMy4bZytzl0vrtqBVOn24LtB9cgIqBLRm2vbxQaHQEQHoqOCBcLDLbkxtIGdLHDEpq8yda6vcnSzTchkwuTO46uaQh2iUMKmn63tQNouKBNmwb6l1wcw0gzJGs153emlK._EOMi2e8ULBnpOx3ugyyNX9opPg8cmsWKbYLliCYOIoRNqDpxrxJe_xtyuMEab0vCQViRmaJse6QihtHvZGb7fnCBmbALfT0UYN7Hi6ADLN_dRFQTX3iKxDjPjXWwtcU1thdFLQ0FknbP7yZzbvkHvdCghDMmrFJGZnwrEj2wPyBlkIp5qxxPCvghv.2DmycAwGa5aoYnLS91FS31eQcvtGxiKW_srJldpcN61CMwMUYwQEB6KLk0okvvt5FPFABay5SsqfM9m_XPDK8hprWqWvqP.hS_V7ckrV8tL4TZS_OTSfxHuUlJjVc5icvPfabeo13GpPnH49ABIU.9ATrQb4cVy72CSdEyxAVUPXBz6c9bnPIe2uXiooeQOthWuffAZlY01xw1P8yeuIEP8OLv2U3www0oWpG8i.pBTmmjr',mdrd: 'VxXaNZFsvkydeEmiMn965BTVAxKI9TtebQbzD84Rwmg-1795926688-1.2.1.1-pOkX75D7VRsMEumeMvcHhVP_B_o9pcYGKf7GK26QDoqiZ_GzOJRYEd1qt3RfZjb9GbL7ExksR1pyV_83_yKXJkbu6CkMGSktF2yxj.MUwkJF6o3jVw05pSzQ6Qgfsm4ji8eWxT2qBlaogAhX.aZ2CGlHP6TUG0BP7bRsbADi.uzlF2EtRfv8o02JMI919hFJRXx.NQg3Nqlq9ROA7.dTu07XehBLaXv32rtdMUAH75WdBjtTCfZf1PBOdyg.f_TLj_m5X2fj_aCsgHniuK47exB3u7SCS2DyBSk.prfZJzokZTjHhJqG4yW2RwaK6m2qQrmvsoYLKHRc5BZbpWk2WhL3u26l2h1TomXy3G1PLzgLcsY2fJEMiVc7Sl_uh09lcOl_vrpApyKnVXybI.4PEqbX4VYgnK8pj4R0Eb.leXE',};var a = document.createElement('script');a.nonce = 'LZtfk6baezKpry1etp3M5I';a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a61ee20deb342760';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\"/ai.txt?__cf_chl_rt_tk=ikjFROHqETyY9zE53p3_LT6pY.39xA8mL65jH.BmhF8-1795926688-1.0.1.1-aH7xzbPGwLHzKUycAOt16dQZst8.HipR5M5I9lLoTfw\"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></body></html>",
+      "url": "https://www.rover.com/ai.txt"
+    }
+  },
+  "afr": {
+    "domain": "rover.com",
+    "engineVersion": "afr-1.6.0",
+    "scannerVersion": "scanner-0.3.0",
+    "scannedAt": "2026-11-29T04:31:28.997Z",
+    "score": 23,
+    "grade": "F",
+    "state": "scored",
+    "strategyTag": "Unconfigured",
+    "layers": [
+      {
+        "layer": "L1",
+        "name": "Reachability",
+        "awarded": 12.5,
+        "max": 35,
+        "checks": [
+          {
+            "id": "l1.robots.ai-policy",
+            "layer": "L1",
+            "name": "robots.txt AI crawler policy (14 UA families)",
+            "awarded": 12.5,
+            "max": 25,
+            "status": "partial",
+            "evidence": {
+              "source": "robots.txt",
+              "detail": "search-type 4.50/9 · hybrid 3.00/6 · training 5.00/10; strategy tag Unconfigured. Unconfigured examples: OAI-SearchBot, Claude-SearchBot, PerplexityBot."
+            }
+          },
+          {
+            "id": "l1.no-tech-wall",
+            "layer": "L1",
+            "name": "No technical wall for transparent AI UA",
+            "awarded": 0,
+            "max": 5,
+            "status": "fail",
+            "evidence": {
+              "source": "GET / (transparent AI UA)",
+              "detail": "GET / → 403 (blocked/challenge page = technical wall)"
+            }
+          },
+          {
+            "id": "l1.basic-availability",
+            "layer": "L1",
+            "name": "Basic availability",
+            "awarded": 0,
+            "max": 5,
+            "status": "fail",
+            "evidence": {
+              "source": "GET /",
+              "detail": "GET / → 403, homepage unavailable"
+            }
+          }
+        ]
+      },
+      {
+        "layer": "L2",
+        "name": "Legibility",
+        "awarded": 10,
+        "max": 40,
+        "checks": [
+          {
+            "id": "l2.llms-family",
+            "layer": "L2",
+            "name": "llms.txt family",
+            "awarded": 9,
+            "max": 14,
+            "status": "partial",
+            "evidence": {
+              "source": "GET /llms.txt, /llms-full.txt, homepage HTML",
+              "detail": "llms.txt 200 and non-empty; GET /llms-full.txt → HTTP 403; homepage unavailable; cannot check llms.txt link"
+            }
+          },
+          {
+            "id": "l2.structured-data",
+            "layer": "L2",
+            "name": "Structured data (JSON-LD)",
+            "awarded": 0,
+            "max": 8,
+            "status": "unknown",
+            "evidence": {
+              "source": "homepage HTML",
+              "detail": "homepage unavailable; cannot check JSON-LD"
+            }
+          },
+          {
+            "id": "l2.semantic-html",
+            "layer": "L2",
+            "name": "Semantic HTML",
+            "awarded": 0,
+            "max": 8,
+            "status": "unknown",
+            "evidence": {
+              "source": "homepage HTML",
+              "detail": "homepage unavailable; cannot check semantic HTML"
+            }
+          },
+          {
+            "id": "l2.sitemap",
+            "layer": "L2",
+            "name": "Sitemap",
+            "awarded": 1,
+            "max": 4,
+            "status": "partial",
+            "evidence": {
+              "source": "GET /sitemap.xml + robots.txt",
+              "detail": "GET /sitemap.xml → HTTP 403; robots.txt references a Sitemap"
+            }
+          },
+          {
+            "id": "l2.content-signals",
+            "layer": "L2",
+            "name": "Content signals",
+            "awarded": 0,
+            "max": 6,
+            "status": "unknown",
+            "evidence": {
+              "source": "homepage HTML",
+              "detail": "homepage unavailable; cannot check content signals"
+            }
+          }
+        ]
+      },
+      {
+        "layer": "L3",
+        "name": "Actionability",
+        "awarded": 0,
+        "max": 25,
+        "checks": [
+          {
+            "id": "l3.public-api",
+            "layer": "L3",
+            "name": "Public API",
+            "awarded": 0,
+            "max": 8,
+            "status": "fail",
+            "evidence": {
+              "source": "llms.txt + homepage HTML + OpenAPI probe",
+              "detail": "no public-API evidence; no API documentation entry point; OpenAPI not found"
+            }
+          },
+          {
+            "id": "l3.agent-instructions",
+            "layer": "L3",
+            "name": "Agent instructions",
+            "awarded": 0,
+            "max": 4,
+            "status": "fail",
+            "evidence": {
+              "source": "GET /agents.md + /llms.txt",
+              "detail": "agents.md HTTP 403; llms.txt has no agent policy section"
+            }
+          },
+          {
+            "id": "l3.mcp",
+            "layer": "L3",
+            "name": "MCP interface",
+            "awarded": 0,
+            "max": 6,
+            "status": "fail",
+            "evidence": {
+              "source": "MCP probe",
+              "detail": "MCP probed; no endpoint found"
+            }
+          },
+          {
+            "id": "l3.site-ai-features",
+            "layer": "L3",
+            "name": "In-site AI features",
+            "awarded": 0,
+            "max": 7,
+            "status": "unknown",
+            "evidence": {
+              "source": "homepage HTML heuristics",
+              "detail": "AI features not probed"
+            }
+          }
+        ]
+      }
+    ],
+    "breakdown": {
+      "l1.robots.ai-policy": 12.5,
+      "l1.no-tech-wall": 0,
+      "l1.basic-availability": 0,
+      "l2.llms-family": 9,
+      "l2.structured-data": 0,
+      "l2.semantic-html": 0,
+      "l2.sitemap": 1,
+      "l2.content-signals": 0,
+      "l3.public-api": 0,
+      "l3.agent-instructions": 0,
+      "l3.mcp": 0,
+      "l3.site-ai-features": 0
+    }
+  }
+}

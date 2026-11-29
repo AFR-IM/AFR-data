@@ -1,0 +1,252 @@
+{
+  "signals": {
+    "domain": "downdetector.com",
+    "fetchedAt": "2026-11-29T04:49:21.861Z",
+    "scannerVersion": "scanner-0.3.0",
+    "robots": {
+      "status": 200,
+      "body": "User-Agent: *\nAllow: /ads.txt\nDisallow: /search/?q=*\nDisallow: /\n\nUser-agent: Googlebot\nAllow: /\nDisallow: /search/?q=*\n\nUser-agent: Yandex\nAllow: /\nDisallow: /search/?q=*\n\nUser-agent: bingbot\nAllow: /\nDisallow: /search/?q=*\n\nUser-agent: Slurp\nAllow: /\nDisallow: /search/?q=*\n\nUser-agent: DuckDuckBot\nAllow: /\nDisallow: /search/?q=*\n\nUser-agent: Baiduspider\nAllow: /\nDisallow: /search/?q=*\n\nUser-agent: facebot\nAllow: /\nDisallow: /search/?q=*\n\nUser-agent: ia_archiver\nAllow: /\nDisallow: /search/?q=*\n\nUser-agent: iaskspider\nAllow: /\nDisallow: /search/?q=*\n\nUser-agent: Twitterbot\nAllow: /\nDisallow: /search/?q=*\n\nUser-agent: Mediapartners-Google\nAllow: /\nDisallow: /search/?q=*\n\nUser-agent: AdsBot-Google-Mobile\nAllow: /\nDisallow: /search/?q=*\n\nUser-agent: AdsBot\nAllow: /\nDisallow: /search/?q=*\n\nUser-agent: Qwantify\nAllow: /\nDisallow: /search/?q=*\n\n# Newly added AI / crawler user-agents\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: ChatGPT-User\nAllow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: meta-externalagent\nAllow: /\n\nUser-agent: Bytespider\nAllow: /\n\nUser-agent: Amazonbot\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: Timpibot\nAllow: /\n\nUser-agent: DuckAssistBot\nAllow: /\n\nUser-agent: Perplexity-User\nAllow: /\n\nUser-agent: CCBot\nAllow: /\n\nUser-agent: Ai2Bot-Dolma\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nUser-agent: Claude-Web\nAllow: /\n\nUser-agent: omgili\nAllow: /\n\nUser-agent: FacebookBot\nAllow: /\n\nUser-agent: anthropic-ai\nAllow: /\n\nUser-agent: Diffbot\nAllow: /\n\nUser-agent: YouBot\nAllow: /\n\nUser-agent: cohere-ai\nAllow: /\n\nUser-agent: Applebot-extended\nAllow: /\n\nUser-agent: meta-externalfetcher\nAllow: /\n\nSitemap: https://downdetector.com/sitemap.xml\n",
+      "url": "https://downdetector.com/robots.txt"
+    },
+    "llms": {
+      "status": 403,
+      "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Downdetector</title>\n  <script>\n    // Solving the challenge reloads the page with a self-referrer (?__cf_chl_tk=...), losing the\n    // original one. Save it where ServiceStatusTracker looks first (src/lib/navigation-ref.ts in\n    // downdetector-services-core-frontend). Stored pre-encoded: the tracker puts it in ?ref= as-is.\n    try {\n      var ref = document.referrer;\n      if (ref && new URL(ref).host !== location.host) {\n        sessionStorage.setItem('dd_navigation_ref', encodeURIComponent(ref));\n      }\n    } catch (e) {}\n  </script>\n  <style>\n    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif; background: #fff; color: #1a1a1a; }\n    main { max-width: 640px; margin: 15vh auto 0; padding: 0 16px; text-align: center; }\n    @media (prefers-color-scheme: dark) { body { background: #1a1a1a; color: #eee; } }\n  </style>\n<meta http-equiv=\"refresh\" content=\"360\"></head>\n<body>\n  <main>\n    <div class=\"main-wrapper\" role=\"main\"><div class=\"main-content\"><noscript><div class=\"h2\"><span id=\"challenge-error-text\">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script>(function(){window._cf_chl_opt = {cFPWv: 'g',cH: 'Q_WcSxV6hoLSBHSpuIZ3K4p2_x4MIFTLwx9h87ulFME-1795927760-1.2.1.1-bBeOQ.ATEjtoYsTOdVlbaFCJkfYuqCetovXibr5u4ar4ygHnw1CudBifBT2h70QY',cITimeS: '1795927760',cRay: 'a61efc34c858adb4',cTplC:1,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:\"/llms.txt?__cf_chl_tk=T9JDAg9.ALMV5s58fiJ9pWF87_YixSzOhs9XldJdrt8-1795927760-1.0.1.1-in10_H5KjQeRVyuTYmVMLvjRcm6trM8aJfSPXui9qIY\",cvId: '3',cZone: 'downdetector.com',fa:\"/llms.txt?__cf_chl_f_tk=T9JDAg9.ALMV5s58fiJ9pWF87_YixSzOhs9XldJdrt8-1795927760-1.0.1.1-in10_H5KjQeRVyuTYmVMLvjRcm6trM8aJfSPXui9qIY\",md: 'ruvMDz_0eu3G4V5mFeWg_I_R.hV4IdgRxfoe5_2wEKM-1795927760-1.2.1.1-RCap8WzFzDlVMTIQAUsbaBFFqsW_vHMiK0.U_scgBF3mvDKIj7q8SQA6ZNvtfbz7Q5wlNPnUgso.OeP4TN38BMQ3Opz8Jhw3wOct2F3R4qthtUJwGlufAXLORWnG2FTv4u_p1Gx5YphtIyjWltJQa0iURPv1ehSkqzvCOrfDgzOSWryaTiXR7kM.AWG.zuo8JztV6y4v0p4HwwuhwTdSfdD5fwLhxZP0SsOJmejOxIHDeY0EFbiQJVXMJUlimXq4CRUp9PvPMd2xKkX.Y3kvb6woqsLLGKNN7hjL9Pro9AQamY67MaKfEfavSd_YL083E.sNLoJ7MunWi4uZ_UYwbW5sSlsqoPakI_52BnBW16fmqz41m1fGAaIuQVENYdykK.PTilLY1FpVRDhdjb0pZJcwhP3UAkoYT4.JpvnheAorawgTse4VR2cD2E9LItBMOncNNGOuP_3BLn0RD_zGnXjf..Iw_1F3R03aM8zoMpk99kadj4AxPqpCB57BedhPYRjUN2gmAbgfVITwYyPftMbmvv7zqENvsMAtGHBKxxxeh0loZR7awP0zj0YoAGHVh9bil.QvEH9DlYhtqXXMIK_hlKpa.IBPMjkMSUSoLlFyy55wn3gNvzUTIdKw3QdBOqilJThGlTyYejIseNnafDqAoCTEbIVHfMGSWn0W15l3IOANcYvSatEGWMhtSM8XbmYL_vl5t1tvE0q4WPZAm_Us3DiCEYdemJt0aLxXU.ytjKhh6NDFWQzF69kAG1PBDO.No0c.Mg8xDpJmPWpu676rrVFGF2pQwgSz3q5dMI_cqrikOGq0Ngi0drqVa54lTFaPkqy.cIxyg8smnOIYUKjGvx7e6pX_YnAKKoUrsI07saj_fLDvDmjXvnqepY0gGMJ8nHzXCqUuG9S0gWTUcz6vccpWu.fVQ7Qa.ttMenQCxXxt8BKVgqx2KPsN0yEX3CeZvWf92BnyVK5qiySJP94eluF6WfYj4NcJlRnD4RYNZpfGX32k4avluwU41KVF4ROsVVxWG96RRzxVG8IDdC9gjTKFm7TELKZGKLsFN6R0EbYF2_JpsspBbzhvDkjeX64.7FYqjRYupTnIDzc9lAkpADHkx5OUqxpajuujQWkNOay0plwwyimnvFb_vKWB',mdrd: 'Vw.M4Tm2t8Ga_ioUmt2aAbzZfjCnoOpv8dmFIilgMt8-1795927760-1.2.1.1-TFmuBb1w2oc8Kss0DW91iMq6NqhfAdGGepYiEiqossjROKU0qVWJG9fAjSkUW6_TSgyLXQulOlxljLCWralmAFEntZcQDDVuRH6RhPChtYCiJWn3zdsj.GMbmfzeG3DHHuPqhOGEt8QyWobJIxQGImkOoI9opa140NQz6emN3B58unRonIUronLh.Q0XxSaKJu9ZFlZQWhbWZ.Di2b1k7mr1wp95EWAE4W0P3jVvZ2GeYiuvr_x09omqnt_jAF42uEeTsAetN_Gh52fgnuLcQ7zxbFnpzVIfggJG38svmqpw3wbbAp1Efu0DBnPCchPdHxvqnVQN.fM00aX9x2zUCBYUumr7oiXqeq61qtcso9LjbxuKwAZkv9DVnR4ljYhr2xrynmJ7agyBgnxOb2iLNg',};var a = document.createElement('script');a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a61efc34c858adb4';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\"/llms.txt?__cf_chl_rt_tk=T9JDAg9.ALMV5s58fiJ9pWF87_YixSzOhs9XldJdrt8-1795927760-1.0.1.1-in10_H5KjQeRVyuTYmVMLvjRcm6trM8aJfSPXui9qIY\"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script>\n  </main>\n</body>\n</html>\n",
+      "url": "https://downdetector.com/llms.txt"
+    },
+    "llmsFull": {
+      "status": 403,
+      "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Downdetector</title>\n  <script>\n    // Solving the challenge reloads the page with a self-referrer (?__cf_chl_tk=...), losing the\n    // original one. Save it where ServiceStatusTracker looks first (src/lib/navigation-ref.ts in\n    // downdetector-services-core-frontend). Stored pre-encoded: the tracker puts it in ?ref= as-is.\n    try {\n      var ref = document.referrer;\n      if (ref && new URL(ref).host !== location.host) {\n        sessionStorage.setItem('dd_navigation_ref', encodeURIComponent(ref));\n      }\n    } catch (e) {}\n  </script>\n  <style>\n    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif; background: #fff; color: #1a1a1a; }\n    main { max-width: 640px; margin: 15vh auto 0; padding: 0 16px; text-align: center; }\n    @media (prefers-color-scheme: dark) { body { background: #1a1a1a; color: #eee; } }\n  </style>\n<meta http-equiv=\"refresh\" content=\"360\"></head>\n<body>\n  <main>\n    <div class=\"main-wrapper\" role=\"main\"><div class=\"main-content\"><noscript><div class=\"h2\"><span id=\"challenge-error-text\">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script>(function(){window._cf_chl_opt = {cFPWv: 'g',cH: 'CvXCi50dTbQNIUpyT8cfm9fqjDXZy.Yo6YnOuO7.sg0-1795927760-1.2.1.1-Ep_GU88kfvBIQkLih1yvz8TNPfixMpF04U17xhsZnCEXzLAU94hZg3iFVeT78d28',cITimeS: '1795927760',cRay: 'a61efc36394795e7',cTplC:1,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:\"/llms-full.txt?__cf_chl_tk=8gzCt44cjtTnZYYhYAF6jmZnMZOQCqz1RHRz0PAOpBM-1795927760-1.0.1.1-3YIoJYyBE3.xTsIkOGUE4LSlU455XoabtQykyzyasoc\",cvId: '3',cZone: 'downdetector.com',fa:\"/llms-full.txt?__cf_chl_f_tk=8gzCt44cjtTnZYYhYAF6jmZnMZOQCqz1RHRz0PAOpBM-1795927760-1.0.1.1-3YIoJYyBE3.xTsIkOGUE4LSlU455XoabtQykyzyasoc\",md: 'Adbv5xowI9zxWa0J1cYh1GN60klqafu3NBYt7n3iQpo-1795927760-1.2.1.1-dNJrgFFSNcyLSphgy_KyDxdM0C_1qgKFK96gT9KWxWca5tlmdXDyFfeJyvIxGFeDm39Rs8FFhqeWA3ukn966hSnliqRlDUVZgwHtaTGJb.ygYZrV0Xvte0I.ROStuJALPqCivzfZfRh8BRjOEMj73ZHBx811hDbMAa_dVwo_wpc6ZxFxZQ9mGtuCjQeJapuEdC8TbJKwfz7_9fl3RIYoSylM2MZA34PWUUTLIm8DKp_smIyLcrgZX3Qep_wLbMSbImTzkpDR8438fOWGLvc5J5XiKrgVjZ3yCy1QDPcJbURfiG0ytGUBnFDbosuMowlujwbrOza5JV69oIEJmwT0PkPaycE.WO6gultrsAMJ_EEkPQZqm6kUL5oVLzAXRmDANzGR_qqgG9uraXP1JgFOuas6vocbHA5BgqgAx09NJ8qDd8wMES0K9sijJjbvTJM0dN7LzBq3vXvB_IRggbZ1LI7nLwULawzBupPo8mD1XnjyLogdhX.UQK0psKRvzKGRbXInFqukC4yf9QzgibhTvtzA1dc4aSxvVBKST4kclRL.h3HPtrES8HgLk6P6CrxK7yOchKXsjqZeaGUbzbANc2wsR_NDF7p6om4TdDT20..EM3a.BM4Bs6GVsdvWPOir_ZMKSHiNmfWUNuRmYuX92zpWBIMVzFboEWE6ZSZC0RN0JjI4ovicEeaUfaywmqaauQDxoPIfeOYQMjIbtw3s2ofCGGYCyEvbeTwVubDIQp21Z_GlkTwVAdHdRb4kIWVKw2I0zlu8JIFsyCh81pgfoyDa6pH2ZM.3I.N7VfjYOFM3hBuh932c4GBYJGZp4srEZkTwYm1vV5E_McNg3UzJxSqOXSHje2h1Z5Zux8SB7yTjVCiTWplshsT88fOyFdVPiA8joTMy3yfh4uylXaUpXsXN3HqFBC9OU4jqU16l_LQRuD1inMkBG3j_HTS1jhLwKM88Ainc4Pf.Cd7GlxXORayUFChC3BM3dEycT25EaG8CJSiuSP1xi42DnmOYGk_tKlF0.VQtBho0vsEiKXYp3MtwYt9Y_yqGdcFy7qe5eKlrLkdCA9nBfBht6kDh7HO7VfasLe.HPSO4hG3sVO523H8sC4bTF4sd_RLw80HcdzSAxh5eJXEvnF96KWJDqtGc',mdrd: 'ksJwVg28J3DAEanUyAr8gYJ_afyMai9kr4vUujBeJk4-1795927760-1.2.1.1-bD0RHc9lDBRQ1NugHiH_dpuXlwfEUxxY2fDNsC9jf8QUdmNw2kB87Co6S6j0SaHWmDRZSHHFMMsKxl_QA.Zhb8V7GYhUtBolWhocvtg0peNpZU_1khNb5pPLMb0pOVldtVlkoBi5niHc18lnqbX21_VbPX9klCrwEsxd8DaM_lvlFNP_pcKwHk35VZg118vnN2zUYelxbgvai05ZsjFSdotypjj0cRLZsCNVG8TQZmc6_8C9_Z0wOY_1GoWJfJKfj5MHDJp6yXcrV8yokA.gu9NwV2zOMD_UyyifxAfhhMkMPtlb2_mOzYzRdbyR3eXzMw2eNZkc8zGF3A8zwudE00gdmzKO_A4K3F1GtjEr.O2UAUW4iwDZ04WFs.l.lqB6fWNWqEk0bE574ZylReVUmAolk.uegZ.yBpDLXdipfBQ',};var a = document.createElement('script');a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a61efc36394795e7';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\"/llms-full.txt?__cf_chl_rt_tk=8gzCt44cjtTnZYYhYAF6jmZnMZOQCqz1RHRz0PAOpBM-1795927760-1.0.1.1-3YIoJYyBE3.xTsIkOGUE4LSlU455XoabtQykyzyasoc\"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script>\n  </main>\n</body>\n</html>\n",
+      "url": "https://downdetector.com/llms-full.txt"
+    },
+    "homepage": {
+      "status": 403,
+      "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Downdetector</title>\n  <script>\n    // Solving the challenge reloads the page with a self-referrer (?__cf_chl_tk=...), losing the\n    // original one. Save it where ServiceStatusTracker looks first (src/lib/navigation-ref.ts in\n    // downdetector-services-core-frontend). Stored pre-encoded: the tracker puts it in ?ref= as-is.\n    try {\n      var ref = document.referrer;\n      if (ref && new URL(ref).host !== location.host) {\n        sessionStorage.setItem('dd_navigation_ref', encodeURIComponent(ref));\n      }\n    } catch (e) {}\n  </script>\n  <style>\n    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif; background: #fff; color: #1a1a1a; }\n    main { max-width: 640px; margin: 15vh auto 0; padding: 0 16px; text-align: center; }\n    @media (prefers-color-scheme: dark) { body { background: #1a1a1a; color: #eee; } }\n  </style>\n<meta http-equiv=\"refresh\" content=\"360\"></head>\n<body>\n  <main>\n    <div class=\"main-wrapper\" role=\"main\"><div class=\"main-content\"><noscript><div class=\"h2\"><span id=\"challenge-error-text\">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script>(function(){window._cf_chl_opt = {cFPWv: 'g',cH: 'n0UZ8_QSdoSPGkHlwQHe9bsC7vffsvj74_nsWthfcNA-1795927760-1.2.1.1-_NOOId5g7JOlu_E90RZDnDwTL_xTpdmHNKLbd4VkL8NSF4b5hcAXzkCNBJ0qKelk',cITimeS: '1795927760',cRay: 'a61efc37acd42b22',cTplC:1,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:\"/?__cf_chl_tk=mENSguEHoOvW1KIbiQd5UznhEWxWTCod2NnhbOFeG0I-1795927760-1.0.1.1-VduZjcJtjkSxPwSztsmuFiH53rYd4NvSx0pZn5T0Fs4\",cvId: '3',cZone: 'downdetector.com',fa:\"/?__cf_chl_f_tk=mENSguEHoOvW1KIbiQd5UznhEWxWTCod2NnhbOFeG0I-1795927760-1.0.1.1-VduZjcJtjkSxPwSztsmuFiH53rYd4NvSx0pZn5T0Fs4\",md: 'D26Svn5lNjTYiwAQTlpoYQZna9OXb8O1w17asWOFyco-1795927760-1.2.1.1-xi9CW_GXMbfinizCpja_PZBej2j0aRtrXwgTxhKt53IowjDtaLfCakAgbtR9bR.x8GRmBZIgTgF9y7g2WNRMdvFsvaxj5lYNvwT9RIszES50s2SqzN0eS_HuzJli5_KLVQ30D2McCUdh7soAK1E8MC7D0TnyTALxrSda86tg4QYH6Ot71zELWIbKofa6fgpNQKVOuPpxWjRPGFL281olKxikWXNvGczG4TMKlYBOLBTHfTpdY3CuipH9zPXUUNiaOSUymVYmn8ILuYUk8izeMD5XOxpiZaU1AC1srxgAytWfeL1picZpgMeBFlaM4Lh_6_eRFQiJ11etfkXA34ioMvhO1KtzNEoIBX1h.UhtIjMYi9P0LcrWSd6tuvBhTuztZa56RSEaiQGzzfjnFfpvi_1qZEjaYcV.MBNLTwjX76UDiFCuzY3H6CaaHI_.p9pxza2kbB7xcM8CmQr6XySOcFlSrOFAj2JbTQuw2wNUTysVZl3K1OKeojbwkCLmuSH6dSqSe0TA1cT_kYxfJDdDqyi0QJ6z.ZWI6Q_0gxnFFA_5fXOAa4su5liV4yPQGdsS06btD.GmUzRO6SNLtdx9tqXCZoKnPaBLic3Wr77sgEhpmkvdP193nVB.oiH2ZLAHkCJU65wX_BaNT8gHxypdhA5HELf4JDUNrRUnMBlAZrrkOGTzWsihWiswMbr7LOIaVZqEx9wKO2rS6J36X24Z1zU_UmFudv87KHI3hXfnRdtEhFVhnOimGizsZvGiqNoj8QCMBNKKIVqJZ8ryw_VwstYbOfcbYDH70naveiK7BnuBWegfxZIWX6P34RiFjLadXxqbkiHHRn70NlKgjgqSTjclqRxDnU.rTIkZr_3XJ2DfzQCKR_A1TYC1nW7BkcaEANgCdDx9yD0ak5gVZkpgU3TUJIFbK_hZdvx_oxcxSsUxs.6bWY5eTHB2llEj6JK8OBhxtYP5RYu_NSfJzQTPuN7MxuGKf6rClO7AgOpvqfHuaO7psWtPCPZo0_5_Q7sVCwABo2SHQsjPwikcXpyqp27BiALXWohDXZQhtiDc3caRFluzahUtcR7XQ60MVl.cmnEQFMzrtyLxqdQ8jXv1Fd3PcvkuMXR6V7zQJtwomEM',mdrd: 'rl05gxDFad15f4Yk1C496kmDhBcxd9MNB3nkoLy8O5c-1795927760-1.2.1.1-f9BxYs55JetU0M9rE9fgy_WKBSaQvApkUAWi41XRV_jVXUGOY1GIC.xBilXppz3Yx1p1z4jFmjY0SHccoycv513.mye07a5A75Cg8iZo6Efh0ZQHlx_FtUglxEIiGWgkUlidf8jQGKZDwG__PLxj0hHYM4nIvxzm4f_SBtQLQRDmhyWXcSLhQdxSlcSjo_CL8WBz5yUQQ0Mjr.4V5nhS0PgsRyPsIDjwTNRQP435kdEeh5m5yc.f73zcN8b.GtDB.G.OGKU1JA4YW6zWT8A8d2C0dBrKvNmQk2l_5VYPvF_JOhGcvliIGzvhlKps2urwkvRjrQPT.XLlN.oWveFJOU4NLML5mqrzE6ol_q5w03J7RI9.DXIBQ_F1HZE8IBzSMIti4qGmnAmolO3muIvBbiHGX0bV.jR7TCEkzZikKB0',};var a = document.createElement('script');a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a61efc37acd42b22';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\"/?__cf_chl_rt_tk=mENSguEHoOvW1KIbiQd5UznhEWxWTCod2NnhbOFeG0I-1795927760-1.0.1.1-VduZjcJtjkSxPwSztsmuFiH53rYd4NvSx0pZn5T0Fs4\"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script>\n  </main>\n</body>\n</html>\n",
+      "url": "https://downdetector.com/",
+      "title": "Downdetector",
+      "lang": "en"
+    },
+    "sitemap": {
+      "status": 403,
+      "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Downdetector</title>\n  <script>\n    // Solving the challenge reloads the page with a self-referrer (?__cf_chl_tk=...), losing the\n    // original one. Save it where ServiceStatusTracker looks first (src/lib/navigation-ref.ts in\n    // downdetector-services-core-frontend). Stored pre-encoded: the tracker puts it in ?ref= as-is.\n    try {\n      var ref = document.referrer;\n      if (ref && new URL(ref).host !== location.host) {\n        sessionStorage.setItem('dd_navigation_ref', encodeURIComponent(ref));\n      }\n    } catch (e) {}\n  </script>\n  <style>\n    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif; background: #fff; color: #1a1a1a; }\n    main { max-width: 640px; margin: 15vh auto 0; padding: 0 16px; text-align: center; }\n    @media (prefers-color-scheme: dark) { body { background: #1a1a1a; color: #eee; } }\n  </style>\n<meta http-equiv=\"refresh\" content=\"360\"></head>\n<body>\n  <main>\n    <div class=\"main-wrapper\" role=\"main\"><div class=\"main-content\"><noscript><div class=\"h2\"><span id=\"challenge-error-text\">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script>(function(){window._cf_chl_opt = {cFPWv: 'g',cH: '2gdNDImTwpCXKCFmjSgptBE6jLfx59zOnG6xbISopjE-1795927760-1.2.1.1-hcD8EsMIR1h9MPnC.5XqkLBUyZy1cAto9F0QiSLIhhNR0oDephWTO04gajd3JZmq',cITimeS: '1795927760',cRay: 'a61efc38fff10edd',cTplC:1,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:\"/sitemap.xml?__cf_chl_tk=zmOOtbVJw1KoVobEF338K1MLYK5yXNGxugXFFhPMS_M-1795927760-1.0.1.1-Oi3rvlPpB2TilpSkUeEl1r.RkCsy8Ny5e9dU6hgqNeg\",cvId: '3',cZone: 'downdetector.com',fa:\"/sitemap.xml?__cf_chl_f_tk=zmOOtbVJw1KoVobEF338K1MLYK5yXNGxugXFFhPMS_M-1795927760-1.0.1.1-Oi3rvlPpB2TilpSkUeEl1r.RkCsy8Ny5e9dU6hgqNeg\",md: 'iFLvkKqO0yQwaVQi9OT8aKRVNleeToiVHkAiMPloqCs-1795927760-1.2.1.1-z7JxlAowph5VGp_4E3h0d15WoWGdinYaR3ifF.e9unGeOeNXmGH3sZ_dv0VOR2KYpcvprtqtl6PCh1GloiN9biZ6zO3x0uYG1FiADFrzidJfSgdV4ZRqRYeFaTcobVD5.jam6TpJfPGFT_Em565zcmSDa6AuSBIISRVtUpreo0ftzcyO655UzgaqJKLPz7lxxFhJ9dAxgyDtvJbgNGMhs0fFwJK7RrwZyI_LOaslwVxLKF8LTdViNQP6acaleHQbr38FyynICO4JwxchMe8LOJ3.rWwLtMUHv1MaMf.UVCULkK3_77IVsMgWHn0ukasCa4Hnyk1TY113.2Hmk0DgEaDHj4xm4N1k8aGAuPSE1pfp7fBkVHn92OWuCmhBbG8EVUhDSVmi5D3K1UmgsCyPbSDeTJnhHzPq.48CT5X6_QjWcNrWlythgsSGqNKucTKAZjqXUYUOAmOwaO41IrrHbVlqvgMxspRKHQmJbO.P9rz4FR.uC_mtyTgInMVSmK_uGU73UH6YwqkEIRKbEwJfDt3Dprv1dh7MSc0cPygow.w9WjKkTFXIYW2JzsgYFkeqFx46ygH1vxm1264mt0hkpXpEwKHVaCI2thmUSqjZnbvPFoBXK3m5.TWv46vCTlj.U9KT09pwsXC17ovXHmzopgtbBMlhLK.IVIc_fD8caIOHjXfkNG8yZNUjbPv40rVSrCyfsGYNFoPJqt1FaHmJ4h2hsyp7zl2iqcfCT5k4esJWkn7nHeLR210K09FlFbiINqr96Q9xakwU6BNe7VF4pQNq2lcOtuldoQXl1UZQSogLJXlhwodzzJbZtZ.ufyAe79KPxyKrkq9b2XAQ4M_XE4ElWHlJqJgXZn4FJpIeB4oqCQtm_zIE3hLIa8tQcWnTuCmkg2FDC2jz3kvng.I0vP4UbvbDgLtl7YVrypYS1TCzSf60RRdoCQP4Bs6h2RPxManSEbOv0HVGPx70Cml6adbUbQNfeHVhR3dKEyWcV.ZCHGC8GPxLUPbEt5A4uTX5Yl2QT39PQSA1Sod8dg1ngQXj5qQMFM.MgkE92XYxNFgBR5RolYMkFtalv31i7U_fyZP6HamT8uJ_q6h_NVnkxVWqj3mJFWTiesUVKY1f38st.VBdZBrMsi4ipXo.x4Gl',mdrd: '2S7xSOk1r4R_MP8PcWpXhcrTm1E2p0imfljPmeRCQ.k-1795927760-1.2.1.1-WXtM5qcgwOUjGTCyq.P_GVDwWAARsNuwQ7NmESsn98lus6ns5Di0KSI7WUY230gZQESaadMNDu0I7GmNP.UHkUS0r7Htu2S_BVixw6Ew0JdqRCmTsjX66ln.Xwm0laJzt1Bhv2lec2YVSGw0dbX6FbxODP.ExHlfuqoBDalqva3cY949dTt.pfgcjKYr_gNopaerg5.yesjPUR5rtS2q6fwARjUeMb1HifCZtt9nbnRxGce.Md7HvLaxJlB0_CJdpSb0EaDhdBYRZRFaX_65vZoi4CEn9w29DMTnFAcMcBUKk2EksanfbycWM4Sw7bZlDyn.SwPyR1pAWuOZLePF8aT1H.0SpdQ3tMpgmblgJ7.M.raqCyKG3ckfFOOJsxRUIIHT4zEhzr7F8AiYPZmHUA',};var a = document.createElement('script');a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a61efc38fff10edd';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\"/sitemap.xml?__cf_chl_rt_tk=zmOOtbVJw1KoVobEF338K1MLYK5yXNGxugXFFhPMS_M-1795927760-1.0.1.1-Oi3rvlPpB2TilpSkUeEl1r.RkCsy8Ny5e9dU6hgqNeg\"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script>\n  </main>\n</body>\n</html>\n",
+      "url": "https://downdetector.com/sitemap.xml"
+    },
+    "agentsMd": {
+      "status": 403,
+      "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Downdetector</title>\n  <script>\n    // Solving the challenge reloads the page with a self-referrer (?__cf_chl_tk=...), losing the\n    // original one. Save it where ServiceStatusTracker looks first (src/lib/navigation-ref.ts in\n    // downdetector-services-core-frontend). Stored pre-encoded: the tracker puts it in ?ref= as-is.\n    try {\n      var ref = document.referrer;\n      if (ref && new URL(ref).host !== location.host) {\n        sessionStorage.setItem('dd_navigation_ref', encodeURIComponent(ref));\n      }\n    } catch (e) {}\n  </script>\n  <style>\n    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif; background: #fff; color: #1a1a1a; }\n    main { max-width: 640px; margin: 15vh auto 0; padding: 0 16px; text-align: center; }\n    @media (prefers-color-scheme: dark) { body { background: #1a1a1a; color: #eee; } }\n  </style>\n<meta http-equiv=\"refresh\" content=\"360\"></head>\n<body>\n  <main>\n    <div class=\"main-wrapper\" role=\"main\"><div class=\"main-content\"><noscript><div class=\"h2\"><span id=\"challenge-error-text\">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script>(function(){window._cf_chl_opt = {cFPWv: 'g',cH: 'SEiBaVayCDWLi3Gc7YYQ_c3vnR2NjiJo6U7Sbgtznyw-1795927761-1.2.1.1-8COgex14OlriSnfT9NyY8M0zloFP_EsYW84ngnTInqWvjHKj59Nld_RMJ5qR_EZk',cITimeS: '1795927761',cRay: 'a61efc3a5b5b9e8e',cTplC:1,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:\"/agents.md?__cf_chl_tk=83uvUccKvuFPf06fyimnDQ4aRVecBL032wqz4ppmuPg-1795927761-1.0.1.1-M5mW0vjqhATcfbYQM9Y3P3qVD66wWSjp6awW0fq4qzo\",cvId: '3',cZone: 'downdetector.com',fa:\"/agents.md?__cf_chl_f_tk=83uvUccKvuFPf06fyimnDQ4aRVecBL032wqz4ppmuPg-1795927761-1.0.1.1-M5mW0vjqhATcfbYQM9Y3P3qVD66wWSjp6awW0fq4qzo\",md: '97EAcBopRv_3I4ThawMaMJnUyUB6cBeZ.FO4eiioeGM-1795927761-1.2.1.1-NZ1q_eaUwhEB5xYnPR5S721aLdDpSmuKhetKc8LZDE2dmxe.mA0g5bChBlwpXqpodGmFkrbLP.jBOI71aMuEHmZxaKxYRT9KsV7iyNQDRLlnn3JYVJTH_DM9Z0JCaWYLogm9Gyjn6G4_SvOk5EMK8d017f_Lg91EBX6b5HjzvgzyeDc5SXVolB7xqWEKUw4UPbuVP4ZKaJidxx6k37CGf6rCF7C.7DDF8HdOzFcQKz51SzfLyW3ksya2M3SEu90bt_pFFIXZHdpEJVY7SiYcY_ZxWnibDAhakf9WIJxZfeBeIdF0.6sgpNPT5chkfxwnPl.JummlrH1aJ1KHubP0Pw1QFnDpr3X587WHngW6zywJyVKh0h5nujUkE9h8oh5nM_2wwPc5awRMvT55WSgdybdIk7duQpKzfNP6Fiz.W.F6FRh2J5EKK8xKDWpXLzsFA2gwsc0c7E2ntVs239fyIZB6UkjikfhacCrKJZ51mWj0UEgViKJNVwUm9Dn3M20YkuIkd7nfayWRTtIonIlFGAkCZ3z_TGbp57kNFBxXWwrSv7ZFdrEIVY7nqK6wZBl4yeS_2vk.Xe2Qh.KyXT9IiUTaouszHtkmrFnhRYdUDWJuBJo_z1FK5AzQi3XY4VvJIfWFDwyqfsC4M1WTgbQaWN56TcfYvG._pKjINts6y6l8qE.WLV6Bf2h3PkRexRy3_QOZJ3N84LgxmfhtLyxlguxMdbT73zoj7eDarqCUJhuMtPRxAQQ4NIJ70d3DV4MJv55KNX0zCMPD8322fGICifL1QK392e0SOwXg2nrN_ETJOzesz5hpbHFFbRFu_JMzwYJBXk7DUY2PuIjYlcIdYOC1GmLoSX8gqk_n761RpBeHxxYwq3dm6o3m2AIt3WuZAG.WQUMLL43p8q3jtyDvUE06VrVY3LNaO6Yji0tuMye2tz8tH15VxDeRNdnmiZzGISvPSKIv_nLaKTS64L1usioUhGgAZYRCVfN0uHVTjKEdRqtRNcb3wjZinZKwkEZzCVdREUyu5pa58uQ1hLV6MqTtzDLx7LPVpP8d2rwnof.2wMTJqeHlzM2dpKh1fFDlLjw2NgOls0KuRGhfZ8D01y9HD6SON6offQSaCdpUs0JjKjWLL895heGrTgCnsqmr',mdrd: '81e25LtQhBc.aXxhgxt.vPwwCuLkPR8_Y8IW45OxctI-1795927761-1.2.1.1-_f_6s9WFDgVgUfoO2RbUU1PkOx9hy_T6dTkLy5hgV3JxyKXuNTKMx68zygEC4bPTiX3j70RftbLI7igAUijqGcgcTOAg3sxj_cyEM3JNNji30ePOqjD.HXvYpS66aZC_DF8i9VBrG5RVQ5cc4fTgCSI5uJ8W0jzZX6J72hebIK5O9UL1uW2TjQ0Ambk9EtXbOEbR33Le3uGRyXBhxrKpOLKuwqHwv_PJAzBdyf60N_jHFwrvuvWbTBmZmrqU27LfuRd52F6jmo3NfOUvTYxPNeBC.2axrCMmdDtYQuPGHBHcYwZCVrGSD.5B47hyfqaF4M2ZshArmDsJH_Y0N18zD3PFgh9p63GeneGsI67jR2r9jfdIYrLZjeRGipqAtCRR2pHjXV3.OR2nJQR7EQH.Sg',};var a = document.createElement('script');a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a61efc3a5b5b9e8e';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\"/agents.md?__cf_chl_rt_tk=83uvUccKvuFPf06fyimnDQ4aRVecBL032wqz4ppmuPg-1795927761-1.0.1.1-M5mW0vjqhATcfbYQM9Y3P3qVD66wWSjp6awW0fq4qzo\"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script>\n  </main>\n</body>\n</html>\n",
+      "url": "https://downdetector.com/agents.md"
+    },
+    "openapi": {
+      "probed": true,
+      "found": false,
+      "urls": []
+    },
+    "apiDocs": {
+      "found": false,
+      "urls": []
+    },
+    "mcp": {
+      "probed": true,
+      "found": false,
+      "urls": []
+    },
+    "aiTxt": {
+      "status": 403,
+      "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Downdetector</title>\n  <script>\n    // Solving the challenge reloads the page with a self-referrer (?__cf_chl_tk=...), losing the\n    // original one. Save it where ServiceStatusTracker looks first (src/lib/navigation-ref.ts in\n    // downdetector-services-core-frontend). Stored pre-encoded: the tracker puts it in ?ref= as-is.\n    try {\n      var ref = document.referrer;\n      if (ref && new URL(ref).host !== location.host) {\n        sessionStorage.setItem('dd_navigation_ref', encodeURIComponent(ref));\n      }\n    } catch (e) {}\n  </script>\n  <style>\n    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif; background: #fff; color: #1a1a1a; }\n    main { max-width: 640px; margin: 15vh auto 0; padding: 0 16px; text-align: center; }\n    @media (prefers-color-scheme: dark) { body { background: #1a1a1a; color: #eee; } }\n  </style>\n<meta http-equiv=\"refresh\" content=\"360\"></head>\n<body>\n  <main>\n    <div class=\"main-wrapper\" role=\"main\"><div class=\"main-content\"><noscript><div class=\"h2\"><span id=\"challenge-error-text\">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script>(function(){window._cf_chl_opt = {cFPWv: 'g',cH: 'BoqaQm56uKD7_P_nUHOrFvAQvd8e8Ir5GLuW8uhGKjo-1795927761-1.2.1.1-6DKJbAr8Qw7t.yJltqksafQni41008IzzNfypeJC.j8X9Zb3DANyaavSKSOlmh49',cITimeS: '1795927761',cRay: 'a61efc3f5bb1df5b',cTplC:1,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:\"/ai.txt?__cf_chl_tk=77Wbzwhxu0bd0Hs3PKpDgNRBIbCQRw0rkyPhidfazmA-1795927761-1.0.1.1-67jc.Hvq7OYVRQQmakc_i_oDBjMqQcqqwWr7u6nH6iI\",cvId: '3',cZone: 'downdetector.com',fa:\"/ai.txt?__cf_chl_f_tk=77Wbzwhxu0bd0Hs3PKpDgNRBIbCQRw0rkyPhidfazmA-1795927761-1.0.1.1-67jc.Hvq7OYVRQQmakc_i_oDBjMqQcqqwWr7u6nH6iI\",md: 'Pwoyg_f1j_bUgSuAJRpXReUSFy.Gb_Gh1HKqJOpBzJU-1795927761-1.2.1.1-W6lf0tuX7dqIo43PQjsb4Nrdzasu2DZ.p9rpJzFq7gjyKopkNwykDcRXijJcB10az47m42YCWwXGWtjy9Aui4nBhgMJRbSXm8pgbQX1NlkyXngekfsJm7Bwnf6_ei6fFzRFO0beH_ZkSB2AtFLJDKEQr3YVDyH7eEp.EOoycRIMkAfqqMJXuoov9vycmZHK04qBcImoD_03uyIOp1Q.BSIyLRzsnPlKm4qVp7UOfbvRASnFqLweTiNeK02SRn3GbE9BTCFo218MHaDaSeaJRKbbS7xUnUnyhGdXfCyNLu3b9G1Xx.oRctD3.opy4dqlI.IWppTdF2rh1bJ7w2gzNlmU48b7_gHHYKjFSpdU7o7xUTpSanQ8Ek4Xr0SXx4RTyeydAwOF83ny3zPb8UfNWvAtPlHEeoLvFnfmk3jZwkdANHoV4EBri_T7pGoPvBIlDtMnYRkOGhioC6AO3KWuBzcIJO7StFbOUhqBYdec09_SsoO493Lg5NY82CGPO9VpqzO9Rf.6AV5sxtJrYaI8FlURAVGZnri1Y0Rf8uf0PPB8WNtgD.kXvQz7DGO11cUpjFc3ExBcRDv5B2LitDs1z3pgbb2YyGrWm4ohwxTOAll2me33WEvbG_NraLlIL_BXa80K.T.wOEVI6ZjE4Yyj2oX4XwKYuwlNQkSlaHI79rkwPDtlYqAG.CdRTkZqWrNgUtHNzZ28g9ICGJwMfOQnHqWN_s7YUxpgVcRX5ELzEYWOc8fHR9kj16cQFSIBpokBb5Yx4UC6q20jIknsQpKzraEl8k7xEppfsSiqRFB8VrHP1XER_JCI.EYQPSuGs8gkhmgqtR7TLX.oJcHJzioemElnKr8oFyr.sgRwTlF.2GjQMXKBBirMGYpGjd.bPk.wU3pBXPYM3A.E_K.FkX3984eI85oTSLQJQMfPoR9S2mfPLF_AIfjdH0eZ.J98HItH3vcHNUJWWyHm1fohgFjHrjdk_dKa1qL2JVGHLI3r.HDlyUpnDsOSW2i0bK9D7MVt9aMsBGUCYUbb99LmO3cXaU5nT4i7jJr0WYVYeue0olCCrkHJg9ll3yelP7S91pS.7XeXsIVg9d.gkL6TDSv9MhF76EIpccrFhY9V7pedAND94dWuyJjLyTfJGS.Fw9aZW',mdrd: 'aGqDT9JhWBUrh4Mv05dKQvMGQDPK8pQh9OI5tv3wGTc-1795927761-1.2.1.1-oaFytg7ac.HkN8.OZzQTZ9zvYhQ8HhWP6YYInU4aVUUdXHmPMZHUNkdLgOblV.ogsQl1NKK9SOH6GYOroR.Jezxd5ELBx6wknx8p1MMJ6IBb16mFzwbrEoCsdQBE2NaTi82l9HvgK3SKLzKx60RIEIlbk_hGAcZlR1i0R2MWOmFVXQ.0anscYpX_.Sjh_TniFtHalE_t2SMuQ8QKfrkVs5SpZ4de1Kk354ShWCXsUm0Yp_rjLicKnrXjITF2pITkIrQpMfnmPM.VLVKKzfZaGOlw8DKVnYQvl196QOObFdCZDEMYDyctNzjQCOpBM27lZDUJfbY175qimqj5ChYNZ9God5vTmsvMoJto6e9jDrBO22qtCtpSs5VgtFAnb3sHh1MIUMPoIcHjLFC2dVgWuQ',};var a = document.createElement('script');a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a61efc3f5bb1df5b';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\"/ai.txt?__cf_chl_rt_tk=77Wbzwhxu0bd0Hs3PKpDgNRBIbCQRw0rkyPhidfazmA-1795927761-1.0.1.1-67jc.Hvq7OYVRQQmakc_i_oDBjMqQcqqwWr7u6nH6iI\"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script>\n  </main>\n</body>\n</html>\n",
+      "url": "https://downdetector.com/ai.txt"
+    }
+  },
+  "afr": {
+    "domain": "downdetector.com",
+    "engineVersion": "afr-1.6.0",
+    "scannerVersion": "scanner-0.3.0",
+    "scannedAt": "2026-11-29T04:49:21.861Z",
+    "score": 21,
+    "grade": "F",
+    "state": "scored",
+    "strategyTag": "Middle-Path",
+    "layers": [
+      {
+        "layer": "L1",
+        "name": "Reachability",
+        "awarded": 19.75,
+        "max": 35,
+        "checks": [
+          {
+            "id": "l1.robots.ai-policy",
+            "layer": "L1",
+            "name": "robots.txt AI crawler policy (14 UA families)",
+            "awarded": 19.75,
+            "max": 25,
+            "status": "partial",
+            "evidence": {
+              "source": "robots.txt",
+              "detail": "search-type 6.75/9 · hybrid 3.00/6 · training 10.00/10; strategy tag Middle-Path. Blocked examples: Claude-SearchBot, Claude-User, Google-Extended."
+            }
+          },
+          {
+            "id": "l1.no-tech-wall",
+            "layer": "L1",
+            "name": "No technical wall for transparent AI UA",
+            "awarded": 0,
+            "max": 5,
+            "status": "fail",
+            "evidence": {
+              "source": "GET / (transparent AI UA)",
+              "detail": "GET / → 403 (blocked/challenge page = technical wall)"
+            }
+          },
+          {
+            "id": "l1.basic-availability",
+            "layer": "L1",
+            "name": "Basic availability",
+            "awarded": 0,
+            "max": 5,
+            "status": "fail",
+            "evidence": {
+              "source": "GET /",
+              "detail": "GET / → 403, homepage unavailable"
+            }
+          }
+        ]
+      },
+      {
+        "layer": "L2",
+        "name": "Legibility",
+        "awarded": 1,
+        "max": 40,
+        "checks": [
+          {
+            "id": "l2.llms-family",
+            "layer": "L2",
+            "name": "llms.txt family",
+            "awarded": 0,
+            "max": 14,
+            "status": "unknown",
+            "evidence": {
+              "source": "GET /llms.txt, /llms-full.txt, homepage HTML",
+              "detail": "GET /llms.txt → HTTP 403; GET /llms-full.txt → HTTP 403; homepage unavailable; cannot check llms.txt link"
+            }
+          },
+          {
+            "id": "l2.structured-data",
+            "layer": "L2",
+            "name": "Structured data (JSON-LD)",
+            "awarded": 0,
+            "max": 8,
+            "status": "unknown",
+            "evidence": {
+              "source": "homepage HTML",
+              "detail": "homepage unavailable; cannot check JSON-LD"
+            }
+          },
+          {
+            "id": "l2.semantic-html",
+            "layer": "L2",
+            "name": "Semantic HTML",
+            "awarded": 0,
+            "max": 8,
+            "status": "unknown",
+            "evidence": {
+              "source": "homepage HTML",
+              "detail": "homepage unavailable; cannot check semantic HTML"
+            }
+          },
+          {
+            "id": "l2.sitemap",
+            "layer": "L2",
+            "name": "Sitemap",
+            "awarded": 1,
+            "max": 4,
+            "status": "partial",
+            "evidence": {
+              "source": "GET /sitemap.xml + robots.txt",
+              "detail": "GET /sitemap.xml → HTTP 403; robots.txt references a Sitemap"
+            }
+          },
+          {
+            "id": "l2.content-signals",
+            "layer": "L2",
+            "name": "Content signals",
+            "awarded": 0,
+            "max": 6,
+            "status": "unknown",
+            "evidence": {
+              "source": "homepage HTML",
+              "detail": "homepage unavailable; cannot check content signals"
+            }
+          }
+        ]
+      },
+      {
+        "layer": "L3",
+        "name": "Actionability",
+        "awarded": 0,
+        "max": 25,
+        "checks": [
+          {
+            "id": "l3.public-api",
+            "layer": "L3",
+            "name": "Public API",
+            "awarded": 0,
+            "max": 8,
+            "status": "fail",
+            "evidence": {
+              "source": "llms.txt + homepage HTML + OpenAPI probe",
+              "detail": "no public-API evidence; no API documentation entry point; OpenAPI not found"
+            }
+          },
+          {
+            "id": "l3.agent-instructions",
+            "layer": "L3",
+            "name": "Agent instructions",
+            "awarded": 0,
+            "max": 4,
+            "status": "fail",
+            "evidence": {
+              "source": "GET /agents.md + /llms.txt",
+              "detail": "agents.md HTTP 403; llms.txt HTTP 403"
+            }
+          },
+          {
+            "id": "l3.mcp",
+            "layer": "L3",
+            "name": "MCP interface",
+            "awarded": 0,
+            "max": 6,
+            "status": "fail",
+            "evidence": {
+              "source": "MCP probe",
+              "detail": "MCP probed; no endpoint found"
+            }
+          },
+          {
+            "id": "l3.site-ai-features",
+            "layer": "L3",
+            "name": "In-site AI features",
+            "awarded": 0,
+            "max": 7,
+            "status": "unknown",
+            "evidence": {
+              "source": "homepage HTML heuristics",
+              "detail": "AI features not probed"
+            }
+          }
+        ]
+      }
+    ],
+    "breakdown": {
+      "l1.robots.ai-policy": 19.75,
+      "l1.no-tech-wall": 0,
+      "l1.basic-availability": 0,
+      "l2.llms-family": 0,
+      "l2.structured-data": 0,
+      "l2.semantic-html": 0,
+      "l2.sitemap": 1,
+      "l2.content-signals": 0,
+      "l3.public-api": 0,
+      "l3.agent-instructions": 0,
+      "l3.mcp": 0,
+      "l3.site-ai-features": 0
+    }
+  }
+}

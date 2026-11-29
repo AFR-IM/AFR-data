@@ -1,0 +1,260 @@
+{
+  "signals": {
+    "domain": "speedsonar.com",
+    "fetchedAt": "2026-11-29T04:58:56.604Z",
+    "scannerVersion": "scanner-0.3.0",
+    "robots": {
+      "status": 404,
+      "body": "<?xml version='1.0' encoding='UTF-8'?><Error><Code>NoSuchKey</Code><Message>The specified key does not exist.</Message></Error>",
+      "url": "https://speedsonar.com/robots.txt"
+    },
+    "llms": {
+      "status": 404,
+      "body": "<?xml version='1.0' encoding='UTF-8'?><Error><Code>NoSuchKey</Code><Message>The specified key does not exist.</Message></Error>",
+      "url": "https://speedsonar.com/llms.txt"
+    },
+    "llmsFull": {
+      "status": 404,
+      "body": "<?xml version='1.0' encoding='UTF-8'?><Error><Code>NoSuchKey</Code><Message>The specified key does not exist.</Message></Error>",
+      "url": "https://speedsonar.com/llms-full.txt"
+    },
+    "homepage": {
+      "status": 200,
+      "body": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" />\n    <link rel=\"canonical\" href=\"https://speedsonar.com\" />\n    <meta property=\"og:url\" content=\"https://speedsonar.com\" />\n    <meta property=\"og:title\" content=\"Speed Sonar\" />\n    <meta\n      property=\"og:description\"\n      content=\"Speed Sonar performs distributed connection tests from around the world to help network administrators tune, tweak and peer their data-centers. We work with clients to setup one-time tests or recurring metrics.\"\n    />\n    <meta\n      name=\"Description\"\n      content=\"Speed Sonar performs distributed connection tests from around the world to help network administrators tune, tweak and peer their data-centers. We work with clients to setup one-time tests or recurring metrics.\"\n    />\n    <meta\n      name=\"viewport\"\n      content=\"width=device-width, initial-scale=1.0, viewport-fit=cover\"\n    />\n    <meta name=\"HandheldFriendly\" content=\"True\" />\n    <!-- <meta property=\"og:image\" content=\"{{{ image }}}\" /> -->\n\n    <title>Speed Sonar</title>\n\n    <!-- Font Awesome -->\n    <link\n      rel=\"stylesheet\"\n      href=\"https://use.fontawesome.com/releases/v5.8.2/css/all.css\"\n    />\n    <!-- Google Fonts -->\n    <link\n      rel=\"stylesheet\"\n      href=\"https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap\"\n    />\n    <link\n      href=\"https://fonts.googleapis.com/css2?family=Audiowide&family=Questrial&display=swap\"\n      rel=\"stylesheet\"\n    />\n    <!-- Bootstrap core CSS -->\n    <link\n      href=\"https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.5.0/css/bootstrap.min.css\"\n      rel=\"stylesheet\"\n    />\n    <!-- Material Design Bootstrap -->\n    <link\n      href=\"https://cdnjs.cloudflare.com/ajax/libs/mdbootstrap/4.19.1/css/mdb.min.css\"\n      rel=\"stylesheet\"\n    />\n\n    <style>\n      html body {\n        background-color: #0b173d;\n        color: #d1a103;\n        font-family: \"Questrial\", sans-serif;\n      }\n\n      h1,\n      h2 {\n        font-family: \"Audiowide\", cursive;\n      }\n\n      nav {\n        color: #d1a103;\n        background-color: #0b173d;\n      }\n      .primary-color {\n        color: #d1a103 !important;\n        background-color: #0b173d !important;\n      }\n      .primary-color-inverse {\n        background-color: #d1a103 !important;\n        color: #0b173d !important;\n      }\n\n      .orange-text {\n        color: #d1a103 !important;\n      }\n\n      .audiowide {\n        font-family: \"Audiowide\", cursive;\n      }\n      .questrial {\n        font-family: \"Questrial\", sans-serif;\n      }\n\n      html,\n      body,\n      header,\n      #intro {\n        height: 100%;\n      }\n\n      #intro {\n        background: url(\"server.jpg\") no-repeat center center fixed;\n        -webkit-background-size: cover;\n        -moz-background-size: cover;\n        -o-background-size: cover;\n        background-size: cover;\n        background-blend-mode: saturation;\n      }\n\n      .sonar-logo {\n        max-width: 200px;\n      }\n\n      .top-nav-collapse {\n        background-color: #d1a103;\n        color: #0b173d;\n      }\n      @media (max-width: 768px) {\n        .navbar:not(.top-nav-collapse) {\n          background-color: #0b173d;\n        }\n      }\n      @media (min-width: 800px) and (max-width: 850px) {\n        .navbar:not(.top-nav-collapse) {\n          background-color: #0b173d;\n        }\n      }\n    </style>\n  </head>\n\n  <body>\n    <!--Main Navigation-->\n    <header>\n      <!--Navbar-->\n      <nav\n        class=\"navbar navbar-expand-lg navbar-dark fixed-top scrolling-navbar align-items-center\"\n      >\n        <div class=\"container\">\n          <!-- Navbar brand -->\n          <a class=\"navbar-brand audiowide\" href=\"#\">Speed Sonar</a>\n\n          <!-- Collapse button -->\n          <button\n            class=\"navbar-toggler\"\n            type=\"button\"\n            data-toggle=\"collapse\"\n            data-target=\"#basicExampleNav\"\n            aria-controls=\"basicExampleNav\"\n            aria-expanded=\"false\"\n            aria-label=\"Toggle navigation\"\n          >\n            <span class=\"navbar-toggler-icon\"></span>\n          </button>\n\n          <!-- Collapsible content -->\n          <div class=\"collapse navbar-collapse\" id=\"basicExampleNav\">\n            <ul class=\"navbar-nav mr-auto smooth-scroll\">\n              <li class=\"nav-item\">\n                <a class=\"nav-link\" href=\"#intro\">Home</a>\n              </li>\n              <li class=\"nav-item\">\n                <a class=\"nav-link\" href=\"#best-features\">About</a>\n              </li>\n              <li class=\"nav-item\">\n                <a class=\"nav-link\" href=\"#examples\">Product</a>\n              </li>\n              <li class=\"nav-item\">\n                <a class=\"nav-link\" href=\"#contact\">Contact</a>\n              </li>\n            </ul>\n            <!-- Collapsible content -->\n          </div>\n        </div>\n      </nav>\n      <!--/.Navbar-->\n\n      <!--Mask-->\n      <div id=\"intro\" class=\"view\">\n        <div class=\"mask rgba-black-strong\">\n          <div\n            class=\"container-fluid d-flex align-items-center justify-content-center h-100\"\n          >\n            <div class=\"row d-flex justify-content-center text-center\">\n              <div\n                class=\"col justify-content-center text-center align-items-center\"\n              >\n                <center>\n                  <img src=\"sonar.png\" class=\"sonar-logo\" />\n                </center>\n\n                <!-- Heading -->\n                <h2 class=\"display-4 font-weight-bold pt-5 mb-2 orange-text\">\n                  Speed Sonar\n                </h2>\n\n                <!-- Divider -->\n                <hr class=\"hr-light\" />\n\n                <!-- Description -->\n                <h4 class=\"white-text my-4\">\n                  Latency Tests and BGP Validation\n                </h4>\n\n                <a href=\"#examples\">\n                  <button type=\"button\" class=\"btn btn-outline-white\">\n                    Discover more\n                  </button>\n                </a>\n              </div>\n            </div>\n          </div>\n        </div>\n      </div>\n      <!--/.Mask-->\n    </header>\n    <!--Main Navigation-->\n\n    <!--Main layout-->\n    <main class=\"mt-5\">\n      <div class=\"container\">\n        <!--Section: Best Features-->\n        <section id=\"best-features\" class=\"text-center\">\n          <!-- Heading -->\n          <h2 class=\"mb-5 font-weight-bold\">Detailed Network Insights</h2>\n\n          <!--Grid row-->\n          <div class=\"row d-flex justify-content-center mb-4\">\n            <!--Grid column-->\n            <div class=\"col-md-8\">\n              <!-- Description -->\n              <p class=\"white-text\">\n                We partner with content delivery networks and data-centers\n                around the world to accurately measure and pinpoint network\n                latency. Our services help drive network investment around the\n                globe.\n              </p>\n            </div>\n            <!--Grid column-->\n          </div>\n          <!--Grid row-->\n\n          <!--Grid row-->\n          <div class=\"row\">\n            <!--Grid column-->\n            <div class=\"col-md-4 mb-5\">\n              <i class=\"fa fa-user-tie fa-4x orange-text\"></i>\n              <h4 class=\"my-4 font-weight-bold\">Experience</h4>\n              <p class=\"white-text\">\n                Our network engineers have worked for some of the largest\n                telecoms in the world. They share a passion for solving hard\n                problems and growing the ubiquity of information access\n                world-wide.\n              </p>\n            </div>\n            <!--Grid column-->\n\n            <!--Grid column-->\n            <div class=\"col-md-4 mb-1\">\n              <i class=\"fa fa-globe fa-4x orange-text\"></i>\n              <h4 class=\"my-4 font-weight-bold\">Global Footprint</h4>\n              <p class=\"white-text\">\n                Speed Sonar has a global data-center footprint to assist in the\n                monitoring and auditing of internet routing. We measure your\n                customer's reality, not optimal peering routes.\n              </p>\n            </div>\n            <!--Grid column-->\n\n            <!--Grid column-->\n            <div class=\"col-md-4 mb-1\">\n              <i class=\"fa fa-lock fa-4x orange-text\"></i>\n              <h4 class=\"my-4 font-weight-bold\">Security First</h4>\n              <p class=\"white-text\">\n                Digital performance is great, but security is fundamental. Join\n                our customers and learn about the routing risks that affect your\n                data.\n              </p>\n            </div>\n            <!--Grid column-->\n          </div>\n          <!--Grid row-->\n        </section>\n        <!--Section: Best Features-->\n\n        <hr class=\"my-5\" />\n\n        <!--Section: Examples-->\n        <section id=\"examples\" class=\"text-center\">\n          <!-- Heading -->\n          <h2 class=\"mb-5 font-weight-bold\">How It Works</h2>\n          <div class=\"row pr-lg-5\">\n            <div class=\"col-md-7 mb-4 white mask pattern-2 p-5\">\n              <div class=\"view\">\n                <img\n                  src=\"how_it_works.png\"\n                  class=\"img-fluid\"\n                  alt=\"smaple image\"\n                />\n              </div>\n            </div>\n            <div class=\"col-md-5 d-flex align-items-center\">\n              <div>\n                <h3 class=\"font-weight-bold mb-4\">Federated Test Nodes</h3>\n                <p>\n                  Speed Sonar leverages a global network of test sensors to\n                  accurately time network latency to microsecond precision.\n                  Tests can be performed on schedule, randomly, or on demand to\n                  fit the most demanding audit scenarios. Evaluate performance\n                  changes, validate service performance requirements, and unlock\n                  improvements to your network ROI.\n                </p>\n                <a href=\"#contact\">\n                  <button type=\"button\" class=\"btn btn-outline-white\">\n                    Contact Us\n                  </button>\n                </a>\n              </div>\n            </div>\n          </div>\n        </section>\n        <!--Section: Examples-->\n\n        <hr class=\"my-5\" />\n\n        <!--Section: testimonials-->\n        <section id=\"testimonials\" class=\"text-center py-5\">\n          <!-- Container -->\n          <div class=\"container\">\n            <!-- Section heading -->\n            <h2 class=\"h1-responsive font-weight-bold mb-5\">Testimonials</h2>\n\n            <div class=\"testimonial\">\n              <!--Avatar-->\n              <div class=\"avatar mx-auto mb-4\">\n                <i class=\"fa fa-user fa-4x orange-text\"></i>\n              </div>\n              <!--Content-->\n              <div class=\"row white-text justify-content-center\">\n                <div class=\"col col-md-10\">\n                  <p>\n                    <i class=\"fa fa-quote-left\"></i> It was amazing to see what\n                    was happening to clients transiting our networks with data\n                    from Speed Sonar. Having a neutral third-party involved took\n                    away the politics of making improvements and suggesting\n                    changes to our network.\n                    <i class=\"fa fa-quote-right\"></i>\n                  </p>\n                </div>\n              </div>\n\n              <h4 class=\"font-weight-bold\">- A. Martinez</h4>\n              <h6 class=\"font-weight-bold my-3\">Telecom Network Engineer</h6>\n              <!--Review-->\n              <i class=\"fa fa-star white-text\"> </i>\n              <i class=\"fa fa-star white-text\"> </i>\n              <i class=\"fa fa-star white-text\"> </i>\n              <i class=\"fa fa-star white-text\"> </i>\n              <i class=\"fa fa-star white-text\"> </i>\n            </div>\n          </div>\n          <!-- Container -->\n        </section>\n        <!--Section: testimonials-->\n        <hr class=\"my-5\" />\n      </div>\n\n      <!--Section: contact-->\n      <section id=\"contact\" class=\"py-5\">\n        <div class=\"container\">\n          <!-- Section heading -->\n          <h2 class=\"h1-responsive font-weight-bold text-center mb-5\">\n            Contact Us\n          </h2>\n          <!-- Section description -->\n          <p class=\"white-text text-center w-responsive mx-auto mb-5\">\n            Get in touch to learn more about how we can measure and test your\n            network latencies. We work with clients all over the world.\n          </p>\n          <!-- Grid row -->\n          <div class=\"row white p-5 m-5\">\n            <!-- Grid column -->\n            <div class=\"col mb-md-0 mb-5 white\">\n              <form>\n                <!-- Grid row -->\n                <div class=\"row\">\n                  <!-- Grid column -->\n                  <div class=\"col-md-6\">\n                    <div class=\"md-form mb-0\">\n                      <input\n                        type=\"text\"\n                        id=\"contact-name\"\n                        class=\"form-control\"\n                      />\n                      <label for=\"contact-name\" class=\"\">Your name</label>\n                    </div>\n                  </div>\n                  <!-- Grid column -->\n                  <!-- Grid column -->\n                  <div class=\"col-md-6\">\n                    <div class=\"md-form mb-0\">\n                      <input\n                        type=\"text\"\n                        id=\"contact-email\"\n                        class=\"form-control\"\n                      />\n                      <label for=\"contact-email\" class=\"\">Your email</label>\n                    </div>\n                  </div>\n                  <!-- Grid column -->\n                </div>\n                <!-- Grid row -->\n\n                <!-- Grid row -->\n                <div class=\"row\">\n                  <!-- Grid column -->\n                  <div class=\"col-md-12\">\n                    <div class=\"md-form mb-0\">\n                      <input\n                        type=\"text\"\n                        id=\"contact-Subject\"\n                        class=\"form-control\"\n                      />\n                      <label for=\"contact-Subject\" class=\"\">Subject</label>\n                    </div>\n                  </div>\n                  <!-- Grid column -->\n                </div>\n                <!-- Grid row -->\n\n                <!-- Grid row -->\n                <div class=\"row\">\n                  <!-- Grid column -->\n                  <div class=\"col-md-12\">\n                    <div class=\"md-form\">\n                      <textarea\n                        type=\"text\"\n                        id=\"contact-message\"\n                        class=\"form-control md-textarea\"\n                        rows=\"3\"\n                      ></textarea>\n                      <label for=\"contact-message\">Your message</label>\n                    </div>\n                  </div>\n                  <!-- Grid column -->\n                </div>\n                <!-- Grid row -->\n              </form>\n\n              <div class=\"text-center text-md-right\">\n                <a class=\"btn btn-md primary-color-inverse\">Send</a>\n              </div>\n            </div>\n            <!-- Grid column -->\n          </div>\n          <!-- Grid row -->\n        </div>\n      </section>\n      <!--Section: contact-->\n    </main>\n    <!--Main layout-->\n\n    <!-- Footer -->\n    <footer class=\"page-footer font-small white-text\">\n      <!--Footer Links-->\n      <div class=\"container mt-5 mb-4 text-center text-md-left\">\n        <div class=\"row mt-3\">\n          <!--First column-->\n          <div class=\"col-md-3 col-lg-4 col-xl-3 mb-4\">\n            <h6 class=\"text-uppercase font-weight-bold audiowide\">\n              <strong>Speed Sonar</strong>\n            </h6>\n            <hr\n              class=\"accent-2 mb-4 mt-0 d-inline-block mx-auto\"\n              style=\"width: 60px;\"\n            />\n            <p></p>\n          </div>\n          <!--/.First column-->\n\n          <!--Second column-->\n          <div class=\"col-md-2 col-lg-2 col-xl-2 mx-auto mb-4\">\n            <h6 class=\"text-uppercase font-weight-bold\">\n              <strong>Products</strong>\n            </h6>\n            <hr\n              class=\"white accent-2 mb-4 mt-0 d-inline-block mx-auto\"\n              style=\"width: 60px;\"\n            />\n            <p>\n              <a href=\"#intro\">Speed Sonar</a>\n            </p>\n          </div>\n          <!--/.Second column-->\n\n          <!--Third column-->\n          <div class=\"col-md-3 col-lg-2 col-xl-2 mx-auto mb-4\">\n            <h6 class=\"text-uppercase font-weight-bold\">\n              <strong>Useful links</strong>\n            </h6>\n            <hr\n              class=\"white accent-2 mb-4 mt-0 d-inline-block mx-auto\"\n              style=\"width: 60px;\"\n            />\n            <p>\n              <a href=\"#intro\">Home</a>\n            </p>\n            <p>\n              <a href=\"#best-features\">About</a>\n            </p>\n            <p>\n              <a href=\"#examples\">Examples</a>\n            </p>\n\n            <p>\n              <a href=\"#contact\">Contact</a>\n            </p>\n          </div>\n          <!--/.Third column-->\n\n          <!--Fourth column-->\n          <div class=\"col-md-4 col-lg-3 col-xl-3\">\n            <h6 class=\"text-uppercase font-weight-bold\">\n              <strong>Contact</strong>\n            </h6>\n            <hr\n              class=\"white accent-2 mb-4 mt-0 d-inline-block mx-auto\"\n              style=\"width: 60px;\"\n            />\n            <p><i class=\"fas fa-home mr-2\"></i>Tysons, VA, US</p>\n            <p><i class=\"fa fa-envelope mr-2\"></i>info@speedsonar.com</p>\n          </div>\n          <!--/.Fourth column-->\n        </div>\n      </div>\n      <!--/.Footer Links-->\n\n      <!-- Copyright -->\n      <div class=\"footer-copyright text-center py-3\">\n        © 2024 Copyright:\n        <a href=\"https://speedsonar.com\"> speedsonar.com</a>\n      </div>\n      <!-- Copyright -->\n    </footer>\n    <!-- Footer -->\n\n    <!-- JQuery -->\n    <script\n      type=\"text/javascript\"\n      src=\"https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js\"\n    ></script>\n    <!-- Bootstrap tooltips -->\n    <script\n      type=\"text/javascript\"\n      src=\"https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.4/umd/popper.min.js\"\n    ></script>\n    <!-- Bootstrap core JavaScript -->\n    <script\n      type=\"text/javascript\"\n      src=\"https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.5.0/js/bootstrap.min.js\"\n    ></script>\n    <!-- MDB core JavaScript -->\n    <script\n      type=\"text/javascript\"\n      src=\"https://cdnjs.cloudflare.com/ajax/libs/mdbootstrap/4.19.1/js/mdb.min.js\"\n    ></script>\n  </body>\n</html>\n",
+      "url": "https://speedsonar.com/",
+      "title": "Speed Sonar",
+      "lang": "en",
+      "meta": {
+        "description": "Speed Sonar performs distributed connection tests from around the world to help network administrators tune, tweak and peer their data-centers. We work with clients to setup one-time tests or recurring metrics."
+      }
+    },
+    "sitemap": {
+      "status": 404,
+      "body": "<?xml version='1.0' encoding='UTF-8'?><Error><Code>NoSuchKey</Code><Message>The specified key does not exist.</Message></Error>",
+      "url": "https://speedsonar.com/sitemap.xml"
+    },
+    "agentsMd": {
+      "status": 404,
+      "body": "<?xml version='1.0' encoding='UTF-8'?><Error><Code>NoSuchKey</Code><Message>The specified key does not exist.</Message></Error>",
+      "url": "https://speedsonar.com/AGENTS.md"
+    },
+    "openapi": {
+      "probed": true,
+      "found": false,
+      "urls": []
+    },
+    "apiDocs": {
+      "found": false,
+      "urls": []
+    },
+    "mcp": {
+      "probed": true,
+      "found": false,
+      "urls": []
+    },
+    "aiTxt": {
+      "status": 404,
+      "body": "<?xml version='1.0' encoding='UTF-8'?><Error><Code>NoSuchKey</Code><Message>The specified key does not exist.</Message></Error>",
+      "url": "https://speedsonar.com/ai.txt"
+    },
+    "aiFeatures": {
+      "chatWidget": false,
+      "aiSearch": false,
+      "developerConsole": false
+    }
+  },
+  "afr": {
+    "domain": "speedsonar.com",
+    "engineVersion": "afr-1.6.0",
+    "scannerVersion": "scanner-0.3.0",
+    "scannedAt": "2026-11-29T04:58:56.604Z",
+    "score": 45,
+    "grade": "C",
+    "state": "scored",
+    "strategyTag": "Unconfigured",
+    "layers": [
+      {
+        "layer": "L1",
+        "name": "Reachability",
+        "awarded": 35,
+        "max": 35,
+        "checks": [
+          {
+            "id": "l1.robots.ai-policy",
+            "layer": "L1",
+            "name": "robots.txt AI crawler policy (14 UA families)",
+            "awarded": 25,
+            "max": 25,
+            "status": "pass",
+            "evidence": {
+              "source": "robots.txt",
+              "detail": "search-type 9.00/9 · hybrid 6.00/6 · training 10.00/10; strategy tag Unconfigured. Unconfigured examples: OAI-SearchBot, Claude-SearchBot, PerplexityBot."
+            }
+          },
+          {
+            "id": "l1.no-tech-wall",
+            "layer": "L1",
+            "name": "No technical wall for transparent AI UA",
+            "awarded": 5,
+            "max": 5,
+            "status": "pass",
+            "evidence": {
+              "source": "GET / (transparent AI UA)",
+              "detail": "GET / → 200"
+            }
+          },
+          {
+            "id": "l1.basic-availability",
+            "layer": "L1",
+            "name": "Basic availability",
+            "awarded": 5,
+            "max": 5,
+            "status": "pass",
+            "evidence": {
+              "source": "GET /",
+              "detail": "GET / → 200, full HTML document returned"
+            }
+          }
+        ]
+      },
+      {
+        "layer": "L2",
+        "name": "Legibility",
+        "awarded": 10,
+        "max": 40,
+        "checks": [
+          {
+            "id": "l2.llms-family",
+            "layer": "L2",
+            "name": "llms.txt family",
+            "awarded": 0,
+            "max": 14,
+            "status": "fail",
+            "evidence": {
+              "source": "GET /llms.txt, /llms-full.txt, homepage HTML",
+              "detail": "GET /llms.txt → HTTP 404; GET /llms-full.txt → HTTP 404; homepage has no llms.txt link"
+            }
+          },
+          {
+            "id": "l2.structured-data",
+            "layer": "L2",
+            "name": "Structured data (JSON-LD)",
+            "awarded": 0,
+            "max": 8,
+            "status": "fail",
+            "evidence": {
+              "source": "homepage HTML",
+              "detail": "no JSON-LD blocks"
+            }
+          },
+          {
+            "id": "l2.semantic-html",
+            "layer": "L2",
+            "name": "Semantic HTML",
+            "awarded": 6,
+            "max": 8,
+            "status": "partial",
+            "evidence": {
+              "source": "homepage HTML",
+              "detail": "semantic landmarks 4/4; no h1; html[lang] present; body text 282 words"
+            }
+          },
+          {
+            "id": "l2.sitemap",
+            "layer": "L2",
+            "name": "Sitemap",
+            "awarded": 0,
+            "max": 4,
+            "status": "unknown",
+            "evidence": {
+              "source": "GET /sitemap.xml + robots.txt",
+              "detail": "GET /sitemap.xml → HTTP 404; robots.txt unavailable or non-2xx; cannot check Sitemap reference"
+            }
+          },
+          {
+            "id": "l2.content-signals",
+            "layer": "L2",
+            "name": "Content signals",
+            "awarded": 4,
+            "max": 6,
+            "status": "partial",
+            "evidence": {
+              "source": "homepage HTML",
+              "detail": "title \"Speed Sonar\"; meta description 210 chars; no date signal; body text 282 words (moderate)"
+            }
+          }
+        ]
+      },
+      {
+        "layer": "L3",
+        "name": "Actionability",
+        "awarded": 0,
+        "max": 25,
+        "checks": [
+          {
+            "id": "l3.public-api",
+            "layer": "L3",
+            "name": "Public API",
+            "awarded": 0,
+            "max": 8,
+            "status": "fail",
+            "evidence": {
+              "source": "llms.txt + homepage HTML + OpenAPI probe",
+              "detail": "no public-API evidence; no API documentation entry point; OpenAPI not found"
+            }
+          },
+          {
+            "id": "l3.agent-instructions",
+            "layer": "L3",
+            "name": "Agent instructions",
+            "awarded": 0,
+            "max": 4,
+            "status": "fail",
+            "evidence": {
+              "source": "GET /agents.md + /llms.txt",
+              "detail": "agents.md HTTP 404; llms.txt HTTP 404"
+            }
+          },
+          {
+            "id": "l3.mcp",
+            "layer": "L3",
+            "name": "MCP interface",
+            "awarded": 0,
+            "max": 6,
+            "status": "fail",
+            "evidence": {
+              "source": "MCP probe",
+              "detail": "MCP probed; no endpoint found"
+            }
+          },
+          {
+            "id": "l3.site-ai-features",
+            "layer": "L3",
+            "name": "In-site AI features",
+            "awarded": 0,
+            "max": 7,
+            "status": "fail",
+            "evidence": {
+              "source": "homepage HTML heuristics",
+              "detail": "no in-site chat/assistant; no AI search; no developer console"
+            }
+          }
+        ]
+      }
+    ],
+    "breakdown": {
+      "l1.robots.ai-policy": 25,
+      "l1.no-tech-wall": 5,
+      "l1.basic-availability": 5,
+      "l2.llms-family": 0,
+      "l2.structured-data": 0,
+      "l2.semantic-html": 6,
+      "l2.sitemap": 0,
+      "l2.content-signals": 4,
+      "l3.public-api": 0,
+      "l3.agent-instructions": 0,
+      "l3.mcp": 0,
+      "l3.site-ai-features": 0
+    }
+  }
+}
