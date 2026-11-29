@@ -46,30 +46,30 @@
  },
  "afr": {
   "domain": "poe.com",
-  "engineVersion": "afr-1.2.0",
+  "engineVersion": "afr-1.6.0",
   "scannerVersion": "scanner-0.1.0",
   "scannedAt": "2026-11-12T07:39:56.143Z",
-  "score": 24,
+  "score": 20,
   "grade": "F",
   "state": "scored",
-  "strategyTag": "AI-Closed",
+  "strategyTag": "Unconfigured",
   "layers": [
    {
     "layer": "L1",
     "name": "Reachability",
-    "awarded": 5.42,
+    "awarded": 12.5,
     "max": 35,
     "checks": [
      {
       "id": "l1.robots.ai-policy",
       "layer": "L1",
       "name": "robots.txt AI crawler policy (14 UA families)",
-      "awarded": 5.42,
+      "awarded": 12.5,
       "max": 25,
       "status": "partial",
       "evidence": {
        "source": "robots.txt",
-       "detail": "search-type 2.25/9 · hybrid 1.50/6 · training 1.67/10; strategy tag AI-Closed. Blocked examples: OAI-SearchBot, Claude-SearchBot, PerplexityBot."
+       "detail": "search-type 4.50/9 · hybrid 3.00/6 · training 5.00/10; strategy tag Unconfigured. Unconfigured examples: OAI-SearchBot, Claude-SearchBot, PerplexityBot."
       }
      },
      {
@@ -101,19 +101,19 @@
    {
     "layer": "L2",
     "name": "Legibility",
-    "awarded": 15,
+    "awarded": 5,
     "max": 40,
     "checks": [
      {
       "id": "l2.llms-family",
       "layer": "L2",
       "name": "llms.txt family",
-      "awarded": 12,
+      "awarded": 3,
       "max": 14,
       "status": "partial",
       "evidence": {
        "source": "GET /llms.txt, /llms-full.txt, homepage HTML",
-       "detail": "llms.txt 200 and non-empty; llms-full.txt 200; homepage unavailable; cannot check llms.txt link"
+       "detail": "llms.txt 200 but empty; llms-full.txt 200; homepage unavailable; cannot check llms.txt link"
       }
      },
      {
@@ -144,12 +144,12 @@
       "id": "l2.sitemap",
       "layer": "L2",
       "name": "Sitemap",
-      "awarded": 3,
+      "awarded": 2,
       "max": 4,
       "status": "partial",
       "evidence": {
        "source": "GET /sitemap.xml + robots.txt",
-       "detail": "GET /sitemap.xml → HTTP 200; robots.txt does not reference a Sitemap; sitemap contains this site's URL"
+       "detail": "GET /sitemap.xml → HTTP 200; robots.txt does not reference a Sitemap; sitemap does not contain this site's URL"
       }
      },
      {
@@ -169,7 +169,7 @@
    {
     "layer": "L3",
     "name": "Actionability",
-    "awarded": 4,
+    "awarded": 2,
     "max": 25,
     "checks": [
      {
@@ -188,12 +188,12 @@
       "id": "l3.agent-instructions",
       "layer": "L3",
       "name": "Agent instructions",
-      "awarded": 4,
+      "awarded": 2,
       "max": 4,
-      "status": "pass",
+      "status": "partial",
       "evidence": {
        "source": "GET /agents.md + /llms.txt",
-       "detail": "agents.md reachable (2xx); llms.txt declares an agent policy section"
+       "detail": "agents.md reachable (2xx); llms.txt has no agent policy section"
       }
      },
      {
@@ -224,16 +224,16 @@
    }
   ],
   "breakdown": {
-   "l1.robots.ai-policy": 5.42,
+   "l1.robots.ai-policy": 12.5,
    "l1.no-tech-wall": 0,
    "l1.basic-availability": 0,
-   "l2.llms-family": 12,
+   "l2.llms-family": 3,
    "l2.structured-data": 0,
    "l2.semantic-html": 0,
-   "l2.sitemap": 3,
+   "l2.sitemap": 2,
    "l2.content-signals": 0,
    "l3.public-api": 0,
-   "l3.agent-instructions": 4,
+   "l3.agent-instructions": 2,
    "l3.mcp": 0,
    "l3.site-ai-features": 0
   }
