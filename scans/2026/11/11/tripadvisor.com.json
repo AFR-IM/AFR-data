@@ -46,30 +46,30 @@
  },
  "afr": {
   "domain": "tripadvisor.com",
-  "engineVersion": "afr-1.2.0",
+  "engineVersion": "afr-1.6.0",
   "scannerVersion": "scanner-0.1.0",
   "scannedAt": "2026-11-11T03:15:59.191Z",
-  "score": 12,
+  "score": 13,
   "grade": "F",
   "state": "scored",
-  "strategyTag": "Middle-Path",
+  "strategyTag": "Unconfigured",
   "layers": [
    {
     "layer": "L1",
     "name": "Reachability",
-    "awarded": 11.25,
+    "awarded": 12.5,
     "max": 35,
     "checks": [
      {
       "id": "l1.robots.ai-policy",
       "layer": "L1",
       "name": "robots.txt AI crawler policy (14 UA families)",
-      "awarded": 11.25,
+      "awarded": 12.5,
       "max": 25,
       "status": "partial",
       "evidence": {
        "source": "robots.txt",
-       "detail": "search-type 6.75/9 · hybrid 4.50/6 · training 0.00/10; strategy tag Middle-Path. Blocked examples: GPTBot, ClaudeBot, CCBot. Unconfigured examples: Claude-SearchBot, Googlebot, Claude-User."
+       "detail": "search-type 4.50/9 · hybrid 3.00/6 · training 5.00/10; strategy tag Unconfigured. Unconfigured examples: OAI-SearchBot, Claude-SearchBot, PerplexityBot."
       }
      },
      {
@@ -101,7 +101,7 @@
    {
     "layer": "L2",
     "name": "Legibility",
-    "awarded": 1,
+    "awarded": 0,
     "max": 40,
     "checks": [
      {
@@ -144,12 +144,12 @@
       "id": "l2.sitemap",
       "layer": "L2",
       "name": "Sitemap",
-      "awarded": 1,
+      "awarded": 0,
       "max": 4,
-      "status": "partial",
+      "status": "unknown",
       "evidence": {
        "source": "GET /sitemap.xml + robots.txt",
-       "detail": "GET /sitemap.xml → HTTP 403; robots.txt references a Sitemap"
+       "detail": "GET /sitemap.xml → HTTP 403; robots.txt does not reference a Sitemap"
       }
      },
      {
@@ -224,13 +224,13 @@
    }
   ],
   "breakdown": {
-   "l1.robots.ai-policy": 11.25,
+   "l1.robots.ai-policy": 12.5,
    "l1.no-tech-wall": 0,
    "l1.basic-availability": 0,
    "l2.llms-family": 0,
    "l2.structured-data": 0,
    "l2.semantic-html": 0,
-   "l2.sitemap": 1,
+   "l2.sitemap": 0,
    "l2.content-signals": 0,
    "l3.public-api": 0,
    "l3.agent-instructions": 0,

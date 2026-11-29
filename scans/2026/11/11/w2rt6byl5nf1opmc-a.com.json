@@ -38,7 +38,7 @@
  },
  "afr": {
   "domain": "w2rt6byl5nf1opmc-a.com",
-  "engineVersion": "afr-1.2.0",
+  "engineVersion": "afr-1.6.0",
   "scannerVersion": "scanner-0.1.0",
   "scannedAt": "2026-11-11T02:46:22.221Z",
   "score": 0,
@@ -141,7 +141,7 @@
       "status": "unknown",
       "evidence": {
        "source": "GET /sitemap.xml + robots.txt",
-       "detail": "GET /sitemap.xml network error: TypeError: fetch failed (ENOTFOUND: getaddrinfo ENOTFOUND w2rt6byl5nf1opmc-a.com); robots.txt unavailable; cannot check Sitemap reference"
+       "detail": "GET /sitemap.xml network error: TypeError: fetch failed (ENOTFOUND: getaddrinfo ENOTFOUND w2rt6byl5nf1opmc-a.com); robots.txt unavailable or non-2xx; cannot check Sitemap reference"
       }
      },
      {

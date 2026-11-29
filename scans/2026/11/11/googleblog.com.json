@@ -150,7 +150,7 @@
       "status": "unknown",
       "evidence": {
        "source": "GET /sitemap.xml + robots.txt",
-       "detail": "GET /sitemap.xml → HTTP 404; robots.txt does not reference a Sitemap"
+       "detail": "GET /sitemap.xml → HTTP 404; robots.txt unavailable or non-2xx; cannot check Sitemap reference"
       }
      },
      {
