@@ -1,0 +1,252 @@
+{
+  "signals": {
+    "domain": "infoplease.com",
+    "fetchedAt": "2026-11-29T04:59:44.748Z",
+    "scannerVersion": "scanner-0.3.0",
+    "robots": {
+      "status": 200,
+      "body": "#\n# robots.txt\n#\n# This file is to prevent the crawling and indexing of certain parts\n# of your site by web crawlers and spiders run by sites like Yahoo!\n# and Google. By telling these \"robots\" where not to go on your site,\n# you save bandwidth and server resources.\n#\n# This file will be ignored unless it is at the root of your host:\n# Used:    http://example.com/robots.txt\n# Ignored: http://example.com/site/robots.txt\n#\n# For more information about the robots.txt standard, see:\n# http://www.robotstxt.org/robotstxt.html\n\n\nUser-agent: Mediapartners-Google*\nDisallow:\n\n# blocking bad bots\nUser-agent: rogerbot\nDisallow: /\n\nUser-agent: mj12bot\nDisallow: /\n\nUser-agent: dotbot\nDisallow: /\n\nUser-agent: Linguee Bot\nDisallow: /\n\nUser-agent: Domain Re-Animator Bot\nDisallow: /\n\nUser-agent: MauiBot (crawler.feedback+wc@gmail.com)\nDisallow: /\n\nUser-agent: Googlebot\nDisallow: /search/*\n\nUser-agent: *\nCrawl-delay: 2\n# CSS, JS, Images\nAllow: /core/*.css$\nAllow: /core/*.css?\nAllow: /core/*.js$\nAllow: /core/*.js?\nAllow: /core/*.gif\nAllow: /core/*.jpg\nAllow: /core/*.jpeg\nAllow: /core/*.png\nAllow: /core/*.svg\n# Directories\nDisallow: /core/\nDisallow: /profiles/\n# Files\nDisallow: /README.txt\nDisallow: /web.config\n# Paths (clean URLs)\nDisallow: /admin/\nDisallow: /comment/reply/\nDisallow: /filter/tips/\nDisallow: /biography/search/\nDisallow: /almanac/search/\nDisallow: /user/\nDisallow: /topic/\nDisallow: /discuss/\nDisallow: /spellcheck/\n\n# Paths (no clean URLs)\nDisallow: /index.php/admin/\nDisallow: /index.php/comment/reply/\nDisallow: /index.php/filter/tips/\nDisallow: /index.php/node/add/\nDisallow: /index.php/search/\nDisallow: /index.php/user/password/\nDisallow: /index.php/user/register/\nDisallow: /index.php/user/login/\nDisallow: /index.php/user/logout/\n\n#Sitemap\nSitemap: https://www.infoplease.com/sitemap.xml\n",
+      "url": "https://www.infoplease.com/robots.txt"
+    },
+    "llms": {
+      "status": 404,
+      "body": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML+RDFa 1.0//EN\" \"http://www.w3.org/MarkUp/DTD/xhtml-rdfa-1.dtd\"><html xmlns=\"http://www.w3.org/1999/xhtml\"><head><title>404 Not Found</title></head><body><h1>Not Found</h1><p>The requested URL \"/llms.txt\" was not found on this server.</p></body></html>",
+      "url": "https://www.infoplease.com/llms.txt"
+    },
+    "llmsFull": {
+      "status": 404,
+      "body": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML+RDFa 1.0//EN\" \"http://www.w3.org/MarkUp/DTD/xhtml-rdfa-1.dtd\"><html xmlns=\"http://www.w3.org/1999/xhtml\"><head><title>404 Not Found</title></head><body><h1>Not Found</h1><p>The requested URL \"/llms-full.txt\" was not found on this server.</p></body></html>",
+      "url": "https://www.infoplease.com/llms-full.txt"
+    },
+    "homepage": {
+      "status": 403,
+      "body": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-THox4tXYygTRUtoJyu2MED&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#39; https://challenges.cloudflare.com blob:; child-src &#39;self&#39; https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri &#39;self&#39;\"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"Noto Sans\",sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width <= 720px){.main-content{margin-top:4rem}}#challenge-error-text{background-image:url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+\");background-repeat:no-repeat;background-size:contain;padding-left:34px}</style><meta http-equiv=\"refresh\" content=\"360\"></head><body><div class=\"main-wrapper\" role=\"main\"><div class=\"main-content\"><noscript><div class=\"h2\"><span id=\"challenge-error-text\">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script nonce=\"THox4tXYygTRUtoJyu2MED\">(function(){window._cf_chl_opt = {cFPWv: 'g',cH: 'eKIa17Zi170URwlT5WVxQG1yud0aJgAMbIuVpSkY3Jw-1795928371-1.2.1.1-u5Q0oRdY5Dhx2t4m8VmwjfTHGFIpV_ei9eGKq4KMrNS7vKVwDbSGR6iBsMEX_9nI',cITimeS: '1795928371',cN: 'THox4tXYygTRUtoJyu2MED',cRay: 'a61f0b23fba1f3dd',cTplC:0,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:\"/?__cf_chl_tk=42Lxvpu_2zLZvmbibw1No4uIbiR8wpmkrneXps3FqvQ-1795928371-1.0.1.1-U9I7VipAdYfWgI8.AP97yOOJXgdIhMnJJ0aMPD8soik\",cvId: '3',cZone: 'infoplease.com',fa:\"/?__cf_chl_f_tk=42Lxvpu_2zLZvmbibw1No4uIbiR8wpmkrneXps3FqvQ-1795928371-1.0.1.1-U9I7VipAdYfWgI8.AP97yOOJXgdIhMnJJ0aMPD8soik\",md: 'w1jdLp79ToxFyv.LapvoaiLu.SEnQrSVLHb2.D0gr6M-1795928371-1.2.1.1-OXU4B0m5jOkQeJcdCr0REHNgA5NJg28Bo6rsdOohWgg7exXJbsGbg5IYJEQhJdQnH88sCzwxjLSuK.7.TcMwMevykocEg8gOqglXBKrpF5HwqQT055w7UlcR1VT4b.60N.zkK4wCfJt9dfTz08NlNQISi.GC.hrn67AXCfjVyDsvCZqpr0_o1FWvEHt35rsviyJWQaV.zncxBNRcYYWihX_diDKf.uKFCcB9y9RErcdDIpvFm8JZG600uQ2DbvQaAjnQMJc4Uelz3keCRu6TaYEG7Z8xZyoculBcf_x0kJz1ja3xu7M0Ti2VBlq.kd0tp5gQ7uFsgWcva6fFibG0qV9VdrbCVuhRJ4hVwPbB8AfvgdU7uiVz82JGTXg_ts6C.iXd4nimv_jLDtg4t0QSG5BVvNVh9vEOGU6RhhC.rmH8hCx08860eT7yjMWJyJP2PXQHXC5pNDVn0frE3tUHER.eRLyav298nOOUgF0kfLRS36wBH.RuLRS25bpKrg6jCv8qbYlJ_IFuGSyd1Ntx5xdCZwGhsnFU8iEX2gvk15k6oBNjinCmg6H7x18erHALrENR2l0AH_KwzzcbCS5GTelPQImFP_Sz06z0IaEHavHDC57zhhVqFWAx5cX5mPhIx_2Aao92KaOWJOMwNCh2haHhWmxs7QrENfK7pLpmzCGdSgHL67YC26HioxZ1pFMKXasGiP0V2bm6l0MW5Ml0bvqK2eyoW8m3lKak9orPMYX7fWmb8NrFqYw9i.ECImDlDooYhVATekCfLAU_79_gwjzsVrkXDSDuN7uhyaGpyEnLnHqTQAmKFQa_CCKADyVhOfoufsHE5aAAcWCUte.wCzPmLLMDchpsqnMHma4QXQzMdehw12M6Gt5Cjzke7iwKNcf9SGByxkftQAlABKDaRKXjHkU1ARh0MtqAIb2g732U36xOQmKc1B8u61Fbkw6ZwOGsQNEn3ABFn904axu1p72bFoeKZlmJDwTDar4Wd_tnhJymBMURJai.QfYspwaTvmMlog8hEiCpsAiNutX.RRDB00oh46h9LeYqml0.t3vGHzTVuQieI7CfrRowikOkjQqDpa.Jziq1kdVvMEK0n1BC6teWCoenyqOi9uewwe8',mdrd: 'dHJeAXo5v72XiNu1rGiyqr9Ey2KiR5Kkd_bmZkV7vTE-1795928371-1.2.1.1-9VN3TjCnj0GlR4v2rOh5prlgxyYGd2mh6pblrm.Hjiq_fBwT3wl3zkUgm8xm0OdzeT_6LDxqUHEldUdBPOB0bWES_Vsg.9Ch3wPsKPrB1kymhYNIn1owwysE.J6CmRPBHgX4X8owP3TY0Uyg2wJu.e1It574b_ApHThiPK9lalkosJeoHbGlx3rne05Ed2p1_hkFTXeJJ3vsqRTG5kTI6Cl2RIuV7k.aT9W6g2brzcd35hHT08QpM4L6rDVvhgySuYQowZZY4UgbuKNvoc.BHtVc716AYlb_sXWg3kKvS2Ve_fbGSiCY318ABBUnZ2D0kb7wO3XFhnVAXiVKN4OxdwE24O7LRMoBR6nqaG6plTwk5n4xfxVHkFOyXJ_jEutosdC4HzQZM56ubEMLCrGc7Q',};var a = document.createElement('script');a.nonce = 'THox4tXYygTRUtoJyu2MED';a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a61f0b23fba1f3dd';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\"/?__cf_chl_rt_tk=42Lxvpu_2zLZvmbibw1No4uIbiR8wpmkrneXps3FqvQ-1795928371-1.0.1.1-U9I7VipAdYfWgI8.AP97yOOJXgdIhMnJJ0aMPD8soik\"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></body></html>",
+      "url": "https://infoplease.com/",
+      "title": "Just a moment...",
+      "lang": "en-US"
+    },
+    "sitemap": {
+      "status": 403,
+      "body": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-4eAkFJswWRQ4pXAj9ZJZqQ&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#39; https://challenges.cloudflare.com blob:; child-src &#39;self&#39; https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri &#39;self&#39;\"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"Noto Sans\",sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width <= 720px){.main-content{margin-top:4rem}}#challenge-error-text{background-image:url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+\");background-repeat:no-repeat;background-size:contain;padding-left:34px}</style><meta http-equiv=\"refresh\" content=\"360\"></head><body><div class=\"main-wrapper\" role=\"main\"><div class=\"main-content\"><noscript><div class=\"h2\"><span id=\"challenge-error-text\">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script nonce=\"4eAkFJswWRQ4pXAj9ZJZqQ\">(function(){window._cf_chl_opt = {cFPWv: 'g',cH: 'ySp8fOy5DOkUSDyz.bbIcuWiUfSujqJSqdGkJV.9ZKI-1795928373-1.2.1.1-gCHi41BcfbbV.b.0yhVoS2rmdgtyITTMLGB.CfD8VfbWIsq2wUmBSP8jYxlbAwmH',cITimeS: '1795928373',cN: '4eAkFJswWRQ4pXAj9ZJZqQ',cRay: 'a61f0b30ed56756d',cTplC:0,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:\"/sitemap.xml?__cf_chl_tk=ztStJcdN2PIhw5pSiyv0DTavTWeidZiVnSobP5_aNgg-1795928373-1.0.1.1-TskEvnRb.kNkhdCVC2EzCaGKjLQKaPq7dsmXb1Nc.Ow\",cvId: '3',cZone: 'www.infoplease.com',fa:\"/sitemap.xml?__cf_chl_f_tk=ztStJcdN2PIhw5pSiyv0DTavTWeidZiVnSobP5_aNgg-1795928373-1.0.1.1-TskEvnRb.kNkhdCVC2EzCaGKjLQKaPq7dsmXb1Nc.Ow\",md: 'p.OakZSLAi0D63zohjOAEwEulQFqJMqk5pADWbEyvRM-1795928373-1.2.1.1-qBrZYkdYRZph7xeJi3jw9W46a6bw8_SY4HLlCMtd4TJf_L70n7hjobcgDxkcotxUx6s8bIAIeISnZCVGRVTVRv8v3S91gHkEXkNMbyUwdxVJbQveJy1CsKKOSmdHsich3cKckO_j_J8eBg8_6ktEODsdXe67RgA661.UJBzer73AI8SOfNH2X.XbdUcedTL5RF9In4z8HRvwkAqhRAy6EcTOM4cJ41Kj_4Cd05p6FWcUWUmlfXtvX1Kg0DSqCuiZynkzVt4T5ZBzscf8DQCNxmuR1wf9Pu5wsYIOlxtvLo0eHEGBBDp5y4qZsxS2LZnHOy0UGcUHmB3_nnL20YCCKxH.BmmVXeHqJG8s9ICDVWLNKRBQ5dme5n6Y5axW8KVhl28LkdXpd9l3f1ymoSdFTwSv9qbtQr.2dwxDA9qTLeEK4BG9V0FsZuB8g3k0YrX48NylAlpqLYKHVwgk2PvtG_mFM7i9JlJJWnvYKNs2qtEAP2SBZDdFJRPkcRe.UToF.EhzS_6RHI6FS.b9KlLSbULJD1yKxRFTBnzXESiuBP0_dUKTQSJ3B2XLej0jF4EMfeqQcHuw7SdVBv2Vxxb.75PaStYBqGVT5FVbuMFbrrT1tNDgu3cRunCb9KB9BxzHC9ZvijSTGMoz4piEloioOeet2m7Bk_XUxykVz.CguSkc7Y0NRn.5Pdt5SMTSTqDO_oSV0B1EiEX9TnTA.zNL55NHdBCF0QkAeAKjc3e6Y9tfg8tnFcJiH_P5XHZNeh9cgr2NjTistfB4cpqD3eF6AaxpfpzAJC_deUYEloyFIW77kBMHpr8yKGSYcYdcH8BPi19aPSVLkxTU3bkW1VEVFCu_tVUrt6PMR0iuSyq6Lf8Qgb_UvchhAHPP9PgWOxTIk9ZgFI.MhHXDCJkJcYy2WDjt6uqTII9HFo9_lpskmUmuzjHuJANZjetx.5_GvH2ezjQz79menWrJblll.gziOgDBWSmogF6s9zkbavfNQ9VWJdZcwjsXYpfu4W12fUcUnKdO0Z0tXoStG.Y24c3alIF_PnJhVgeToVii0Mu0Bwzjtig7rFpTP.2waNlNeXu.GJTTybw74nOSgXgduQNU_8VKlZbynadF6jTFHy121VvSQdJ5xukHZdkGGnAT3e94',mdrd: 'CMK2XkehRj1t9HP46JVLGrvdhTdD89ivsItO.n33Bl8-1795928373-1.2.1.1-Hkaatf1pKjtHEctLrJh2I7luz8puFHOmwM2LzMPgDWURbluVoyfX3uRxXZ5nZnpGiCSwVde9sHqriM8h6t0ufl43vnYOs5hCR.KK7NtlgC5fTtwui1qMwjWlcRiEj2jVdZMLUFkEgHNPf6Z4RWUlurBWbbUfM6BSpRf6x3n3gjzCF_MPnkyZOP8u2EqxKCfsN7R2iejysq7lK.ueFmTffZQkcoLeW9MyywQvE6TO7w7VL2VIFlQoRyphTtGt5NRvz4EEu28X.T5KBfuUzvU9opJSL02MLDxNX6uR7FJnD8qq817vS0ngb.x6CgXoawPtLh7EpHNaBr1ImbvrVM1kEpjdtPYn9uN1QzTvmMy_fcokB_EbRaS_RtZojGUyL6STaTI7PZS4k_9.f8j7vcsniRXolBWKvJaWhpZuGN.H03k',};var a = document.createElement('script');a.nonce = '4eAkFJswWRQ4pXAj9ZJZqQ';a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a61f0b30ed56756d';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\"/sitemap.xml?__cf_chl_rt_tk=ztStJcdN2PIhw5pSiyv0DTavTWeidZiVnSobP5_aNgg-1795928373-1.0.1.1-TskEvnRb.kNkhdCVC2EzCaGKjLQKaPq7dsmXb1Nc.Ow\"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></body></html>",
+      "url": "https://www.infoplease.com/sitemap.xml"
+    },
+    "agentsMd": {
+      "status": 403,
+      "body": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-s1SEy0bOCK5rOxxp0S0Y8e&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#39; https://challenges.cloudflare.com blob:; child-src &#39;self&#39; https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri &#39;self&#39;\"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"Noto Sans\",sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width <= 720px){.main-content{margin-top:4rem}}#challenge-error-text{background-image:url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+\");background-repeat:no-repeat;background-size:contain;padding-left:34px}</style><meta http-equiv=\"refresh\" content=\"360\"></head><body><div class=\"main-wrapper\" role=\"main\"><div class=\"main-content\"><noscript><div class=\"h2\"><span id=\"challenge-error-text\">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script nonce=\"s1SEy0bOCK5rOxxp0S0Y8e\">(function(){window._cf_chl_opt = {cFPWv: 'g',cH: 'vvmrUzV_GDnBLTTo3kIuNlmYZnNICEqGrBmuwuBYwx8-1795928375-1.2.1.1-u8e9stAYU8nY7lxZC0w8IwTQ6uAMRm2ZARG.yU5XNuMZj5SwbTN6Jmy5F.D2c_08',cITimeS: '1795928375',cN: 's1SEy0bOCK5rOxxp0S0Y8e',cRay: 'a61f0b3de9ae4d81',cTplC:0,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:\"/agents.md?__cf_chl_tk=iCp7_fFXJQtoMN0K_huNXHbScv2y3pdnYEc0MPejcnY-1795928375-1.0.1.1-0mPePsNbmbQRs6JuaK3WigSx3CRFLouQdxfio_PBnxM\",cvId: '3',cZone: 'infoplease.com',fa:\"/agents.md?__cf_chl_f_tk=iCp7_fFXJQtoMN0K_huNXHbScv2y3pdnYEc0MPejcnY-1795928375-1.0.1.1-0mPePsNbmbQRs6JuaK3WigSx3CRFLouQdxfio_PBnxM\",md: '00tHhee0h8G9nCkfGTLDxkb4q1z40WTL.g.JylJHxJA-1795928375-1.2.1.1-n1VtWR.czaPTeGm9dg5W9711m2Eigtlv077.lY6D9P_O748_YmWYKSYaTA8FoWt4DM0mzHDfgBHlUA3RJO9Jvm6An08YcaB7PQT6JcswwB2_BQVaO65pNyFqqXTejlwF_5KXEz08uUHz2usD32OeqLCzYj6_HBoD2OKV5YPo.VL_fD.bd4Q8H.npFCLopfpb9Wyu4UQVmvdu0LodqmxxoeXPP2wsvTpt1dyUq6DZ0IOLcVdiU2yNyup9G1OJ_LsvXDSSemKevMkeUrmSISuTNi5iFMGOpqbexyfGyhj9T4hHSBA9w02okWLMPEmMUvhIRElJbepMhN1kGhYRWVXnNusxv1hPVxFwTudUyfttSpN82uhgtp3kVXwoN8J1K0F64p.D2.1myfrvvTgaZAmszPsr7KCthGgaILn8.ds0ZlMn50o5bzzatBsrxfQMpeJ0y_ik10vWyjAaksTA_crZsFc65yrt5zsJwFRD1xWEkwCsCoV_6C72Q6S6PF0vsFCXgJQyYSzY8EwtN7S4yNynf4DOfhH10Rur6LX4mUcwnnl5h8tHgL.jEypL9d3UxDlmiQ.V9hkKKU1RCrCuE3g3Wfu9JVvLlgTOt3NWFOzaJFVjmudvFjtSRoSypGH6_VFrQLG78D3bj7eD6PMzmN3.EADaRkNnMx3SYOXo628wI168AQkq9M__UeSeaQg9YyvM5oBptu9PRQw3dmDhp1iZUYpOFWAjWJyD2z4tFno8SOxMDQ2AcejxWt.a9F3QhU0MLUvpuhMONH9zC4WjME_DOI3OTUTStlcqC93ZP_PP69BttWwHg8kUmDIhB9kRJpmVJRW7Ahen89k2d8V87Xlzluq4PwZCzD2Q0ByOhgCkXx0ea4YNgu5dUpSkMkuXxz_CmyODOU6rCpQ0bnHoA8tIBlanhsYqJus3Z3G3p5SeQ2UPvUUekm0O9r398t_78pPx6XKSvz3L8._j.yynLl4SZYkUKCER1IdXyC.RcJlu5OdRwBt5Z3oXM10UOq.9RXgv_u9btPY_BzmgMWjscDRGFEM3ILmwYQL6JOeoBQRl358mCjKaRUSdPlPvpR_SevM81DOJMSTq3JBByNOWMr8g.kQypz27ISSLymSAifSuk2cStnpVgfX26dAHvAzqP8Zs',mdrd: 'nwMcamkw40C55P3M8R0eBmEdRPgfLdx2KkxiltllnQU-1795928375-1.2.1.1-Xp.RFHInOXsex81qab6L26fhJOGrMGojcNFgJ4W.G83DrfgcueRGcOeL8HOR8tCSc4FF7g1TGVjTUOaOqCLE2twnnV5CLj8vB4iipFRf4sbXwVu5CMdrIFTFwFcq8AWN.nr8WcR1Mc7f54pja5Bj56D07t9HTbvIFIvwpqS1zW3.FoiIbHUw6tQ.eIyCc6tHqGY8RluY.5dPlmnzVNCCoG.ooOdwSa8MGcrNzE54JM9je6ghjbRfGjq9_rXS7klqDT3xHE_x3AITDmJwqFG1uL0JoofVXbhXy1Zu38sB0zZoGgYR079WpeTp8qW.7lT7A1XC0PKl5DFvZefMRtaHKB9L5xMOXAOUdu93vKVz2wWMycrNuo.iVJpZpH_I7nPPPu2y4IHh3NTouqLLEWHK09CTHAOEoogvVw1OpFucU_8',};var a = document.createElement('script');a.nonce = 's1SEy0bOCK5rOxxp0S0Y8e';a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a61f0b3de9ae4d81';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\"/agents.md?__cf_chl_rt_tk=iCp7_fFXJQtoMN0K_huNXHbScv2y3pdnYEc0MPejcnY-1795928375-1.0.1.1-0mPePsNbmbQRs6JuaK3WigSx3CRFLouQdxfio_PBnxM\"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></body></html>",
+      "url": "https://infoplease.com/agents.md"
+    },
+    "openapi": {
+      "probed": true,
+      "found": false,
+      "urls": []
+    },
+    "apiDocs": {
+      "found": false,
+      "urls": []
+    },
+    "mcp": {
+      "probed": true,
+      "found": false,
+      "urls": []
+    },
+    "aiTxt": {
+      "status": 404,
+      "body": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML+RDFa 1.0//EN\" \"http://www.w3.org/MarkUp/DTD/xhtml-rdfa-1.dtd\"><html xmlns=\"http://www.w3.org/1999/xhtml\"><head><title>404 Not Found</title></head><body><h1>Not Found</h1><p>The requested URL \"/ai.txt\" was not found on this server.</p></body></html>",
+      "url": "https://www.infoplease.com/ai.txt"
+    }
+  },
+  "afr": {
+    "domain": "infoplease.com",
+    "engineVersion": "afr-1.6.0",
+    "scannerVersion": "scanner-0.3.0",
+    "scannedAt": "2026-11-29T04:59:44.748Z",
+    "score": 15,
+    "grade": "F",
+    "state": "scored",
+    "strategyTag": "Middle-Path",
+    "layers": [
+      {
+        "layer": "L1",
+        "name": "Reachability",
+        "awarded": 13.63,
+        "max": 35,
+        "checks": [
+          {
+            "id": "l1.robots.ai-policy",
+            "layer": "L1",
+            "name": "robots.txt AI crawler policy (14 UA families)",
+            "awarded": 13.63,
+            "max": 25,
+            "status": "partial",
+            "evidence": {
+              "source": "robots.txt",
+              "detail": "search-type 5.63/9 · hybrid 3.00/6 · training 5.00/10; strategy tag Middle-Path. Unconfigured examples: OAI-SearchBot, Claude-SearchBot, PerplexityBot."
+            }
+          },
+          {
+            "id": "l1.no-tech-wall",
+            "layer": "L1",
+            "name": "No technical wall for transparent AI UA",
+            "awarded": 0,
+            "max": 5,
+            "status": "fail",
+            "evidence": {
+              "source": "GET / (transparent AI UA)",
+              "detail": "GET / → 403 (blocked/challenge page = technical wall)"
+            }
+          },
+          {
+            "id": "l1.basic-availability",
+            "layer": "L1",
+            "name": "Basic availability",
+            "awarded": 0,
+            "max": 5,
+            "status": "fail",
+            "evidence": {
+              "source": "GET /",
+              "detail": "GET / → 403, homepage unavailable"
+            }
+          }
+        ]
+      },
+      {
+        "layer": "L2",
+        "name": "Legibility",
+        "awarded": 1,
+        "max": 40,
+        "checks": [
+          {
+            "id": "l2.llms-family",
+            "layer": "L2",
+            "name": "llms.txt family",
+            "awarded": 0,
+            "max": 14,
+            "status": "unknown",
+            "evidence": {
+              "source": "GET /llms.txt, /llms-full.txt, homepage HTML",
+              "detail": "GET /llms.txt → HTTP 404; GET /llms-full.txt → HTTP 404; homepage unavailable; cannot check llms.txt link"
+            }
+          },
+          {
+            "id": "l2.structured-data",
+            "layer": "L2",
+            "name": "Structured data (JSON-LD)",
+            "awarded": 0,
+            "max": 8,
+            "status": "unknown",
+            "evidence": {
+              "source": "homepage HTML",
+              "detail": "homepage unavailable; cannot check JSON-LD"
+            }
+          },
+          {
+            "id": "l2.semantic-html",
+            "layer": "L2",
+            "name": "Semantic HTML",
+            "awarded": 0,
+            "max": 8,
+            "status": "unknown",
+            "evidence": {
+              "source": "homepage HTML",
+              "detail": "homepage unavailable; cannot check semantic HTML"
+            }
+          },
+          {
+            "id": "l2.sitemap",
+            "layer": "L2",
+            "name": "Sitemap",
+            "awarded": 1,
+            "max": 4,
+            "status": "partial",
+            "evidence": {
+              "source": "GET /sitemap.xml + robots.txt",
+              "detail": "GET /sitemap.xml → HTTP 403; robots.txt references a Sitemap"
+            }
+          },
+          {
+            "id": "l2.content-signals",
+            "layer": "L2",
+            "name": "Content signals",
+            "awarded": 0,
+            "max": 6,
+            "status": "unknown",
+            "evidence": {
+              "source": "homepage HTML",
+              "detail": "homepage unavailable; cannot check content signals"
+            }
+          }
+        ]
+      },
+      {
+        "layer": "L3",
+        "name": "Actionability",
+        "awarded": 0,
+        "max": 25,
+        "checks": [
+          {
+            "id": "l3.public-api",
+            "layer": "L3",
+            "name": "Public API",
+            "awarded": 0,
+            "max": 8,
+            "status": "fail",
+            "evidence": {
+              "source": "llms.txt + homepage HTML + OpenAPI probe",
+              "detail": "no public-API evidence; no API documentation entry point; OpenAPI not found"
+            }
+          },
+          {
+            "id": "l3.agent-instructions",
+            "layer": "L3",
+            "name": "Agent instructions",
+            "awarded": 0,
+            "max": 4,
+            "status": "fail",
+            "evidence": {
+              "source": "GET /agents.md + /llms.txt",
+              "detail": "agents.md HTTP 403; llms.txt HTTP 404"
+            }
+          },
+          {
+            "id": "l3.mcp",
+            "layer": "L3",
+            "name": "MCP interface",
+            "awarded": 0,
+            "max": 6,
+            "status": "fail",
+            "evidence": {
+              "source": "MCP probe",
+              "detail": "MCP probed; no endpoint found"
+            }
+          },
+          {
+            "id": "l3.site-ai-features",
+            "layer": "L3",
+            "name": "In-site AI features",
+            "awarded": 0,
+            "max": 7,
+            "status": "unknown",
+            "evidence": {
+              "source": "homepage HTML heuristics",
+              "detail": "AI features not probed"
+            }
+          }
+        ]
+      }
+    ],
+    "breakdown": {
+      "l1.robots.ai-policy": 13.63,
+      "l1.no-tech-wall": 0,
+      "l1.basic-availability": 0,
+      "l2.llms-family": 0,
+      "l2.structured-data": 0,
+      "l2.semantic-html": 0,
+      "l2.sitemap": 1,
+      "l2.content-signals": 0,
+      "l3.public-api": 0,
+      "l3.agent-instructions": 0,
+      "l3.mcp": 0,
+      "l3.site-ai-features": 0
+    }
+  }
+}

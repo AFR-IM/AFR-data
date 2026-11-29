@@ -1,0 +1,252 @@
+{
+  "signals": {
+    "domain": "athletic.net",
+    "fetchedAt": "2026-11-29T05:00:37.892Z",
+    "scannerVersion": "scanner-0.3.0",
+    "robots": {
+      "status": 200,
+      "body": "# robots.txt for www.athletic.net\r\n#\r\n# Policy\r\n#   Search engines ............ allowed\r\n#   AI search / user agents ... allowed (named in the last group, exclude if troublesome)\r\n#   AI training and scrapers .. blocked, except Google-Extended and Applebot-Extended (allowed for now)\r\n#   SEO / backlink crawlers ... blocked\r\n#   Sign-in, admin, editing and internal search pages are blocked for everyone.\r\n#   Public teams, athletes, profiles, meets, divisions and rankings are never blocked.\r\n#\r\n# Notes for editors\r\n#   - A crawler follows only the most specific group naming it and ignores \"User-agent: *\",\r\n#     so allowed agents share the \"*\" group below rather than getting their own copy of the rules.\r\n#   - Paths are case-sensitive; legacy ASP.NET folders are listed in both cases.\r\n#   - This file is public. Only list private paths that public pages link to; listing others just advertises them.\r\n#   - robots.txt is advisory. Keep Cloudflare rules for crawlers that ignore it.\r\n\r\n# AI training crawlers and scrapers (Baiduspider is a search engine though)\r\nUser-agent: Baiduspider\r\nUser-agent: Bytedance\r\nUser-agent: Bytespider\r\nUser-agent: GPTBot\r\nUser-agent: ClaudeBot\r\nUser-agent: anthropic-ai\r\nUser-agent: CCBot\r\nUser-agent: TikTokSpider\r\nUser-agent: meta-externalagent\r\nUser-agent: PerplexityBot\r\nUser-agent: Perplexity-User\r\nUser-agent: Amazonbot\r\nUser-agent: cohere-ai\r\nUser-agent: cohere-training-data-crawler\r\nUser-agent: AI2Bot\r\nUser-agent: Ai2Bot-Dolma\r\nUser-agent: Diffbot\r\nUser-agent: ImagesiftBot\r\nUser-agent: Omgilibot\r\nUser-agent: omgili\r\nUser-agent: Webzio-Extended\r\nUser-agent: Timpibot\r\nUser-agent: YouBot\r\nUser-agent: PanguBot\r\nUser-agent: img2dataset\r\nUser-agent: Google-CloudVertexBot\r\nUser-agent: VelenPublicWebCrawler\r\nUser-agent: Scrapy\r\nUser-agent: SirdataBot\r\nUser-agent: Reflectionbot\r\nDisallow: /\r\n\r\n# SEO and backlink crawlers\r\nUser-agent: AhrefsBot\r\nUser-agent: AhrefsSiteAudit\r\nUser-agent: SemrushBot\r\nUser-agent: SemrushBot-BA\r\nUser-agent: SemrushBot-SI\r\nUser-agent: SemrushBot-SWA\r\nUser-agent: SemrushBot-OCOB\r\nUser-agent: SemrushBot-FT\r\nUser-agent: SemrushBot-ESI\r\nUser-agent: SplitSignalBot\r\nUser-agent: SiteAuditBot\r\nUser-agent: RyteBot\r\nUser-agent: rogerbot\r\nUser-agent: MJ12bot\r\nUser-agent: DotBot\r\nUser-agent: BLEXBot\r\nUser-agent: DataForSeoBot\r\nUser-agent: serpstatbot\r\nUser-agent: Barkrowler\r\nDisallow: /\r\n\r\n# Search engines, allowed AI agents and everyone else\r\nUser-agent: OAI-SearchBot\r\nUser-agent: ChatGPT-User\r\nUser-agent: Claude-SearchBot\r\nUser-agent: Claude-User\r\nUser-agent: DuckAssistBot\r\nUser-agent: MistralAI-User\r\n# Gemini and Apple Intelligence training: allowed for now. Move these two lines to the training group to opt out.\r\nUser-agent: Google-Extended\r\nUser-agent: Applebot-Extended\r\nUser-agent: *\r\n# Admin, account and editing areas\r\nDisallow: /admin/\r\nDisallow: /Admin/\r\nDisallow: /account/\r\nDisallow: /Account/\r\nDisallow: /user/\r\nDisallow: /User/\r\nDisallow: /secure/\r\nDisallow: /Secure/\r\nDisallow: /edit/\r\nDisallow: /Edit/\r\nDisallow: /partner/\r\nDisallow: /Partner/\r\nDisallow: /home/\r\n# Linked from public pages but only show a sign-in prompt or an empty cart\r\nDisallow: /wizard/\r\nDisallow: /shop/cart\r\n# Internal search\r\nDisallow: /search.aspx\r\nDisallow: /Search.aspx\r\n# Legacy pages still served\r\nDisallow: /TrackAndField/Print/\r\nDisallow: /trackandfield/print/\r\nDisallow: /TrackAndField/Meet/TeamResults.aspx\r\nDisallow: /trackandfield/meet/teamresults.aspx\r\nDisallow: /CrossCountry/Results/CourseHistory.aspx\r\nDisallow: /crosscountry/results/coursehistory.aspx\r\n# Social posts\r\nDisallow: /post/\r\nDisallow: /result/\r\n",
+      "url": "https://www.athletic.net/robots.txt"
+    },
+    "llms": {
+      "status": 404,
+      "body": "",
+      "url": "https://www.athletic.net/llms.txt"
+    },
+    "llmsFull": {
+      "status": 404,
+      "body": "",
+      "url": "https://www.athletic.net/llms-full.txt"
+    },
+    "homepage": {
+      "status": 403,
+      "body": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-qtiE3NBM0jMvpEx6UqaFQ1&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#39; https://challenges.cloudflare.com blob:; child-src &#39;self&#39; https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri &#39;self&#39;\"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"Noto Sans\",sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width <= 720px){.main-content{margin-top:4rem}}#challenge-error-text{background-image:url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+\");background-repeat:no-repeat;background-size:contain;padding-left:34px}</style><meta http-equiv=\"refresh\" content=\"360\"></head><body><div class=\"main-wrapper\" role=\"main\"><div class=\"main-content\"><noscript><div class=\"h2\"><span id=\"challenge-error-text\">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script nonce=\"qtiE3NBM0jMvpEx6UqaFQ1\">(function(){window._cf_chl_opt = {cFPWv: 'g',cH: 'xtysmUy1GEjHdBbGcyG2Gmo4nlINFIatGQPx7cU7JAw-1795928436-1.2.1.1-FFYyq6AHRhWUdWJXbdTvllDYqyL7pR6k2HzA7smkPgrQa0CkETZaqCvRMHUy20FZ',cITimeS: '1795928436',cN: 'qtiE3NBM0jMvpEx6UqaFQ1',cRay: 'a61f0cb88857d823',cTplC:0,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:\"/?__cf_chl_tk=wFnWR0POfqHJg2YXe3JPMP6x_sxy1uGnh79FW1NDT4A-1795928436-1.0.1.1-NSugwlzI0oXQ8nNicVAXnntkBuimKrI8kd62Gtvl6uE\",cvId: '3',cZone: 'athletic.net',fa:\"/?__cf_chl_f_tk=wFnWR0POfqHJg2YXe3JPMP6x_sxy1uGnh79FW1NDT4A-1795928436-1.0.1.1-NSugwlzI0oXQ8nNicVAXnntkBuimKrI8kd62Gtvl6uE\",md: '2Cbc6CNRq7BjH7._tYM4nHA1EyvbZrhueKUOyMK8CgQ-1795928436-1.2.1.1-adGdyvH4yh6w9eGoJacQoIQooqIBZYG4a4yjP3vTh0lxdMi0nCydhgr8VWfDxtaaFeNF5nw.eC63HU4il27.chw5zuiJqkD.n5TLpTGexdbXGKsqpAGuDtSc4SehEJDsh82CAHTgaLm7827Reu_4jMckWCJ4ZKyZCC63ALDJxV9n.X4nTuk.JBiUIOJNHndBjTt820_XJxNJikemBCoD.ol7L..kA_qozLXRVzQlXCxgBfzkvSR4AEjscvccHy6JghC.whnc7.U62eUcg_th5mzhVaMPgT2n3SSwFwmeWl5dp3Ba_6FV_UVnm1yyLxwNcUHejKkoM60BabisB02kuY4FW6vroWjAPLn4BUXZQABzla0MkgDYQePsKxAjKfTcl2XCQDAlLP8vw1PmNv6Bxk8h6NSz6gewfETqUpg0YB_2PVxWuePo20RxVVV6mWreLKLevab4iVINV5mf0p6T66Gfq4rVR_jcjvqEcX9.j_QOeAe5kVjo7avaLOr9C6ezjTcLZZOp.E.RHyrzTi82l92A82SI7liAImloCs1qILQ0EwTRAI8cPLDL371LjPfGIai9YqQucNDDXGzmpBprMWT06wzkzU7XQxgxzpcWdxJWlYD0aHcHLb0B2ocdYL.DmcAaccHQdlRUjYm20MrjF8qdQi5GreISEbntC2OPKt7JnX00A6Z6l_X6qQbThANM1CXY_hf0id0RqttCfQ_qOD3kylqaxC5wR97pI9dpFbqG8lfxLezP.AsRGwzJQQDyLvIxyJIQbszxiF2gjRILdrrX.kvN2FaHPDDsttMS3ivDMCG609TJSMuTrrX3dAIXLmYySm.l7gkC7OMJBAWiSqs8kIzxkNSriDEewr_YW74ep5YkwI7zq270SOyCSo6WJwWFbnwL0oor2tG7bmyiGy_wnDltFzT1i.b2pWIEK2SuehA47mcUmG.dN8U0VVFtnEmIaiWLVxK1CZ3gtYdZZtdimiIdHSSHxQ5kZ1P4PnJVD_EnyE6Pds3KT_5GFg3PIG0IIaV52pvQGlA2JBuTPxkFAopFHUdw8DoGafeUUvDKVdWjQ_fcLBXZKDVhcxoj48_Sq4n3u8mVWy41kv9pCZvSjuh6JTNeF2tyd1e6GP8',mdrd: 'mMIYkBwu7mzWnPVNvcIAMLl8Wc24RuMR69CXsHkGL.I-1795928436-1.2.1.1-uHApjsscd.x_0akQwm7v.QrtJG2JmCoW3h6rP8aBlRDVAQ5.7tRfVk5yMfZtozordtO6_QFffbHFaSxDYrIN1uG4Hk696kEu3IHxCWulMi2_lMi3x0H.5ed_82uW2VOuebtwT3FCE37i90ezWFPPcY1avrQ5Gz5ese9DBwDsR8QmxSa6c0EhJc11X7Cut8lqZyeSQIKwiIvDlLoh.72e2LGduAcphMOZoobVlhZYZsNrGWa3qWkk9e7O.HaIfgjavtNfjWv70SgbfVJM4IhznaLR3ywKlhrDxwC7LwbwEbBPqfA0z0uzMyoq_S2BB5NKjDJPZLX4vIXnrGBwPsReK90xDPgl1bjvNfGYyswOjUxdIxm3GDXvG4YxwK1zgvKShj99cK0HY1xGYtybY1JafA',};var a = document.createElement('script');a.nonce = 'qtiE3NBM0jMvpEx6UqaFQ1';a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a61f0cb88857d823';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\"/?__cf_chl_rt_tk=wFnWR0POfqHJg2YXe3JPMP6x_sxy1uGnh79FW1NDT4A-1795928436-1.0.1.1-NSugwlzI0oXQ8nNicVAXnntkBuimKrI8kd62Gtvl6uE\"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></body></html>",
+      "url": "https://athletic.net/",
+      "title": "Just a moment...",
+      "lang": "en-US"
+    },
+    "sitemap": {
+      "status": 403,
+      "body": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-PhYdih8aRMylpMXFw3mdmn&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#39; https://challenges.cloudflare.com blob:; child-src &#39;self&#39; https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri &#39;self&#39;\"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"Noto Sans\",sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width <= 720px){.main-content{margin-top:4rem}}#challenge-error-text{background-image:url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+\");background-repeat:no-repeat;background-size:contain;padding-left:34px}</style><meta http-equiv=\"refresh\" content=\"360\"></head><body><div class=\"main-wrapper\" role=\"main\"><div class=\"main-content\"><noscript><div class=\"h2\"><span id=\"challenge-error-text\">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script nonce=\"PhYdih8aRMylpMXFw3mdmn\">(function(){window._cf_chl_opt = {cFPWv: 'g',cH: 'Unmq6ksf0C6tqxWntATGLkTtP55GhuUWyKddqaxDFXs-1795928436-1.2.1.1-8AHUTJ7mw2UniU2IBDY7UN0RFeOpX0zbRNVVuHSD9ihSAypbENaoFeMJNhSN1THg',cITimeS: '1795928436',cN: 'PhYdih8aRMylpMXFw3mdmn',cRay: 'a61f0cb9eb45e477',cTplC:0,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:\"/sitemap.xml?__cf_chl_tk=ZyDv2ic_Bi4wva6rbFd3zXoPGcleFqJ2.U7LfNJDdTU-1795928436-1.0.1.1-vX6x4OaYgvt_V6zEjYy.7Fr60mpGPzjKZ4_3mDPRumI\",cvId: '3',cZone: 'athletic.net',fa:\"/sitemap.xml?__cf_chl_f_tk=ZyDv2ic_Bi4wva6rbFd3zXoPGcleFqJ2.U7LfNJDdTU-1795928436-1.0.1.1-vX6x4OaYgvt_V6zEjYy.7Fr60mpGPzjKZ4_3mDPRumI\",md: '93mydDUoKkqQxqX7SWwPvycqEMCkPkaXnj6mZ2sJ5CI-1795928436-1.2.1.1-7RZtNY4UqkFbMlBx0Pq2Ng31sNxkR6BmbYRHYLd_vV6bh3VuNuQZ3Nr05AErZ6F1JUTl6d5d3zXtGWTFAcu52BrSdJTHZoeRNaF_YcwBYbMV7cIzKlCyC_JUPQqN_ygq7ryYhMWj0e82DG3ZaIVNBK3om7oWNulc8tWL6Qcx6H_ndbU4Xm2KgUgEMhM4RpVKP.tQ_jdj_yMJJV28K4eH7dOsspxSCwNgyFG6tsYtL4hdg1Mqm9cXVol7PRVDlNNVCaUWeIh6Jau9oKhCzLiSKa9XiJ6utfEhuQDw_xfBCJb6ETl3xn4hV.UYRkRhA6eMJ.Dmj6WPe3eXkqbttxeNWcYDJBoFGP5DGGb7ZhX2_NkNC3hDnzuqfLakg0GY6.KkQ_OI0vUykdR_Xfcu1pycv4TtweLxtJTscVh1soRHVCdcbhoQnqhE26ZpKOV5VXL.L7dXAAr1UhXbHzcmZjzhops.rfiTY_14VUvSux0mOJYQymE5vbchzjoTglj0Bsc1P3kNRXgUa10EIOzEyZ9LraecrlPTdSaxOwYklHipY_vrDoN.FQ70pyBNXv3yBa9Q1KCQ89C3y.5d0KWbO9xaftfQIz4lnaA1YKJs3pSci6eMc0vkhT9syS9nGBdE_KdSaShB5iG3rhF55_wZF0WaPZIPwq12aICn1hle7EoCZOHh2XVTHsYGeuZYT2XfVc2Gnd.G5b35.vJ_uMy_E4s1.4tjry0UaWiLJcHmoX7ldCe31PHc_Il3oKvOeiIoEnHi_FR6t_OtirZpo98rli1bR6da09MFA6uoLI80.rEswtb5kjtG4i8wAtigDfFgkBte27cFUt_8cmrFUdMuzCg0mKZ8xv8mH2rD91De_LJAq.kin8uZghqPTwkEmSj.N86vAI04Id_ytIKLnNUuS7wrbZ3PxStI.9ClYjm0WKOaUYV23OWmUGukSQ1tzjZI9N_.rHj.tidLj_FpCiF9IqHzX2pviukLbqeIH4jjbhC1q3X4KJIdn2PrphrYfmNUj.a8s87ejJNizEzytcj4DrO3W3Rvu1CfsALJaYFO6eaJcRix9vjH_S4FlfP4zSKFZTzTdZS7lmpx0Wv_akCaloGfBGv2EszdPWB6_oV0.8vBdDIRZd.cyJycersh9wcbLG9K',mdrd: 'T8l0CxWh7ZwfEiPJhgIfuY.JBPi75Xl3GESKFAYRY6U-1795928436-1.2.1.1-PoF6_e7wUSnQjM_Y8zNY5f.5uXGPH3tMMyjn6mofI0GMSfrtP10s8hTAaq9ca9uuH3onWjAkrODT_3dpjvxF8tdEKYQADbmwv92C6PVGeRmncDRSE8L_sWUIE2CZbbJhTpFOTGl3mHJrGjrFBETQn.7AZ1kMBSJTgoBZfnqfLkMmgZqcAvFKiAp9Hr8_vh5Hw3ICD8ArUUD1xBmElhqxKy9gmEXyvtNoGR5oysD8NbGtOEeX6WobA_d2R2kTF_o9DVZyHUL_JdsWALrn2cqXQls4xCIwN01tqYgH_7YLxYPhlgA9f.vlV5kEhGKNqlvtvc6v2PXkpjDtYthxHiUXUut_W9ZGMJICEhAUQDCRwf0ZNEu.g.P536kdzCwHo9cqLW7FMIbaDc7qJsso_FTBZA',};var a = document.createElement('script');a.nonce = 'PhYdih8aRMylpMXFw3mdmn';a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a61f0cb9eb45e477';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\"/sitemap.xml?__cf_chl_rt_tk=ZyDv2ic_Bi4wva6rbFd3zXoPGcleFqJ2.U7LfNJDdTU-1795928436-1.0.1.1-vX6x4OaYgvt_V6zEjYy.7Fr60mpGPzjKZ4_3mDPRumI\"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></body></html>",
+      "url": "https://athletic.net/sitemap.xml"
+    },
+    "agentsMd": {
+      "status": 403,
+      "body": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-UOTJDS9FlkJ99ekMVFp2Si&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#39; https://challenges.cloudflare.com blob:; child-src &#39;self&#39; https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri &#39;self&#39;\"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"Noto Sans\",sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width <= 720px){.main-content{margin-top:4rem}}#challenge-error-text{background-image:url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+\");background-repeat:no-repeat;background-size:contain;padding-left:34px}</style><meta http-equiv=\"refresh\" content=\"360\"></head><body><div class=\"main-wrapper\" role=\"main\"><div class=\"main-content\"><noscript><div class=\"h2\"><span id=\"challenge-error-text\">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script nonce=\"UOTJDS9FlkJ99ekMVFp2Si\">(function(){window._cf_chl_opt = {cFPWv: 'g',cH: '40WgDIQN9pzwl9lepPeuTKy42eZlmMpBic05SyNhBqY-1795928436-1.2.1.1-PRvH01..U03RgwY1CpgfpFM.K8GorgwlC.b2oWtoOgGRoU1M..9TkkN.9ibOwOsd',cITimeS: '1795928436',cN: 'UOTJDS9FlkJ99ekMVFp2Si',cRay: 'a61f0cbb28d8a9f8',cTplC:0,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:\"/agents.md?__cf_chl_tk=3tywRFbRQj7_BpKi5R3Qq3FQa2ZuVtanYWaaz30rlmg-1795928436-1.0.1.1-08AnLKSJuJx.MGen5nkWV4V5GB0UsGdDYpeF8pDmtx0\",cvId: '3',cZone: 'athletic.net',fa:\"/agents.md?__cf_chl_f_tk=3tywRFbRQj7_BpKi5R3Qq3FQa2ZuVtanYWaaz30rlmg-1795928436-1.0.1.1-08AnLKSJuJx.MGen5nkWV4V5GB0UsGdDYpeF8pDmtx0\",md: 'erBBF3wUOPNE3vUK2AH4r2FvajznrCPTWFrsmhMaHik-1795928436-1.2.1.1-dPjREKwuALlz1rJTWM0hUCzg_IPCFVDsIrz2Z7ZYng6ZR4L8P1umvUHFqWd8UG2LtinWSEIjhUzqS.csJhdZ1PIFVAFAoubgha9GEbLY4F_71qmi9cWUXFzmX278NjJx0m7wHCvz9iHD_LMeB1Wc_NK9moUt9Tm5O.tvrf9rbpjO1JzHr07.Fox0YZsIxjHXP_N3QSvXGegHkRNjCDh1D_I0rOaS4jYbAl_rLuqG.ZjIcUID_uX_woC3UnCZy9w0qZUkUxn8i8iiU6XeeRUGkYivZ8UkmIowPWNXGKP52q1hY3O07eur56HPrDn6X1k93NxNO1uddKXAOtDi_W9N1Y.I_gES3PSSYNyEs8zsHvsch7R9GoXYqAI3GZc7uR2orGEer.Qxnyaqa7OVTjTKQUFbxDZztvW2qMpcq1GTck46dXliwrXtVcqzsJOAEHXM_8krUqL7ftJsXZjfxEYM_67ODWYtc3_sSRsQ_t1BvvnnqD8TVxavrFrvGP.lSMhkKKjjwnfMaFGUrGiM_0qPOYZcYLTfvtq11gvbIxBK2_xcCJWzIu69qsJjncia.5JZU7rAK9s8Uh.cQTalHHTrrAdITkXiTPdFqHLb2xRJvXCYGuitsK18y4lOuWSAQWmV8vUb.UYgNStsn3Ltg852GQHLX3f_NzGBcYgZlHvktRW9v4tFDlG9DJx38Hwf4PeTZ0D7SCxNzaRBhJCPPucTOnl2K9aNgb_eBA8OOoxRuwG0f7vPU7yefw7WHQUnnrFgb8O9WibqxJd6Ars7XFMWdxtsamKWRCd.W_Lj9yQPZAWuzXMopZB9fkrkn9VGG6PkQ.EJCXpSwBLDIj8tB0Z7ZjyqTAe_SQl2zKY6lO04MndGrtET_.xmKlkqymkDSBsqMO4sgsfBhJPgCxUJX7xXMMEgm9ASjGU0JYed5U1RjkLJqm4TsF2iZ7_L9ccNwZPhpFjjorj6aKznpswo_zy9.aS05dMMeYIGpxtRk83Uc43JXjWT0CY3k8FW5TO0CgruVsUgsI23Ch12FaMzeBkfZjb4qHKjKMPW6fSpxM5Hg9bAhhxSeW0P25V4iMuNzbtRTgDYB7ycWeks2x0aBXtiwNejjfIYQcS0nFC7M06RYrpjiHJXWQJkQ8VBfymTGFaB',mdrd: 'NX7W3JFgX4wRwewzndXg3LBY5_YyZ3S8jGBXFWedCWw-1795928436-1.2.1.1-cweInvz3e19.glb0aafFUPpurQjDNZ4MXCWE2gt.Vhp4U13SzNbWwbD8s7OBygBhOA_YYDpGgjJzobddbcq.1rjOVzPqlUiNz04h1aOV76Mg7ZMZXyrzNU9tGb8U0cfinn34o1KwGgMZBKLoEPzlL87ck9RqcBSi.lFfZOQvOP2myxn_Dl58yB0bJPdVbrb6bpz0ZrvL9c3D8beasTxcsmJNIIvmvhIHxm7ySU5y7mlWfs5KTsqDH2mOLneSg39VHAgnzfP1IAD1uhyvJjqqCucowEDmOKs41Ad0JDHa7bKiXYacqIMV8Uh5oW6FBSGPfWbYOuM9SCUUgSA7y5jpYORg.Qw4ey.jFWWueVE7IQ_7LVdpagX346Cy21_x019lDpVIrRBlvCIv6PkF7IbCMQ',};var a = document.createElement('script');a.nonce = 'UOTJDS9FlkJ99ekMVFp2Si';a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a61f0cbb28d8a9f8';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\"/agents.md?__cf_chl_rt_tk=3tywRFbRQj7_BpKi5R3Qq3FQa2ZuVtanYWaaz30rlmg-1795928436-1.0.1.1-08AnLKSJuJx.MGen5nkWV4V5GB0UsGdDYpeF8pDmtx0\"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></body></html>",
+      "url": "https://athletic.net/agents.md"
+    },
+    "openapi": {
+      "probed": true,
+      "found": false,
+      "urls": []
+    },
+    "apiDocs": {
+      "found": false,
+      "urls": []
+    },
+    "mcp": {
+      "probed": true,
+      "found": false,
+      "urls": []
+    },
+    "aiTxt": {
+      "status": 404,
+      "body": "",
+      "url": "https://www.athletic.net/ai.txt"
+    }
+  },
+  "afr": {
+    "domain": "athletic.net",
+    "engineVersion": "afr-1.6.0",
+    "scannerVersion": "scanner-0.3.0",
+    "scannedAt": "2026-11-29T05:00:37.892Z",
+    "score": 12,
+    "grade": "F",
+    "state": "scored",
+    "strategyTag": "Middle-Path",
+    "layers": [
+      {
+        "layer": "L1",
+        "name": "Reachability",
+        "awarded": 11.79,
+        "max": 35,
+        "checks": [
+          {
+            "id": "l1.robots.ai-policy",
+            "layer": "L1",
+            "name": "robots.txt AI crawler policy (14 UA families)",
+            "awarded": 11.79,
+            "max": 25,
+            "status": "partial",
+            "evidence": {
+              "source": "robots.txt",
+              "detail": "search-type 5.63/9 · hybrid 4.50/6 · training 1.67/10; strategy tag Middle-Path. Blocked examples: PerplexityBot, Perplexity-User, GPTBot. Unconfigured examples: Googlebot."
+            }
+          },
+          {
+            "id": "l1.no-tech-wall",
+            "layer": "L1",
+            "name": "No technical wall for transparent AI UA",
+            "awarded": 0,
+            "max": 5,
+            "status": "fail",
+            "evidence": {
+              "source": "GET / (transparent AI UA)",
+              "detail": "GET / → 403 (blocked/challenge page = technical wall)"
+            }
+          },
+          {
+            "id": "l1.basic-availability",
+            "layer": "L1",
+            "name": "Basic availability",
+            "awarded": 0,
+            "max": 5,
+            "status": "fail",
+            "evidence": {
+              "source": "GET /",
+              "detail": "GET / → 403, homepage unavailable"
+            }
+          }
+        ]
+      },
+      {
+        "layer": "L2",
+        "name": "Legibility",
+        "awarded": 0,
+        "max": 40,
+        "checks": [
+          {
+            "id": "l2.llms-family",
+            "layer": "L2",
+            "name": "llms.txt family",
+            "awarded": 0,
+            "max": 14,
+            "status": "unknown",
+            "evidence": {
+              "source": "GET /llms.txt, /llms-full.txt, homepage HTML",
+              "detail": "GET /llms.txt → HTTP 404; GET /llms-full.txt → HTTP 404; homepage unavailable; cannot check llms.txt link"
+            }
+          },
+          {
+            "id": "l2.structured-data",
+            "layer": "L2",
+            "name": "Structured data (JSON-LD)",
+            "awarded": 0,
+            "max": 8,
+            "status": "unknown",
+            "evidence": {
+              "source": "homepage HTML",
+              "detail": "homepage unavailable; cannot check JSON-LD"
+            }
+          },
+          {
+            "id": "l2.semantic-html",
+            "layer": "L2",
+            "name": "Semantic HTML",
+            "awarded": 0,
+            "max": 8,
+            "status": "unknown",
+            "evidence": {
+              "source": "homepage HTML",
+              "detail": "homepage unavailable; cannot check semantic HTML"
+            }
+          },
+          {
+            "id": "l2.sitemap",
+            "layer": "L2",
+            "name": "Sitemap",
+            "awarded": 0,
+            "max": 4,
+            "status": "unknown",
+            "evidence": {
+              "source": "GET /sitemap.xml + robots.txt",
+              "detail": "GET /sitemap.xml → HTTP 403; robots.txt does not reference a Sitemap"
+            }
+          },
+          {
+            "id": "l2.content-signals",
+            "layer": "L2",
+            "name": "Content signals",
+            "awarded": 0,
+            "max": 6,
+            "status": "unknown",
+            "evidence": {
+              "source": "homepage HTML",
+              "detail": "homepage unavailable; cannot check content signals"
+            }
+          }
+        ]
+      },
+      {
+        "layer": "L3",
+        "name": "Actionability",
+        "awarded": 0,
+        "max": 25,
+        "checks": [
+          {
+            "id": "l3.public-api",
+            "layer": "L3",
+            "name": "Public API",
+            "awarded": 0,
+            "max": 8,
+            "status": "fail",
+            "evidence": {
+              "source": "llms.txt + homepage HTML + OpenAPI probe",
+              "detail": "no public-API evidence; no API documentation entry point; OpenAPI not found"
+            }
+          },
+          {
+            "id": "l3.agent-instructions",
+            "layer": "L3",
+            "name": "Agent instructions",
+            "awarded": 0,
+            "max": 4,
+            "status": "fail",
+            "evidence": {
+              "source": "GET /agents.md + /llms.txt",
+              "detail": "agents.md HTTP 403; llms.txt HTTP 404"
+            }
+          },
+          {
+            "id": "l3.mcp",
+            "layer": "L3",
+            "name": "MCP interface",
+            "awarded": 0,
+            "max": 6,
+            "status": "fail",
+            "evidence": {
+              "source": "MCP probe",
+              "detail": "MCP probed; no endpoint found"
+            }
+          },
+          {
+            "id": "l3.site-ai-features",
+            "layer": "L3",
+            "name": "In-site AI features",
+            "awarded": 0,
+            "max": 7,
+            "status": "unknown",
+            "evidence": {
+              "source": "homepage HTML heuristics",
+              "detail": "AI features not probed"
+            }
+          }
+        ]
+      }
+    ],
+    "breakdown": {
+      "l1.robots.ai-policy": 11.79,
+      "l1.no-tech-wall": 0,
+      "l1.basic-availability": 0,
+      "l2.llms-family": 0,
+      "l2.structured-data": 0,
+      "l2.semantic-html": 0,
+      "l2.sitemap": 0,
+      "l2.content-signals": 0,
+      "l3.public-api": 0,
+      "l3.agent-instructions": 0,
+      "l3.mcp": 0,
+      "l3.site-ai-features": 0
+    }
+  }
+}
