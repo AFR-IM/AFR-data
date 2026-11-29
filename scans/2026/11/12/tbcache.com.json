@@ -38,7 +38,7 @@
  },
  "afr": {
   "domain": "tbcache.com",
-  "engineVersion": "afr-1.2.0",
+  "engineVersion": "afr-1.6.0",
   "scannerVersion": "scanner-0.1.0",
   "scannedAt": "2026-11-12T02:53:48.429Z",
   "score": 0,
@@ -141,7 +141,7 @@
       "status": "unknown",
       "evidence": {
        "source": "GET /sitemap.xml + robots.txt",
-       "detail": "GET /sitemap.xml network error: TypeError: fetch failed (UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 140.205.132.250:443, 140.205.77.240:443, timeout: 10000ms)); robots.txt unavailable; cannot check Sitemap reference"
+       "detail": "GET /sitemap.xml network error: TypeError: fetch failed (UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 140.205.132.250:443, 140.205.77.240:443, timeout: 10000ms)); robots.txt unavailable or non-2xx; cannot check Sitemap reference"
       }
      },
      {

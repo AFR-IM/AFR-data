@@ -38,7 +38,7 @@
  },
  "afr": {
   "domain": "telephony.goog",
-  "engineVersion": "afr-1.2.0",
+  "engineVersion": "afr-1.6.0",
   "scannerVersion": "scanner-0.1.0",
   "scannedAt": "2026-11-12T03:21:00.163Z",
   "score": 0,
@@ -141,7 +141,7 @@
       "status": "unknown",
       "evidence": {
        "source": "GET /sitemap.xml + robots.txt",
-       "detail": "GET /sitemap.xml network error: TypeError: fetch failed (UND_ERR_SOCKET: other side closed); robots.txt unavailable; cannot check Sitemap reference"
+       "detail": "GET /sitemap.xml network error: TypeError: fetch failed (UND_ERR_SOCKET: other side closed); robots.txt unavailable or non-2xx; cannot check Sitemap reference"
       }
      },
      {
