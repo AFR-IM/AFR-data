@@ -1,0 +1,252 @@
+{
+  "signals": {
+    "domain": "princeton.edu",
+    "fetchedAt": "2026-11-30T05:36:08.452Z",
+    "scannerVersion": "scanner-0.3.0",
+    "robots": {
+      "status": 200,
+      "body": "#\n# robots.txt\n#\n# This file is to prevent the crawling and indexing of certain parts\n# of your site by web crawlers and spiders run by sites like Yahoo!\n# and Google. By telling these \"robots\" where not to go on your site,\n# you save bandwidth and server resources.\n#\n# This file will be ignored unless it is at the root of your host:\n# Used:    http://example.com/robots.txt\n# Ignored: http://example.com/site/robots.txt\n#\n# For more information about the robots.txt standard, see:\n# http://www.robotstxt.org/robotstxt.html\n\nUser-agent: *\n# CSS, JS, Images\nAllow: /core/*.css$\nAllow: /core/*.css?\nAllow: /core/*.js$\nAllow: /core/*.js?\nAllow: /core/*.gif\nAllow: /core/*.jpg\nAllow: /core/*.jpeg\nAllow: /core/*.png\nAllow: /core/*.svg\nAllow: /profiles/*.css$\nAllow: /profiles/*.css?\nAllow: /profiles/*.js$\nAllow: /profiles/*.js?\nAllow: /profiles/*.gif\nAllow: /profiles/*.jpg\nAllow: /profiles/*.jpeg\nAllow: /profiles/*.png\nAllow: /profiles/*.svg\n# Directories\nDisallow: /core/\nDisallow: /profiles/\n# Files\nDisallow: /README.md\nDisallow: /composer/Metapackage/README.txt\nDisallow: /composer/Plugin/ProjectMessage/README.md\nDisallow: /composer/Plugin/Scaffold/README.md\nDisallow: /composer/Plugin/VendorHardening/README.txt\nDisallow: /composer/Template/README.txt\nDisallow: /modules/README.txt\nDisallow: /sites/README.txt\nDisallow: /themes/README.txt\nDisallow: /web.config\n# Paths (clean URLs)\nDisallow: /admin/\nDisallow: /comment/reply/\nDisallow: /filter/tips\nDisallow: /node/add/\nDisallow: /search/\nDisallow: /user/register\nDisallow: /user/password\nDisallow: /user/login\nDisallow: /user/logout\nDisallow: /media/oembed\nDisallow: /*/media/oembed\n# Paths (no clean URLs)\nDisallow: /index.php/admin/\nDisallow: /index.php/comment/reply/\nDisallow: /index.php/filter/tips\nDisallow: /index.php/node/add/\nDisallow: /index.php/search/\nDisallow: /index.php/user/password\nDisallow: /index.php/user/register\nDisallow: /index.php/user/login\nDisallow: /index.php/user/logout\nDisallow: /index.php/media/oembed\nDisallow: /index.php/*/media/oembed\n\n# Pager links. All the stuff we want paginated is already exposed\n# in the XML sitemap. No need to crawlers to waste time going thru\n# the news and events pagers.\nDisallow: /*?page=\nDisallow: /*&page=\n\n# Search with keys\nDisallow: /search?search=\n",
+      "url": "https://www.princeton.edu/robots.txt"
+    },
+    "llms": {
+      "status": 404,
+      "body": "<!DOCTYPE html><html><head><title>404 Not Found</title></head><body><h1>Not Found</h1><p>The requested URL \"https://www.princeton.edu/llms.txt\" was not found on this server.</p></body></html>",
+      "url": "https://www.princeton.edu/llms.txt"
+    },
+    "llmsFull": {
+      "status": 404,
+      "body": "<!DOCTYPE html><html><head><title>404 Not Found</title></head><body><h1>Not Found</h1><p>The requested URL \"https://www.princeton.edu/llms-full.txt\" was not found on this server.</p></body></html>",
+      "url": "https://www.princeton.edu/llms-full.txt"
+    },
+    "homepage": {
+      "status": 403,
+      "body": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-lkQt8RADmJSfhk8iChvSnZ&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#39; https://challenges.cloudflare.com blob:; child-src &#39;self&#39; https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri &#39;self&#39;\"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"Noto Sans\",sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width <= 720px){.main-content{margin-top:4rem}}#challenge-error-text{background-image:url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+\");background-repeat:no-repeat;background-size:contain;padding-left:34px}</style><meta http-equiv=\"refresh\" content=\"360\"></head><body><div class=\"main-wrapper\" role=\"main\"><div class=\"main-content\"><noscript><div class=\"h2\"><span id=\"challenge-error-text\">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script nonce=\"lkQt8RADmJSfhk8iChvSnZ\">(function(){window._cf_chl_opt = {cFPWv: 'g',cH: 'jiSfrUDmNWIjWVztPb5Y2ES9.H9sckES.1IdvQCnoBw-1796016965-1.2.1.1-ibASs7AYYwoaHliIRbjSXeQ_gkVLrnYjDQYWOclxj6n_XkaNeB.FgU7iYopu56qW',cITimeS: '1796016965',cN: 'lkQt8RADmJSfhk8iChvSnZ',cRay: 'a6277e13aa875d06',cTplC:0,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:\"/?__cf_chl_tk=sGQREv2OXZ6ZND27sE__7NTl3WPpJgSZrINnVm3dt0M-1796016965-1.0.1.1-kHSMXAh9cTLeVhDt0lyrWQ.l9reGrBwlnRRKzqt80kk\",cvId: '3',cZone: 'www.princeton.edu',fa:\"/?__cf_chl_f_tk=sGQREv2OXZ6ZND27sE__7NTl3WPpJgSZrINnVm3dt0M-1796016965-1.0.1.1-kHSMXAh9cTLeVhDt0lyrWQ.l9reGrBwlnRRKzqt80kk\",md: 'YzpHOVN8tM_ReyhSHnAaQs8ld_WWAIb_inocDDqdSi8-1796016965-1.2.1.1-RFPiXwcdl3OXQ8sgQG42tUNXPDPuwS0fOXTR2SETX6fonNvUS1dGTSEwPYEcl3W5uIyw.QVujlxtmbfqxoyyV.A_1wePj1rkVB54ifAlX4.WSrLK5mfXxCM4n8bECbM56KBMjWE.rK3S4ivLEJAX80E9YKypKLGXXqtRPkD7pADG0T76o1D8EKSpLGe1l9b6VE0sJpyyKepWLZkCxDz3hFWf0vres9EHO3yCPF2xM2O_4h.vCo7MFp_5JeCMZM6Pa_oZp91a4UvqpWqQHTPQfMxKG2VIoWHYDWilaTNicCN.B.Z5Wto1sR_4yeCdazVNNydX5yptpxiBKjXlhX_5DKYOqMCRtVby4292Yk5DT9fB0pcsPD2TgZFGGGUEoBFy6PRggBY.NEaEtcSKkmwDvsfNQI7wa_TmML3VJg794580494vTy1CIGIrqwvsLNJYsuVVV3hHntKdbCSfghhUiTpoXSq9FLRwetn1L25n3nxBi5Qf7ekwyq7GW_H9jjp_JHgxqu6Dxwe2vP4pr3km8ZuOuQkhOIBZsZhCHpex34ivMexUPH8ppWbeEcenT5XUxEsB.FDzoLDNbB5ihvjh8NppL5XuPJ6YSxS7eA0oBp_6sufWJc_JiARAZzpiKRN86qZzws7wOA_lgfMnMDERcI_t_jWTU9jqAelDLS11ZGd6y3LD4bCut_CJmf4rq9SfRsncio9rRWpSY5Hx42DdBPqOBrEfQSGT2YqqmZeAq.ktHScm6JymCIIQbDV4UtBY6yxUsw_dxVGUEx_SdWpMVlUTOlaFyaF1cP_YSmFEPlXogo1ycWGdwSFDaGegjnAldzyQFppYesqn8MGaIFw4lY5U31dsI9tyNZ7gREJhGvPaeG4jxHjqOyQaT58pLjLTbGfo7tyyQ7QwpGEXf_2.pR__Clfa7KqFkc5wNzFuOJoTlguwW_W7_b7zgLMOkhRasKmDYmTO7deD.ke906sAfxrXYga60HgrtXNT8iYjj1Zejc9poghVM4BXqIdPy5RnPQDXjeS8gZtJWoqqfwPWaiZDmkcfodtOsgcCDFsxCWLruMSUNeOKxU3dMLW9TyIXAUP4HK42uOX3aiu6VDq2xacGDXwMoImrKIcR5IFtdYVHT4zIXk9HMaV79Y97uMun',mdrd: '53E_NAyCLfuJUCTmCO0xKoDmMHIJHHZUvextqu.Kvvg-1796016965-1.2.1.1-voRVepRxmonfVNpcmc1n3BfYgYT8BpHsbDQXLEfZdsV5F.t0yYtm4PcVcebBwoljAqpkef8IFD9SsXShfZIKEq63PfGDmtAyci01cZFfiCm.bLzVz49F3qdcpCXqBHNM1jIAdoprMcBBql8ChgcdI30ZVAYPCIj2YYXNN3Kl0kIW5jCst52nZ_yeVNrXP3DQbKE9Y6kXMHb8XP5PxNk_LwO19w.c.uCFojhh3k3xF.8CZfILZFLNpeziKqtGVi62vznOGrWcOTF_dyFiqDe5sTMCn3aZ9wFV6NgP.EDcvbWhy605BJIn.7LsiSmtdd4FSIDdG6O8EmsGgaxODDdfoSPiWE1YhYOsmwlc2x11GPoS7o5Cz3o12NR7eX05UVoaNSh4qvNVbjJP6w42TLe1Qb43bbTM6vVKkltBq99m0P4',};var a = document.createElement('script');a.nonce = 'lkQt8RADmJSfhk8iChvSnZ';a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a6277e13aa875d06';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\"/?__cf_chl_rt_tk=sGQREv2OXZ6ZND27sE__7NTl3WPpJgSZrINnVm3dt0M-1796016965-1.0.1.1-kHSMXAh9cTLeVhDt0lyrWQ.l9reGrBwlnRRKzqt80kk\"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></body></html>",
+      "url": "https://www.princeton.edu/",
+      "title": "Just a moment...",
+      "lang": "en-US"
+    },
+    "sitemap": {
+      "status": 403,
+      "body": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-CCI9Qy6KSSCcIjEYveTJBd&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#39; https://challenges.cloudflare.com blob:; child-src &#39;self&#39; https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri &#39;self&#39;\"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"Noto Sans\",sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width <= 720px){.main-content{margin-top:4rem}}#challenge-error-text{background-image:url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+\");background-repeat:no-repeat;background-size:contain;padding-left:34px}</style><meta http-equiv=\"refresh\" content=\"360\"></head><body><div class=\"main-wrapper\" role=\"main\"><div class=\"main-content\"><noscript><div class=\"h2\"><span id=\"challenge-error-text\">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script nonce=\"CCI9Qy6KSSCcIjEYveTJBd\">(function(){window._cf_chl_opt = {cFPWv: 'g',cH: 'TPkstEGrqVFB.gGi.POP21NOTP3WstHwfyAHtjQXObw-1796016966-1.2.1.1-Sw.pchmFtCLtpCBww0lgjY8z8x0wLRJwEDWGQWtAMNsO9p9cmg80bRNUSu_E0Q5O',cITimeS: '1796016966',cN: 'CCI9Qy6KSSCcIjEYveTJBd',cRay: 'a6277e164d87240a',cTplC:0,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:\"/sitemap.xml?__cf_chl_tk=95mBQScT9QfJQlsHjOvE7_uJJbhhMY2cJ_htI_KtuR8-1796016966-1.0.1.1-UENcVaNXY_eLpj4eq1vkn7wIQTdI3M4uzAv5rmCO0ws\",cvId: '3',cZone: 'www.princeton.edu',fa:\"/sitemap.xml?__cf_chl_f_tk=95mBQScT9QfJQlsHjOvE7_uJJbhhMY2cJ_htI_KtuR8-1796016966-1.0.1.1-UENcVaNXY_eLpj4eq1vkn7wIQTdI3M4uzAv5rmCO0ws\",md: '_TU0jlDeoZkTgV3YjeHAgxlMbCeCjotvnz16HYsjqAQ-1796016966-1.2.1.1-jC.PeJqWN3CPeB98ULAJgofqR6LEh_W3._kXFtpbct.DJYgGMmcgzMCXHrsHp_biEGyTJf6MdavS4uLESjCHSi5cetwWFYum_2OwehvW37gbSgrsMRQZHpRdrkbiDZeTRnugWhAQr504eeD7jM686xGSEvzeKLzSJogeJnAHAI0mbnEZBKCpVuUknFktfVFUaj1CeLRbeavQPfTkHJZOjr6MNhCbj6My._jH0GR9Pn0sjisjcwo6aNt51L_K9JtyWLs0lvFbk.WwebBXBb48Wfez20U_5gm93UE3kderPfyw3zhFe7JE5UjDe7gX.yr3c_hOOmtc3g3.58iDNKnvCLtU7BbSHs.PQKxpVYu2pgBsi6CyaqinBLO2fQame8GLVe5eY2eRllL2iHfnADfZY0YwMW6uoSfZqZWPfmTNwYhrEWzKOGEmglW4sSkuuyzf3F5Z8zOie5n4zpYCFaUgP1XtDov166Ozo_a4CiavQvmvUvyrKS_maWaTTk2ghiJQ.a5JMtOXway0xQyxF15nNhZ68kXGQejoMXoIQl7ObPSlESgOlUW.C2p1P2zE3QQ89.H0HucsoqtJoOoVYAtpe_hGG.IX4f_NCOPWFMGqwV9nDeReBwKW9_5YwfUh.M2j03AWxEaJH7n_SavcnYV6TBzz8YV83aU9MTCX..9knFp28iTN2jcdao9hrTrlZQQ6bItPJrDXQc8b42wIkj4TVU_vR.4rr3GdLN82tkhNedLhcrxn5aUDuRZNA2jCBZMNzV0KEC0tgHGNvSqcQyhUgYYIDYY5.c2dJ5HLUL91CaqCKR3TmILQ0_A3zN2z8CakXBVNMHiue3IXZ0Ot1gTChe00x6dHcNUZkomjW4epHVnqgF9DQi.N1RYsuOmnxcKzCkaCOpoBq8y8_DJWrhNjqF4iZ6v3nJMlu8hHux4II58tiOexnyhfUJoXkCrIODoJH4eR8QL9vM2baieiQb2m61rL6Mkz0Et_OIc6Dy..Hsg7ZaO6hGd8c_gf31YmYXVZdwH_ndiDKTumPJzUAjbyOMTgTM5PMcxtjRWEJmePRCHzNPL.IT3HQ20X0W4my0mjwQEq8QfUMUqm6x1563aVmQMicwMAJG1OW_H53Cl3e_ezYOI5Ooh2yR4NeJiiq8s8',mdrd: '1sPZFeCdP57du_qvuM.7iyGJM3cyUqVjKWzu2wwsqa4-1796016966-1.2.1.1-VZaIKdsnfh._EaW1SOdD8jmsJlrrj8vUcWiQaO26ZjfKEkBoxnkfE7g6HQ3UhCj2eTVm.1mCjilN_bKf7o_QC7KnCYnBG5xcCCrFW9ZNnHWmOJhSkqpUY_6OPtcSdOoC1QPKDLJnpPH.EpG945oKPvqXAKx_q0e3kPYqaeuDbon.4w_hamlz1b2rakMXSFDVhAGDPu0FwEGMHXrKfTCcKo5ijKYxIWBTjrqzqSpdEthUhrx9pOfuRNLpHcll4vYq1qXqUaNxV9DTuPRMWv.4xJuLiTSVIMwXjx2HrF6T.RY2zUPR.TZyB1SJE4vC_mAEwvAk.4ChaI65slD02dbxww7GEV5anguXAoqZ4pxKzk6W.u4g9ZQKxePZSqKTTrGBqK08zNxVkGbqXELtynnFbIDjzcX5bi_WmxbUon3nUX0',};var a = document.createElement('script');a.nonce = 'CCI9Qy6KSSCcIjEYveTJBd';a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a6277e164d87240a';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\"/sitemap.xml?__cf_chl_rt_tk=95mBQScT9QfJQlsHjOvE7_uJJbhhMY2cJ_htI_KtuR8-1796016966-1.0.1.1-UENcVaNXY_eLpj4eq1vkn7wIQTdI3M4uzAv5rmCO0ws\"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></body></html>",
+      "url": "https://www.princeton.edu/sitemap.xml"
+    },
+    "agentsMd": {
+      "status": 403,
+      "body": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-E11isBXsSPOWEwGy0JC1i9&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#39; https://challenges.cloudflare.com blob:; child-src &#39;self&#39; https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri &#39;self&#39;\"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"Noto Sans\",sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width <= 720px){.main-content{margin-top:4rem}}#challenge-error-text{background-image:url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+\");background-repeat:no-repeat;background-size:contain;padding-left:34px}</style><meta http-equiv=\"refresh\" content=\"360\"></head><body><div class=\"main-wrapper\" role=\"main\"><div class=\"main-content\"><noscript><div class=\"h2\"><span id=\"challenge-error-text\">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script nonce=\"E11isBXsSPOWEwGy0JC1i9\">(function(){window._cf_chl_opt = {cFPWv: 'g',cH: 'KHlLCd2zpg.Fn85AVNRNUQObRcGwttj6xp6ARsp6bLE-1796016966-1.2.1.1-UXJr28By39LOzvL1PE.vYQ9CEO02ZOzaN2yi5Ibu7vB1H1i4MaSwm5ZoxShlKpSQ',cITimeS: '1796016966',cN: 'E11isBXsSPOWEwGy0JC1i9',cRay: 'a6277e196dc88ef9',cTplC:0,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:\"/agents.md?__cf_chl_tk=ntYwL6qjFS0brryoVNhN7fHqq4QxgaWATBwAk.3H4qQ-1796016966-1.0.1.1-ulzAyARHb3zbL5pHQ6xxN66z36rscooUwj59n1Kk20U\",cvId: '3',cZone: 'www.princeton.edu',fa:\"/agents.md?__cf_chl_f_tk=ntYwL6qjFS0brryoVNhN7fHqq4QxgaWATBwAk.3H4qQ-1796016966-1.0.1.1-ulzAyARHb3zbL5pHQ6xxN66z36rscooUwj59n1Kk20U\",md: 'N4Un7NNukXysbXTLFUg.3Zysf.BN9wxKL2DSI7V6ubY-1796016966-1.2.1.1-FVqLMXzNqvJL1o34irzGPctkuX7xH.402kzGMeKF5cTclhjcDluvopBEFlwaKQUIqgzpGmUvamPUZ0HsAYp2vqAWfSvSPO8lGvttQqkVBlIkHpod9EGZJYjVnV7SLfciWeAVDIOON5a15S3gS9HCq_Qy7hQjg_RvIbajt0yMJ11miqswthr_bSKuHvNtbcvn6jAFJdMRaedz7RKVfSl9tiQyENioXtUK64FEfxHc871uBczLFz6kBW5atqoMD8VpoFeAs1gCjjgIuU_qBj.BmjIXHLemvMt70osGJYV_VMCMO2rhH_WMWAxPLnXDku7hQVeuZUjyHDp4_xoTJfRq9lnEO4xlSeu_ymPokaQFvW3RvaB.mQTRKozwqU59KD9F4wXBWNWSvmuVRJp82WQpnSFDwJqCWGkClwKTRHJSc3NnSsNZuv8NvNgJR3zbanuzbqXZhY.THB7BmghL6Jwct3bfq1Em.cpVs88rk_8q6G8vdsB4GHXIucn3HgFa0s8ozl..bsYDM762koPVlUOJallytPijvzIyildanyqw4HBsQjhcJmwYERi2C17P54wbvVBYKdu2RhAlZVBLa1r79dmLfM9lZl9UOEfgOK8ZmCHukxp7ITeNy9C1raVV0gnTHSeroAbgtoe1NQtqeSu33Borg9MtdnSrnfwvQx3f6MrAGLe5rdOEijipFiyuErxHnsB6ThsmIhrkalIrvuDShhKDJc_0qeWj4JS67YQO8Z39W_3h4H8Tw92x3HABrPSBhUI2wPnQ3csq9HZGSg6R4SU6e51BW6TvYeaaIEeaDc8qMnF2LYQ9WRQsDcdwISg5Wkixf5i8.7hdMsN67TPWsEPjF9WSBU.dPWdGVGnORD3VBkay0ZzH4Aeg65iR_mpXBfQeuvmgTr28S5o7shIYggLf31nv5CZQyzAP_sFscom_0byRTAMXSEsLoHHmIYSWBcpwi3KmSFxzmcofHY4fq5q0LXU62n2VJgKphrSvodNdRZFy4_ifoEXoN9OA.n4P6hu5sQEMxiidhy79.5nX33bal4ik75wQiNC.tsxnGYFsIcJIHXW6XhOvFlu9NbcXFdRX65SVXSMCA4PeFZD3QScDuausrI_ZwTdUXaslRuZWlUGvZ0XN4.uuHn2qSYq0',mdrd: 'JvvGn5UfqtjCs50HuZVOhymg.oM1MNhzPSf4aNTX93Q-1796016966-1.2.1.1-4e42aewmWH8gwHKXpOcZhITRG3daqPQd42yhlYXnR9EQRWTiwCvMoiSHq85.X3FaLn6Za8AWFpA6aE6wrJH1ZKhOEIj1uhglPrKBfNzo08VixvZu1mi67qbXWScvSNOklBiJWUh6IIQAAHV9XdYta2pZ.jyzDaj2g3cZwzcB3z7O.6NhdEfb8WgRjTAiHNu7_sMF9XQgfwA0AWbzONiJGa.cKNaynXSuh1tWGAEIgCwofarAChbbPJNEVFmkAAO9DXu.oB3Dj2ej7RDiUJtI0NpnwFU853.SsAEhx5YTC7QtK3nH9omTzN4sAkyJzuaSJWs4njN7BJAKXK8wU99ner_o_EGwVs3fA46nA_OqGGRd5vOhnOVYSHZmdZD5e0BYhCoPlzY2He6_DUPq6v3Wq9qPR3pijh0x8ZWAlqG6QdU',};var a = document.createElement('script');a.nonce = 'E11isBXsSPOWEwGy0JC1i9';a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a6277e196dc88ef9';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\"/agents.md?__cf_chl_rt_tk=ntYwL6qjFS0brryoVNhN7fHqq4QxgaWATBwAk.3H4qQ-1796016966-1.0.1.1-ulzAyARHb3zbL5pHQ6xxN66z36rscooUwj59n1Kk20U\"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></body></html>",
+      "url": "https://www.princeton.edu/agents.md"
+    },
+    "openapi": {
+      "probed": true,
+      "found": false,
+      "urls": []
+    },
+    "apiDocs": {
+      "found": false,
+      "urls": []
+    },
+    "mcp": {
+      "probed": true,
+      "found": false,
+      "urls": []
+    },
+    "aiTxt": {
+      "status": 404,
+      "body": "<!DOCTYPE html><html><head><title>404 Not Found</title></head><body><h1>Not Found</h1><p>The requested URL \"https://www.princeton.edu/ai.txt\" was not found on this server.</p></body></html>",
+      "url": "https://www.princeton.edu/ai.txt"
+    }
+  },
+  "afr": {
+    "domain": "princeton.edu",
+    "engineVersion": "afr-1.6.0",
+    "scannerVersion": "scanner-0.3.0",
+    "scannedAt": "2026-11-30T05:36:08.452Z",
+    "score": 13,
+    "grade": "F",
+    "state": "scored",
+    "strategyTag": "Unconfigured",
+    "layers": [
+      {
+        "layer": "L1",
+        "name": "Reachability",
+        "awarded": 12.5,
+        "max": 35,
+        "checks": [
+          {
+            "id": "l1.robots.ai-policy",
+            "layer": "L1",
+            "name": "robots.txt AI crawler policy (14 UA families)",
+            "awarded": 12.5,
+            "max": 25,
+            "status": "partial",
+            "evidence": {
+              "source": "robots.txt",
+              "detail": "search-type 4.50/9 · hybrid 3.00/6 · training 5.00/10; strategy tag Unconfigured. Unconfigured examples: OAI-SearchBot, Claude-SearchBot, PerplexityBot."
+            }
+          },
+          {
+            "id": "l1.no-tech-wall",
+            "layer": "L1",
+            "name": "No technical wall for transparent AI UA",
+            "awarded": 0,
+            "max": 5,
+            "status": "fail",
+            "evidence": {
+              "source": "GET / (transparent AI UA)",
+              "detail": "GET / → 403 (blocked/challenge page = technical wall)"
+            }
+          },
+          {
+            "id": "l1.basic-availability",
+            "layer": "L1",
+            "name": "Basic availability",
+            "awarded": 0,
+            "max": 5,
+            "status": "fail",
+            "evidence": {
+              "source": "GET /",
+              "detail": "GET / → 403, homepage unavailable"
+            }
+          }
+        ]
+      },
+      {
+        "layer": "L2",
+        "name": "Legibility",
+        "awarded": 0,
+        "max": 40,
+        "checks": [
+          {
+            "id": "l2.llms-family",
+            "layer": "L2",
+            "name": "llms.txt family",
+            "awarded": 0,
+            "max": 14,
+            "status": "unknown",
+            "evidence": {
+              "source": "GET /llms.txt, /llms-full.txt, homepage HTML",
+              "detail": "GET /llms.txt → HTTP 404; GET /llms-full.txt → HTTP 404; homepage unavailable; cannot check llms.txt link"
+            }
+          },
+          {
+            "id": "l2.structured-data",
+            "layer": "L2",
+            "name": "Structured data (JSON-LD)",
+            "awarded": 0,
+            "max": 8,
+            "status": "unknown",
+            "evidence": {
+              "source": "homepage HTML",
+              "detail": "homepage unavailable; cannot check JSON-LD"
+            }
+          },
+          {
+            "id": "l2.semantic-html",
+            "layer": "L2",
+            "name": "Semantic HTML",
+            "awarded": 0,
+            "max": 8,
+            "status": "unknown",
+            "evidence": {
+              "source": "homepage HTML",
+              "detail": "homepage unavailable; cannot check semantic HTML"
+            }
+          },
+          {
+            "id": "l2.sitemap",
+            "layer": "L2",
+            "name": "Sitemap",
+            "awarded": 0,
+            "max": 4,
+            "status": "unknown",
+            "evidence": {
+              "source": "GET /sitemap.xml + robots.txt",
+              "detail": "GET /sitemap.xml → HTTP 403; robots.txt does not reference a Sitemap"
+            }
+          },
+          {
+            "id": "l2.content-signals",
+            "layer": "L2",
+            "name": "Content signals",
+            "awarded": 0,
+            "max": 6,
+            "status": "unknown",
+            "evidence": {
+              "source": "homepage HTML",
+              "detail": "homepage unavailable; cannot check content signals"
+            }
+          }
+        ]
+      },
+      {
+        "layer": "L3",
+        "name": "Actionability",
+        "awarded": 0,
+        "max": 25,
+        "checks": [
+          {
+            "id": "l3.public-api",
+            "layer": "L3",
+            "name": "Public API",
+            "awarded": 0,
+            "max": 8,
+            "status": "fail",
+            "evidence": {
+              "source": "llms.txt + homepage HTML + OpenAPI probe",
+              "detail": "no public-API evidence; no API documentation entry point; OpenAPI not found"
+            }
+          },
+          {
+            "id": "l3.agent-instructions",
+            "layer": "L3",
+            "name": "Agent instructions",
+            "awarded": 0,
+            "max": 4,
+            "status": "fail",
+            "evidence": {
+              "source": "GET /agents.md + /llms.txt",
+              "detail": "agents.md HTTP 403; llms.txt HTTP 404"
+            }
+          },
+          {
+            "id": "l3.mcp",
+            "layer": "L3",
+            "name": "MCP interface",
+            "awarded": 0,
+            "max": 6,
+            "status": "fail",
+            "evidence": {
+              "source": "MCP probe",
+              "detail": "MCP probed; no endpoint found"
+            }
+          },
+          {
+            "id": "l3.site-ai-features",
+            "layer": "L3",
+            "name": "In-site AI features",
+            "awarded": 0,
+            "max": 7,
+            "status": "unknown",
+            "evidence": {
+              "source": "homepage HTML heuristics",
+              "detail": "AI features not probed"
+            }
+          }
+        ]
+      }
+    ],
+    "breakdown": {
+      "l1.robots.ai-policy": 12.5,
+      "l1.no-tech-wall": 0,
+      "l1.basic-availability": 0,
+      "l2.llms-family": 0,
+      "l2.structured-data": 0,
+      "l2.semantic-html": 0,
+      "l2.sitemap": 0,
+      "l2.content-signals": 0,
+      "l3.public-api": 0,
+      "l3.agent-instructions": 0,
+      "l3.mcp": 0,
+      "l3.site-ai-features": 0
+    }
+  }
+}
