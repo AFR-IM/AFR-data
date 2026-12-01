@@ -1,0 +1,255 @@
+{
+ "signals": {
+  "domain": "samsung.com.cn",
+  "fetchedAt": "2026-11-22T20:24:42.924Z",
+  "scannerVersion": "scanner-0.2.0",
+  "robots": {
+   "status": 200,
+   "url": "https://www.samsung.com.cn/robots.txt"
+  },
+  "llms": {
+   "status": 404,
+   "url": "https://www.samsung.com.cn/llms.txt"
+  },
+  "llmsFull": {
+   "status": 404,
+   "url": "https://www.samsung.com.cn/llms-full.txt"
+  },
+  "homepage": {
+   "status": 200,
+   "url": "https://www.samsung.com.cn/",
+   "title": "三星电子 中国 | 三星手机 | 电视 | 显示器 固态硬盘 | 冰箱 洗衣机等产品官网",
+   "lang": "zh-CN",
+   "meta": {
+    "ogSiteName": "Samsung cn",
+    "description": "探索三星让您感受品位生活，在这里您可以找到Galaxy Z Fold8，Galaxy Z Fold8 Ultra，Galaxy Z Flip8，Galaxy S26 Ultra , Galaxy S26 | S26+，Galaxy S25 Edge，Galaxy Tab S10系列，Galaxy Watch ultra2，Galaxy Watch9，三星 W25 | W25 Flip，Galaxy Buds4 Pro，Galaxy Buds4，Galaxy Ring等新品，也可以浏览手机、电视、显示器、冰箱、洗衣机等三星官方产品内容，并获得相关产品服务与支持。",
+    "keywords": "三星官网,samsung,三星电子,手机,电视,洗衣机,冰箱，立即购买"
+   }
+  },
+  "sitemap": {
+   "status": 200,
+   "url": "https://www.samsung.com.cn/sitemap.xml"
+  },
+  "agentsMd": {
+   "status": 404,
+   "url": "https://www.samsung.com.cn/AGENTS.md"
+  },
+  "openapi": {
+   "probed": true,
+   "found": false,
+   "urls": []
+  },
+  "apiDocs": {
+   "found": false,
+   "urls": []
+  },
+  "mcp": {
+   "probed": true,
+   "found": false,
+   "urls": []
+  },
+  "aiTxt": {
+   "status": 404,
+   "url": "https://www.samsung.com.cn/ai.txt"
+  },
+  "aiFeatures": {
+   "chatWidget": true,
+   "aiSearch": false,
+   "developerConsole": false
+  }
+ },
+ "afr": {
+  "domain": "samsung.com.cn",
+  "engineVersion": "afr-1.6.0",
+  "scannerVersion": "scanner-0.2.0",
+  "scannedAt": "2026-11-22T20:24:42.924Z",
+  "score": 56,
+  "grade": "C",
+  "state": "scored",
+  "strategyTag": "Middle-Path",
+  "layers": [
+   {
+    "layer": "L1",
+    "name": "Reachability",
+    "awarded": 28.21,
+    "max": 35,
+    "checks": [
+     {
+      "id": "l1.robots.ai-policy",
+      "layer": "L1",
+      "name": "robots.txt AI crawler policy (14 UA families)",
+      "awarded": 18.21,
+      "max": 25,
+      "status": "partial",
+      "evidence": {
+       "source": "robots.txt",
+       "detail": "search-type 7.88/9 · hybrid 4.50/6 · training 5.83/10; strategy tag Middle-Path. Unconfigured examples: Claude-SearchBot, Claude-User, Perplexity-User."
+      }
+     },
+     {
+      "id": "l1.no-tech-wall",
+      "layer": "L1",
+      "name": "No technical wall for transparent AI UA",
+      "awarded": 5,
+      "max": 5,
+      "status": "pass",
+      "evidence": {
+       "source": "GET / (transparent AI UA)",
+       "detail": "GET / → 200"
+      }
+     },
+     {
+      "id": "l1.basic-availability",
+      "layer": "L1",
+      "name": "Basic availability",
+      "awarded": 5,
+      "max": 5,
+      "status": "pass",
+      "evidence": {
+       "source": "GET /",
+       "detail": "GET / → 200, full HTML document returned"
+      }
+     }
+    ]
+   },
+   {
+    "layer": "L2",
+    "name": "Legibility",
+    "awarded": 24.25,
+    "max": 40,
+    "checks": [
+     {
+      "id": "l2.llms-family",
+      "layer": "L2",
+      "name": "llms.txt family",
+      "awarded": 0,
+      "max": 14,
+      "status": "fail",
+      "evidence": {
+       "source": "GET /llms.txt, /llms-full.txt, homepage HTML",
+       "detail": "GET /llms.txt → HTTP 404; GET /llms-full.txt → HTTP 404; homepage has no llms.txt link"
+      }
+     },
+     {
+      "id": "l2.structured-data",
+      "layer": "L2",
+      "name": "Structured data (JSON-LD)",
+      "awarded": 8,
+      "max": 8,
+      "status": "pass",
+      "evidence": {
+       "source": "homepage HTML",
+       "detail": "JSON-LD blocks ×3; contains key schema.org type; JSON-LD parsable"
+      }
+     },
+     {
+      "id": "l2.semantic-html",
+      "layer": "L2",
+      "name": "Semantic HTML",
+      "awarded": 7.25,
+      "max": 8,
+      "status": "partial",
+      "evidence": {
+       "source": "homepage HTML",
+       "detail": "semantic landmarks 3/4; single h1; html[lang] present; body text 1086 words"
+      }
+     },
+     {
+      "id": "l2.sitemap",
+      "layer": "L2",
+      "name": "Sitemap",
+      "awarded": 4,
+      "max": 4,
+      "status": "pass",
+      "evidence": {
+       "source": "GET /sitemap.xml + robots.txt",
+       "detail": "GET /sitemap.xml → HTTP 200; robots.txt references a Sitemap; sitemap contains this site's URL"
+      }
+     },
+     {
+      "id": "l2.content-signals",
+      "layer": "L2",
+      "name": "Content signals",
+      "awarded": 5,
+      "max": 6,
+      "status": "partial",
+      "evidence": {
+       "source": "homepage HTML",
+       "detail": "title \"三星电子 中国 |  三星手机 | 电视 | 显示器 固态硬盘 | 冰箱 洗衣机\"; meta description 283 chars; no date signal; body text 1086 words"
+      }
+     }
+    ]
+   },
+   {
+    "layer": "L3",
+    "name": "Actionability",
+    "awarded": 4,
+    "max": 25,
+    "checks": [
+     {
+      "id": "l3.public-api",
+      "layer": "L3",
+      "name": "Public API",
+      "awarded": 0,
+      "max": 8,
+      "status": "fail",
+      "evidence": {
+       "source": "llms.txt + homepage HTML + OpenAPI probe",
+       "detail": "no public-API evidence; no API documentation entry point; OpenAPI not found"
+      }
+     },
+     {
+      "id": "l3.agent-instructions",
+      "layer": "L3",
+      "name": "Agent instructions",
+      "awarded": 0,
+      "max": 4,
+      "status": "fail",
+      "evidence": {
+       "source": "GET /agents.md + /llms.txt",
+       "detail": "agents.md HTTP 404; llms.txt HTTP 404"
+      }
+     },
+     {
+      "id": "l3.mcp",
+      "layer": "L3",
+      "name": "MCP interface",
+      "awarded": 0,
+      "max": 6,
+      "status": "fail",
+      "evidence": {
+       "source": "MCP probe",
+       "detail": "MCP probed; no endpoint found"
+      }
+     },
+     {
+      "id": "l3.site-ai-features",
+      "layer": "L3",
+      "name": "In-site AI features",
+      "awarded": 4,
+      "max": 7,
+      "status": "partial",
+      "evidence": {
+       "source": "homepage HTML heuristics",
+       "detail": "in-site chat/assistant ✓; no AI search; no developer console"
+      }
+     }
+    ]
+   }
+  ],
+  "breakdown": {
+   "l1.robots.ai-policy": 18.21,
+   "l1.no-tech-wall": 5,
+   "l1.basic-availability": 5,
+   "l2.llms-family": 0,
+   "l2.structured-data": 8,
+   "l2.semantic-html": 7.25,
+   "l2.sitemap": 4,
+   "l2.content-signals": 5,
+   "l3.public-api": 0,
+   "l3.agent-instructions": 0,
+   "l3.mcp": 0,
+   "l3.site-ai-features": 4
+  }
+ }
+}

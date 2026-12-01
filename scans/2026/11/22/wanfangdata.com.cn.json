@@ -1,0 +1,255 @@
+{
+ "signals": {
+  "domain": "wanfangdata.com.cn",
+  "fetchedAt": "2026-11-22T20:15:54.313Z",
+  "scannerVersion": "scanner-0.2.0",
+  "robots": {
+   "status": 404,
+   "url": "https://wanfangdata.com.cn/robots.txt"
+  },
+  "llms": {
+   "status": 404,
+   "url": "https://wanfangdata.com.cn/llms.txt"
+  },
+  "llmsFull": {
+   "status": 404,
+   "url": "https://wanfangdata.com.cn/llms-full.txt"
+  },
+  "homepage": {
+   "status": 200,
+   "url": "https://wanfangdata.com.cn/",
+   "title": "万方数据知识服务平台-科研学习全流程支持服务平台",
+   "meta": {
+    "description": "万方数据知识服务平台与全球国内外30余家大型数据库集成商、出版商、公益机构达成战略合作，整合数亿条全球优质学术资源，集成期刊、学位、会议、专利、科技报告、成果、标准、法规、地方志、视频等十余种学术资源类型。平台基于先进的人工智能技术，打造涵盖资源发现、学术不端检测、学术分析、学科选题以及知识管理等领域的智能化平台与工具，为用户提供海量资源的统一检索发现和获取、学术科研的全流程服务，帮助用户精准的发现知识、便捷的获取知识、更愉悦的创造知识。",
+    "keywords": "万方数据 学术资源 论文检测 期刊 学位 会议 专利 科技报告 成果 标准 法规 地方志 视频 科慧（Sci Fund） 选题 灵析 刊寻 标准管理 万方检测 万方医学网 内部知识构建 学者知识脉络 关键词知识脉络 科研诚信学习 科技成果共享管理 慧炬专利情报分析平台 机构知识脉络 学科评估 学科知识服务 行业知识 中小学数字图书馆 党史学习 科技政策 数源AI学术研究 慧写智能创作 水滴科研助理 论文直通车 创新学者库"
+   }
+  },
+  "sitemap": {
+   "status": 200,
+   "url": "https://wanfangdata.com.cn/sitemap.xml"
+  },
+  "agentsMd": {
+   "status": 200,
+   "url": "https://wanfangdata.com.cn/agents.md"
+  },
+  "openapi": {
+   "probed": true,
+   "found": false,
+   "urls": []
+  },
+  "apiDocs": {
+   "found": false,
+   "urls": []
+  },
+  "mcp": {
+   "probed": true,
+   "found": true,
+   "urls": [
+    "https://wanfangdata.com.cn/.well-known/mcp"
+   ]
+  },
+  "aiTxt": {
+   "status": 404,
+   "url": "https://wanfangdata.com.cn/ai.txt"
+  },
+  "aiFeatures": {
+   "chatWidget": true,
+   "aiSearch": true,
+   "developerConsole": false
+  }
+ },
+ "afr": {
+  "domain": "wanfangdata.com.cn",
+  "engineVersion": "afr-1.6.0",
+  "scannerVersion": "scanner-0.2.0",
+  "scannedAt": "2026-11-22T20:15:54.313Z",
+  "score": 53,
+  "grade": "C",
+  "state": "scored",
+  "strategyTag": "Unconfigured",
+  "layers": [
+   {
+    "layer": "L1",
+    "name": "Reachability",
+    "awarded": 35,
+    "max": 35,
+    "checks": [
+     {
+      "id": "l1.robots.ai-policy",
+      "layer": "L1",
+      "name": "robots.txt AI crawler policy (14 UA families)",
+      "awarded": 25,
+      "max": 25,
+      "status": "pass",
+      "evidence": {
+       "source": "robots.txt",
+       "detail": "search-type 9.00/9 · hybrid 6.00/6 · training 10.00/10; strategy tag Unconfigured. Unconfigured examples: OAI-SearchBot, Claude-SearchBot, PerplexityBot."
+      }
+     },
+     {
+      "id": "l1.no-tech-wall",
+      "layer": "L1",
+      "name": "No technical wall for transparent AI UA",
+      "awarded": 5,
+      "max": 5,
+      "status": "pass",
+      "evidence": {
+       "source": "GET / (transparent AI UA)",
+       "detail": "GET / → 200"
+      }
+     },
+     {
+      "id": "l1.basic-availability",
+      "layer": "L1",
+      "name": "Basic availability",
+      "awarded": 5,
+      "max": 5,
+      "status": "pass",
+      "evidence": {
+       "source": "GET /",
+       "detail": "GET / → 200, full HTML document returned"
+      }
+     }
+    ]
+   },
+   {
+    "layer": "L2",
+    "name": "Legibility",
+    "awarded": 10.25,
+    "max": 40,
+    "checks": [
+     {
+      "id": "l2.llms-family",
+      "layer": "L2",
+      "name": "llms.txt family",
+      "awarded": 0,
+      "max": 14,
+      "status": "fail",
+      "evidence": {
+       "source": "GET /llms.txt, /llms-full.txt, homepage HTML",
+       "detail": "GET /llms.txt → HTTP 404; GET /llms-full.txt → HTTP 404; homepage has no llms.txt link"
+      }
+     },
+     {
+      "id": "l2.structured-data",
+      "layer": "L2",
+      "name": "Structured data (JSON-LD)",
+      "awarded": 0,
+      "max": 8,
+      "status": "fail",
+      "evidence": {
+       "source": "homepage HTML",
+       "detail": "no JSON-LD blocks"
+      }
+     },
+     {
+      "id": "l2.semantic-html",
+      "layer": "L2",
+      "name": "Semantic HTML",
+      "awarded": 4.25,
+      "max": 8,
+      "status": "partial",
+      "evidence": {
+       "source": "homepage HTML",
+       "detail": "semantic landmarks 3/4; no h1; html[lang] present; body text 160 words (low)"
+      }
+     },
+     {
+      "id": "l2.sitemap",
+      "layer": "L2",
+      "name": "Sitemap",
+      "awarded": 3,
+      "max": 4,
+      "status": "partial",
+      "evidence": {
+       "source": "GET /sitemap.xml + robots.txt",
+       "detail": "GET /sitemap.xml → HTTP 200; robots.txt unavailable or non-2xx; cannot check Sitemap reference; sitemap contains this site's URL"
+      }
+     },
+     {
+      "id": "l2.content-signals",
+      "layer": "L2",
+      "name": "Content signals",
+      "awarded": 3,
+      "max": 6,
+      "status": "partial",
+      "evidence": {
+       "source": "homepage HTML",
+       "detail": "title \"万方数据知识服务平台-科研学习全流程支持服务平台\"; meta description 221 chars; no date signal; body text 160 words (low)"
+      }
+     }
+    ]
+   },
+   {
+    "layer": "L3",
+    "name": "Actionability",
+    "awarded": 8,
+    "max": 25,
+    "checks": [
+     {
+      "id": "l3.public-api",
+      "layer": "L3",
+      "name": "Public API",
+      "awarded": 0,
+      "max": 8,
+      "status": "fail",
+      "evidence": {
+       "source": "llms.txt + homepage HTML + OpenAPI probe",
+       "detail": "no public-API evidence; no API documentation entry point; OpenAPI not found"
+      }
+     },
+     {
+      "id": "l3.agent-instructions",
+      "layer": "L3",
+      "name": "Agent instructions",
+      "awarded": 2,
+      "max": 4,
+      "status": "partial",
+      "evidence": {
+       "source": "GET /agents.md + /llms.txt",
+       "detail": "agents.md reachable (2xx); llms.txt HTTP 404"
+      }
+     },
+     {
+      "id": "l3.mcp",
+      "layer": "L3",
+      "name": "MCP interface",
+      "awarded": 0,
+      "max": 6,
+      "status": "unknown",
+      "evidence": {
+       "source": "MCP probe",
+       "detail": "MCP endpoint discovered: https://wanfangdata.com.cn/.well-known/mcp — no verified tools/list handshake"
+      }
+     },
+     {
+      "id": "l3.site-ai-features",
+      "layer": "L3",
+      "name": "In-site AI features",
+      "awarded": 6,
+      "max": 7,
+      "status": "partial",
+      "evidence": {
+       "source": "homepage HTML heuristics",
+       "detail": "in-site chat/assistant ✓; AI search ✓; no developer console"
+      }
+     }
+    ]
+   }
+  ],
+  "breakdown": {
+   "l1.robots.ai-policy": 25,
+   "l1.no-tech-wall": 5,
+   "l1.basic-availability": 5,
+   "l2.llms-family": 0,
+   "l2.structured-data": 0,
+   "l2.semantic-html": 4.25,
+   "l2.sitemap": 3,
+   "l2.content-signals": 3,
+   "l3.public-api": 0,
+   "l3.agent-instructions": 2,
+   "l3.mcp": 0,
+   "l3.site-ai-features": 6
+  }
+ }
+}

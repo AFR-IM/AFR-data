@@ -1,0 +1,254 @@
+{
+ "signals": {
+  "domain": "commondreams.org",
+  "fetchedAt": "2026-11-22T20:07:13.987Z",
+  "scannerVersion": "scanner-0.2.0",
+  "robots": {
+   "status": 200,
+   "url": "https://www.commondreams.org/robots.txt"
+  },
+  "llms": {
+   "status": 200,
+   "url": "https://www.commondreams.org/llms.txt"
+  },
+  "llmsFull": {
+   "status": 200,
+   "url": "https://www.commondreams.org/llms-full.txt"
+  },
+  "homepage": {
+   "status": 200,
+   "url": "https://www.commondreams.org/",
+   "title": "Breaking News & Views for the Progressive Community | Common Dreams",
+   "lang": "en",
+   "meta": {
+    "ogSiteName": "Common Dreams",
+    "description": "Common Dreams has been providing breaking news & views for the progressive community since 1997. We are independent, non-profit, advertising-free and 100% reader supported. Our Mission: To inform. To inspire. To ignite change for the common good."
+   }
+  },
+  "sitemap": {
+   "status": 200,
+   "url": "https://www.commondreams.org/sitemap.xml"
+  },
+  "agentsMd": {
+   "status": 404,
+   "url": "https://www.commondreams.org/AGENTS.md"
+  },
+  "openapi": {
+   "probed": true,
+   "found": false,
+   "urls": []
+  },
+  "apiDocs": {
+   "found": false,
+   "urls": []
+  },
+  "mcp": {
+   "probed": true,
+   "found": false,
+   "urls": []
+  },
+  "aiTxt": {
+   "status": 404,
+   "url": "https://www.commondreams.org/ai.txt"
+  },
+  "aiFeatures": {
+   "chatWidget": true,
+   "aiSearch": false,
+   "developerConsole": false
+  }
+ },
+ "afr": {
+  "domain": "commondreams.org",
+  "engineVersion": "afr-1.6.0",
+  "scannerVersion": "scanner-0.2.0",
+  "scannedAt": "2026-11-22T20:07:13.987Z",
+  "score": 66,
+  "grade": "B",
+  "state": "scored",
+  "strategyTag": "Unconfigured",
+  "layers": [
+   {
+    "layer": "L1",
+    "name": "Reachability",
+    "awarded": 22.5,
+    "max": 35,
+    "checks": [
+     {
+      "id": "l1.robots.ai-policy",
+      "layer": "L1",
+      "name": "robots.txt AI crawler policy (14 UA families)",
+      "awarded": 12.5,
+      "max": 25,
+      "status": "partial",
+      "evidence": {
+       "source": "robots.txt",
+       "detail": "search-type 4.50/9 · hybrid 3.00/6 · training 5.00/10; strategy tag Unconfigured. Unconfigured examples: OAI-SearchBot, Claude-SearchBot, PerplexityBot."
+      }
+     },
+     {
+      "id": "l1.no-tech-wall",
+      "layer": "L1",
+      "name": "No technical wall for transparent AI UA",
+      "awarded": 5,
+      "max": 5,
+      "status": "pass",
+      "evidence": {
+       "source": "GET / (transparent AI UA)",
+       "detail": "GET / → 200"
+      }
+     },
+     {
+      "id": "l1.basic-availability",
+      "layer": "L1",
+      "name": "Basic availability",
+      "awarded": 5,
+      "max": 5,
+      "status": "pass",
+      "evidence": {
+       "source": "GET /",
+       "detail": "GET / → 200, full HTML document returned"
+      }
+     }
+    ]
+   },
+   {
+    "layer": "L2",
+    "name": "Legibility",
+    "awarded": 34.75,
+    "max": 40,
+    "checks": [
+     {
+      "id": "l2.llms-family",
+      "layer": "L2",
+      "name": "llms.txt family",
+      "awarded": 12,
+      "max": 14,
+      "status": "partial",
+      "evidence": {
+       "source": "GET /llms.txt, /llms-full.txt, homepage HTML",
+       "detail": "llms.txt 200 and non-empty; llms-full.txt 200; homepage has no llms.txt link"
+      }
+     },
+     {
+      "id": "l2.structured-data",
+      "layer": "L2",
+      "name": "Structured data (JSON-LD)",
+      "awarded": 8,
+      "max": 8,
+      "status": "pass",
+      "evidence": {
+       "source": "homepage HTML",
+       "detail": "JSON-LD blocks ×2; contains key schema.org type; JSON-LD parsable"
+      }
+     },
+     {
+      "id": "l2.semantic-html",
+      "layer": "L2",
+      "name": "Semantic HTML",
+      "awarded": 5.75,
+      "max": 8,
+      "status": "partial",
+      "evidence": {
+       "source": "homepage HTML",
+       "detail": "semantic landmarks 1/4; single h1; html[lang] present; body text 15900 words"
+      }
+     },
+     {
+      "id": "l2.sitemap",
+      "layer": "L2",
+      "name": "Sitemap",
+      "awarded": 4,
+      "max": 4,
+      "status": "pass",
+      "evidence": {
+       "source": "GET /sitemap.xml + robots.txt",
+       "detail": "GET /sitemap.xml → HTTP 200; robots.txt references a Sitemap; sitemap contains this site's URL"
+      }
+     },
+     {
+      "id": "l2.content-signals",
+      "layer": "L2",
+      "name": "Content signals",
+      "awarded": 5,
+      "max": 6,
+      "status": "partial",
+      "evidence": {
+       "source": "homepage HTML",
+       "detail": "title \"Breaking News & Views for the Progressiv\"; meta description 246 chars; no date signal; body text 15900 words"
+      }
+     }
+    ]
+   },
+   {
+    "layer": "L3",
+    "name": "Actionability",
+    "awarded": 9,
+    "max": 25,
+    "checks": [
+     {
+      "id": "l3.public-api",
+      "layer": "L3",
+      "name": "Public API",
+      "awarded": 5,
+      "max": 8,
+      "status": "partial",
+      "evidence": {
+       "source": "llms.txt + homepage HTML + OpenAPI probe",
+       "detail": "llms.txt references an API; no API documentation entry point; OpenAPI not found"
+      }
+     },
+     {
+      "id": "l3.agent-instructions",
+      "layer": "L3",
+      "name": "Agent instructions",
+      "awarded": 0,
+      "max": 4,
+      "status": "fail",
+      "evidence": {
+       "source": "GET /agents.md + /llms.txt",
+       "detail": "agents.md HTTP 404; llms.txt has no agent policy section"
+      }
+     },
+     {
+      "id": "l3.mcp",
+      "layer": "L3",
+      "name": "MCP interface",
+      "awarded": 0,
+      "max": 6,
+      "status": "fail",
+      "evidence": {
+       "source": "MCP probe",
+       "detail": "MCP probed; no endpoint found"
+      }
+     },
+     {
+      "id": "l3.site-ai-features",
+      "layer": "L3",
+      "name": "In-site AI features",
+      "awarded": 4,
+      "max": 7,
+      "status": "partial",
+      "evidence": {
+       "source": "homepage HTML heuristics",
+       "detail": "in-site chat/assistant ✓; no AI search; no developer console"
+      }
+     }
+    ]
+   }
+  ],
+  "breakdown": {
+   "l1.robots.ai-policy": 12.5,
+   "l1.no-tech-wall": 5,
+   "l1.basic-availability": 5,
+   "l2.llms-family": 12,
+   "l2.structured-data": 8,
+   "l2.semantic-html": 5.75,
+   "l2.sitemap": 4,
+   "l2.content-signals": 5,
+   "l3.public-api": 5,
+   "l3.agent-instructions": 0,
+   "l3.mcp": 0,
+   "l3.site-ai-features": 4
+  }
+ }
+}

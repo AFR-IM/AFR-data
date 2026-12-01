@@ -5,35 +5,29 @@
   "scannerVersion": "scanner-0.3.0",
   "robots": {
    "status": 200,
-   "body": "User-agent: *\r\r#Links with params\rDisallow: /*?*artist_recognition\rDisallow: /*?*category\rDisallow: /*?*color\rDisallow: /*?*country\rDisallow: /*?*city\rDisallow: /*?*forsale_type\rDisallow: /*?*materials\rDisallow: /*?*mediums\rDisallow: /*?*orientation\rDisallow: /*?*original_status\rDisallow: /*?*price\rDisallow: /*?*print_type\rDisallow: /*?*prints_materials\rDisallow: /*?*query\rDisallow: /*?*recommended\rDisallow: /*?*size\rDisallow: /*?*sort\rDisallow: /*?*styles\rDisallow: /*?*subject\rDisallow: /*?*toaf_cities\rDisallow: /*?*prints_availability\rDisallow: /*?*hitsPerPage\r\r#Action links\rDisallow: /authentication\rDisallow: /art/offer/\rDisallow: /cart/add/\rDisallow: /resale/\r#non-US#non-US\rDisallow: /en-*/authentication\rDisallow: /en-*/art/offer/\rDisallow: /en-*/cart/add/\rDisallow: /en-*/resale/\r\r#Internal pages and tools\rDisallow: /ops\rDisallow: /easel_api\rDisallow: /amp/\rDisallow: /api/\rDisallow: /tv/\rDisallow: /admin\rDisallow: /artadvisory/\r#non-US\rDisallow: /en-*/ops\rDisallow: /en-*/easel_api\rDisallow: /en-*/amp/\rDisallow: /en-*/api/\rDisallow: /en-*/tv/\rDisallow: /en-*/admin\rDisallow: /en-*/artadvisory/\r\r#Behind auth pages\rDisallow: /studio$\rDisallow: /studio/\rDisallow: /offer/\r#non-US\rDisallow: /en-*/studio$\rDisallow: /en-*/studio/\rDisallow: /en-*/offer/\r\r#Account pages\rAllow: /account/profile/\rAllow: /account/collection/\rAllow: /account/artworks/\rDisallow: /account*\rDisallow: /u/\r#non-US\rAllow: /en-*/account/profile/\rAllow: /en-*/account/collection/\rAllow: /en-*/account/artworks/\rDisallow: /en-*/account*\rDisallow: /en-*/u/\r\r#Client-side pages\rDisallow: /vsearch\r#non-US\rDisallow: /en-*/vsearch\r\r#User agent rules\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: *\nDisallow: /facsimile-npc\n\rUser-agent: msnbot\rCrawl-delay: 5\r\rUser-agent: Slurp\rCrawl-delay: 10\r\rUser-agent: SemrushBot\rCrawl-delay: 2\r\rUser-agent: SiteAuditBot\rCrawl-delay: 2\r\rUser-Agent: ImagesiftBot\rCrawl-delay: 5\r\rUser-Agent: DataForSeoBot\rCrawl-delay: 5\r\ruser-agent: Pinterestbot\rCrawl-delay: 2\r\rUser-agent: ClaudeBot\rCrawl-delay: 1\r\rUser-agent: Grok\rCrawl-delay: 1\r\rUser-agent: GPTBot\rCrawl-delay: 1\n\nUser-agent: PetalBot\nCrawl-delay: 10\n\nUser-agent: Yandex\nCrawl-delay: 10\n\nUser-agent: PetalBot\nCrawl-delay: 10\n\nUser-agent: Rednote\nCrawl-delay: 10\r\r#Sitemap\rSitemap: https://www.saatchiart.com/sitemap-index.xml\r\r",
    "url": "https://www.saatchiart.com/robots.txt",
    "challengedStatus": 403,
    "uaFallback": true
   },
   "llms": {
    "status": 403,
-   "body": "<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;saatchiart&#46;com&#47;llms&#46;txt\" on this server.<P>\nReference&#32;&#35;18&#46;c166cd17&#46;1795836608&#46;1275a73a\n<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;c166cd17&#46;1795836608&#46;1275a73a</P>\n</BODY>\n</HTML>\n",
    "url": "https://www.saatchiart.com/llms.txt"
   },
   "llmsFull": {
    "status": 403,
-   "body": "<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;saatchiart&#46;com&#47;llms&#45;full&#46;txt\" on this server.<P>\nReference&#32;&#35;18&#46;b366cd17&#46;1795836611&#46;1b64fedd\n<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;b366cd17&#46;1795836611&#46;1b64fedd</P>\n</BODY>\n</HTML>\n",
    "url": "https://www.saatchiart.com/llms-full.txt"
   },
   "homepage": {
    "status": 403,
-   "body": "<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;saatchiart&#46;com&#47;\" on this server.<P>\nReference&#32;&#35;18&#46;b766cd17&#46;1795836614&#46;b442a9b\n<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;b766cd17&#46;1795836614&#46;b442a9b</P>\n</BODY>\n</HTML>\n",
    "url": "https://www.saatchiart.com/",
    "title": "Access Denied"
   },
   "sitemap": {
    "status": 403,
-   "body": "<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;saatchiart&#46;com&#47;sitemap&#45;index&#46;xml\" on this server.<P>\nReference&#32;&#35;18&#46;c166cd17&#46;1795836618&#46;1275c83d\n<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;c166cd17&#46;1795836618&#46;1275c83d</P>\n</BODY>\n</HTML>\n",
    "url": "https://www.saatchiart.com/sitemap-index.xml"
   },
   "agentsMd": {
    "status": 403,
-   "body": "<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;saatchiart&#46;com&#47;agents&#46;md\" on this server.<P>\nReference&#32;&#35;18&#46;b366cd17&#46;1795836621&#46;1b653438\n<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;b366cd17&#46;1795836621&#46;1b653438</P>\n</BODY>\n</HTML>\n",
    "url": "https://www.saatchiart.com/agents.md"
   },
   "openapi": {
@@ -52,7 +46,6 @@
   },
   "aiTxt": {
    "status": 403,
-   "body": "<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;saatchiart&#46;com&#47;ai&#46;txt\" on this server.<P>\nReference&#32;&#35;18&#46;b366cd17&#46;1795836635&#46;1b6567f9\n<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;b366cd17&#46;1795836635&#46;1b6567f9</P>\n</BODY>\n</HTML>\n",
    "url": "https://www.saatchiart.com/ai.txt"
   }
  },
