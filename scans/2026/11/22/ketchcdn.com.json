@@ -5,32 +5,26 @@
   "scannerVersion": "scanner-0.2.0",
   "robots": {
    "status": 200,
-   "body": "# Block ALL bots by default\nUser-agent: *\nDisallow: /\nCrawl-delay: 86400\n\n# Traditional Search Engines (explicitly blocked)\nUser-agent: bingbot\nUser-agent: Baiduspider\nUser-agent: YandexBot\nUser-agent: Slurp\nDisallow: /\n\n# AI/LLM Crawlers (blocked)\nUser-agent: GPTBot\nUser-agent: ChatGPT-User\nUser-agent: ChatGPT-User/2.0\nUser-agent: OAI-SearchBot\nUser-agent: CCBot\nUser-agent: anthropic-ai\nUser-agent: ClaudeBot\nUser-agent: claude-web\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nUser-agent: MistralAI-User\nUser-agent: Google-Extended\nUser-agent: Amazonbot\nUser-agent: Applebot-Extended\nUser-agent: cohere-ai\nUser-agent: Diffbot\nUser-agent: omgili\nUser-agent: YouBot\nUser-agent: Bytespider\nDisallow: /\n\n# SEO/Marketing Crawlers (blocked)\nUser-agent: AhrefsBot\nUser-agent: SemrushBot\nUser-agent: MJ12bot\nUser-agent: DotBot\nUser-agent: PetalBot\nUser-agent: BLEXBot\nUser-agent: DataForSeoBot\nDisallow: /\n\n# Common Scrapers (blocked)\nUser-agent: HTTrack\nUser-agent: wget\nUser-agent: curl\nUser-agent: WebCopier\nUser-agent: WebZIP\nUser-agent: Teleport\nUser-agent: WebReaper\nUser-agent: WebSauger\nUser-agent: WebStripper\nUser-agent: WebSucker\nUser-agent: WebWhacker\nUser-agent: emailcollector\nUser-agent: emailsiphon\nUser-agent: emailwolf\nDisallow: /\n\n# Security Scanners (blocked)\nUser-agent: Nmap\nUser-agent: Nikto\nUser-agent: sqlmap\nUser-agent: masscan\nUser-agent: ZmEu\nUser-agent: Acunetix\nUser-agent: Nessus\nUser-agent: OpenVAS\nDisallow: /\n",
    "url": "https://ketchcdn.com/robots.txt"
   },
   "llms": {
    "status": 404,
-   "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>NoSuchKey</Code><Message>The specified key does not exist.</Message><Key>llms.txt</Key><RequestId>VRFDTEMGY36CMRES</RequestId><HostId>NY7ckLy2x+inA+GzAt1wwj0Jv4zMuFSw4ESz3+ZEnNLIDIBmMysqXcWNXtC8zRZiGjuQDZTvhE/NUb9K/6RQGaA1d6U34Lyp</HostId></Error>",
    "url": "https://ketchcdn.com/llms.txt"
   },
   "llmsFull": {
    "status": 404,
-   "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>NoSuchKey</Code><Message>The specified key does not exist.</Message><Key>llms-full.txt</Key><RequestId>9EJYSP67TN9HTER4</RequestId><HostId>7KjiCs3NNNuLgVQnPzPKCsENFZWcYoFa8LdBxekrcC/MsWknXiEH10e9pqecBXewJyOKHLt2lrs=</HostId></Error>",
    "url": "https://ketchcdn.com/llms-full.txt"
   },
   "homepage": {
    "status": 200,
-   "body": "OK",
    "url": "https://ketchcdn.com/"
   },
   "sitemap": {
    "status": 404,
-   "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>NoSuchKey</Code><Message>The specified key does not exist.</Message><Key>sitemap.xml</Key><RequestId>9KYTP43M7GK285C7</RequestId><HostId>oKcWw/sOe4GQRn2tKh9q9aegc35wYSBwODvywnD95KMwLC4STNgd1ByXp5wVKJ2gVrhS26e+XXZqOvAU/ReTEMp16xo+i3x4</HostId></Error>",
    "url": "https://ketchcdn.com/sitemap.xml"
   },
   "agentsMd": {
    "status": 404,
-   "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>NoSuchKey</Code><Message>The specified key does not exist.</Message><Key>AGENTS.md</Key><RequestId>P4B6MHEGNE0JCQNE</RequestId><HostId>yQvcGt9azoiA1V0SMLXYMf6Y5S+cW0/bH7eYghr+voZhLigvWeQqVhnvDGp1l/9WeWj6/2hAafwWX74GGhV1dyv2xIr62BCw</HostId></Error>",
    "url": "https://ketchcdn.com/AGENTS.md"
   },
   "openapi": {
@@ -49,7 +43,6 @@
   },
   "aiTxt": {
    "status": 404,
-   "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>NoSuchKey</Code><Message>The specified key does not exist.</Message><Key>ai.txt</Key><RequestId>AKXV30XQC2XXYP4D</RequestId><HostId>ycAPRYML4RM+flGAWMI3hakbJA94s5dVq3mNG6BynjPbXUjtoFFgTI2ZKuctSY2bI0XtkA4P0flz7R6RNRzsAT46RU4gz+lf</HostId></Error>",
    "url": "https://ketchcdn.com/ai.txt"
   },
   "aiFeatures": {
