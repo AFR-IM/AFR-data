@@ -1,0 +1,254 @@
+{
+  "signals": {
+    "domain": "real-debrid.com",
+    "fetchedAt": "2026-12-06T07:26:08.985Z",
+    "scannerVersion": "scanner-0.3.0",
+    "robots": {
+      "status": 200,
+      "url": "https://real-debrid.com/robots.txt"
+    },
+    "llms": {
+      "status": 404,
+      "url": "https://real-debrid.com/llms.txt"
+    },
+    "llmsFull": {
+      "status": 404,
+      "url": "https://real-debrid.com/llms-full.txt"
+    },
+    "homepage": {
+      "status": 200,
+      "url": "https://real-debrid.com/",
+      "title": "Real-Debrid: All-in-one solution",
+      "meta": {
+        "appName": "Real-Debrid",
+        "description": "Real-Debrid is an unrestricted downloader that allows you to quickly download files hosted on the Internet or instantly stream them into an innovative web player",
+        "keywords": "account, accélérer, all, attente, avoid, best, captcha, compte, debrid, debrider, debrideur, debrideurs, download, débrid, débrider, débrideur, débrideurs, fast, fichier, fichiers, file, files, furk, gratuit, hebergeur, host, hoster, hosters, hosting, hébergeur, illimité, internet, leech, limit, limitation, limites, limits, load, meilleur, minutes, multi, payant, plateforme, plugin, pratique, premium, prix, proxy, pwning, quality, qualité, rapide, rapidleech, real, real-debrid, reprise, server, serveur, speed, stable, support, supprimer, top, télécharger, ultime, unlimited, unrestrained, unrestrict, unrestricted, vitesse, wait, waiting, 1fichier, 2shared, 4shared, alfafile, anzfile, backin, bayfiles, bdupload, brupload, btafile, catshare, clicknupload, clipwatching, highstream, cosmobox, dailymotion, dailyuploads, daofile, ddownload, ddl.to, depositfiles, dl.free, douploads, drop.download, dropapk, dropbox, earn4files, easybytez, ex-load, extmatrix, fast-down, fastclick, faststore, fikper, file.al, file4safe, fileboom, filefactory, filefox, filenext, filer.net, filerio, filesabc, filespace, filestore, fileupload, file-up.org, fileupload.pw, filextras, filezip, fireget, flashbit, flashx, florenfile, fshare, gigapeta, goloady, google drive, gounlimited, heroupload, hexupload, hexload, hitfile, hotlink.cc, hulkshare, icerbox, icloud drive, inclouddrive, isra.cloud, katfile, keep2share, letsupload, load.to, mdiaload, mediafire, mega, mixdrop, mixloads, mp4upload, nelion, ninjastream, nitroflare, nowvideo, oboom, prefiles, radiotunes, rapidgator, rapidrar, rapidu, rarefile, real-debrid, redbunker, redtube, remote, remote, rockfile, rutube, scribd, send.cm, send.now, sendit.cloud, sendspace, simfileshare, solidfiles, soundcloud, speed-down, 4downfiles, streamon, streamtape, takefile, terabytez, tezfiles, thevideo, vev.io, turbobit, tusfiles, ubiqfile, ulozto, unibytes, uploadbox, uploadboy, uploadc, uploadev, uploadgig, uploadrar, uploady, uppit, upstore, upstream, uptobox, userscloud, usersdrive, vidcloud, videobin, vidlox, vidoza, vimeo, vivo, vk, voe, wdupload, wipfiles, word-files, worldbytez, wupfile, salefiles, wushare, xubster, youporn, youtube, zippyshare"
+      }
+    },
+    "sitemap": {
+      "status": 404,
+      "url": "https://real-debrid.com/sitemap.xml"
+    },
+    "agentsMd": {
+      "status": 404,
+      "url": "https://real-debrid.com/AGENTS.md"
+    },
+    "openapi": {
+      "probed": true,
+      "found": false,
+      "urls": []
+    },
+    "apiDocs": {
+      "found": false,
+      "urls": []
+    },
+    "mcp": {
+      "probed": true,
+      "found": false,
+      "urls": []
+    },
+    "aiTxt": {
+      "status": 404,
+      "url": "https://real-debrid.com/ai.txt"
+    },
+    "aiFeatures": {
+      "chatWidget": false,
+      "aiSearch": false,
+      "developerConsole": false
+    }
+  },
+  "afr": {
+    "domain": "real-debrid.com",
+    "engineVersion": "afr-1.6.0",
+    "scannerVersion": "scanner-0.3.0",
+    "scannedAt": "2026-12-06T07:26:08.985Z",
+    "score": 27,
+    "grade": "D",
+    "state": "scored",
+    "strategyTag": "Unconfigured",
+    "layers": [
+      {
+        "layer": "L1",
+        "name": "Reachability",
+        "awarded": 22.5,
+        "max": 35,
+        "checks": [
+          {
+            "id": "l1.robots.ai-policy",
+            "layer": "L1",
+            "name": "robots.txt AI crawler policy (14 UA families)",
+            "awarded": 12.5,
+            "max": 25,
+            "status": "partial",
+            "evidence": {
+              "source": "robots.txt",
+              "detail": "search-type 4.50/9 · hybrid 3.00/6 · training 5.00/10; strategy tag Unconfigured. Unconfigured examples: OAI-SearchBot, Claude-SearchBot, PerplexityBot."
+            }
+          },
+          {
+            "id": "l1.no-tech-wall",
+            "layer": "L1",
+            "name": "No technical wall for transparent AI UA",
+            "awarded": 5,
+            "max": 5,
+            "status": "pass",
+            "evidence": {
+              "source": "GET / (transparent AI UA)",
+              "detail": "GET / → 200"
+            }
+          },
+          {
+            "id": "l1.basic-availability",
+            "layer": "L1",
+            "name": "Basic availability",
+            "awarded": 5,
+            "max": 5,
+            "status": "pass",
+            "evidence": {
+              "source": "GET /",
+              "detail": "GET / → 200, full HTML document returned"
+            }
+          }
+        ]
+      },
+      {
+        "layer": "L2",
+        "name": "Legibility",
+        "awarded": 4,
+        "max": 40,
+        "checks": [
+          {
+            "id": "l2.llms-family",
+            "layer": "L2",
+            "name": "llms.txt family",
+            "awarded": 0,
+            "max": 14,
+            "status": "fail",
+            "evidence": {
+              "source": "GET /llms.txt, /llms-full.txt, homepage HTML",
+              "detail": "GET /llms.txt → HTTP 404; GET /llms-full.txt → HTTP 404; homepage has no llms.txt link"
+            }
+          },
+          {
+            "id": "l2.structured-data",
+            "layer": "L2",
+            "name": "Structured data (JSON-LD)",
+            "awarded": 0,
+            "max": 8,
+            "status": "fail",
+            "evidence": {
+              "source": "homepage HTML",
+              "detail": "no JSON-LD blocks"
+            }
+          },
+          {
+            "id": "l2.semantic-html",
+            "layer": "L2",
+            "name": "Semantic HTML",
+            "awarded": 1,
+            "max": 8,
+            "status": "partial",
+            "evidence": {
+              "source": "homepage HTML",
+              "detail": "semantic landmarks 0/4; no h1; missing html[lang]; body text 97 words (low)"
+            }
+          },
+          {
+            "id": "l2.sitemap",
+            "layer": "L2",
+            "name": "Sitemap",
+            "awarded": 0,
+            "max": 4,
+            "status": "unknown",
+            "evidence": {
+              "source": "GET /sitemap.xml + robots.txt",
+              "detail": "GET /sitemap.xml → HTTP 404; robots.txt does not reference a Sitemap"
+            }
+          },
+          {
+            "id": "l2.content-signals",
+            "layer": "L2",
+            "name": "Content signals",
+            "awarded": 3,
+            "max": 6,
+            "status": "partial",
+            "evidence": {
+              "source": "homepage HTML",
+              "detail": "title \"Real-Debrid: All-in-one solution\"; meta description 161 chars; no date signal; body text 97 words (low)"
+            }
+          }
+        ]
+      },
+      {
+        "layer": "L3",
+        "name": "Actionability",
+        "awarded": 0,
+        "max": 25,
+        "checks": [
+          {
+            "id": "l3.public-api",
+            "layer": "L3",
+            "name": "Public API",
+            "awarded": 0,
+            "max": 8,
+            "status": "fail",
+            "evidence": {
+              "source": "llms.txt + homepage HTML + OpenAPI probe",
+              "detail": "no public-API evidence; no API documentation entry point; OpenAPI not found"
+            }
+          },
+          {
+            "id": "l3.agent-instructions",
+            "layer": "L3",
+            "name": "Agent instructions",
+            "awarded": 0,
+            "max": 4,
+            "status": "fail",
+            "evidence": {
+              "source": "GET /agents.md + /llms.txt",
+              "detail": "agents.md HTTP 404; llms.txt HTTP 404"
+            }
+          },
+          {
+            "id": "l3.mcp",
+            "layer": "L3",
+            "name": "MCP interface",
+            "awarded": 0,
+            "max": 6,
+            "status": "fail",
+            "evidence": {
+              "source": "MCP probe",
+              "detail": "MCP probed; no endpoint found"
+            }
+          },
+          {
+            "id": "l3.site-ai-features",
+            "layer": "L3",
+            "name": "In-site AI features",
+            "awarded": 0,
+            "max": 7,
+            "status": "fail",
+            "evidence": {
+              "source": "homepage HTML heuristics",
+              "detail": "no in-site chat/assistant; no AI search; no developer console"
+            }
+          }
+        ]
+      }
+    ],
+    "breakdown": {
+      "l1.robots.ai-policy": 12.5,
+      "l1.no-tech-wall": 5,
+      "l1.basic-availability": 5,
+      "l2.llms-family": 0,
+      "l2.structured-data": 0,
+      "l2.semantic-html": 1,
+      "l2.sitemap": 0,
+      "l2.content-signals": 3,
+      "l3.public-api": 0,
+      "l3.agent-instructions": 0,
+      "l3.mcp": 0,
+      "l3.site-ai-features": 0
+    }
+  }
+}
