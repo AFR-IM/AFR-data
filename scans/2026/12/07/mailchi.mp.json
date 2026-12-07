@@ -1,0 +1,260 @@
+{
+  "signals": {
+    "domain": "mailchi.mp",
+    "fetchedAt": "2026-12-07T05:38:47.516Z",
+    "scannerVersion": "scanner-0.3.0",
+    "robots": {
+      "status": 200,
+      "url": "https://mailchi.mp/robots.txt"
+    },
+    "llms": {
+      "status": 200,
+      "url": "https://mailchi.mp/llms.txt"
+    },
+    "llmsFull": {
+      "status": 200,
+      "url": "https://mailchi.mp/llms-full.txt"
+    },
+    "homepage": {
+      "status": 200,
+      "url": "https://mailchimp.com/",
+      "title": "Email & SMS Marketing Platform | Mailchimp",
+      "lang": "en",
+      "meta": {
+        "ogSiteName": "Mailchimp",
+        "description": "Utilize real-time user behavior data and artificial intelligence to convert more customers. Easy to use, get started for free!"
+      }
+    },
+    "sitemap": {
+      "status": 200,
+      "url": "https://mailchi.mp/sitemap.xml"
+    },
+    "agentsMd": {
+      "status": 200,
+      "url": "https://mailchi.mp/agents.md"
+    },
+    "openapi": {
+      "probed": true,
+      "found": false,
+      "urls": []
+    },
+    "apiDocs": {
+      "found": true,
+      "urls": [
+        "https://mailchimp.com/developer/marketing/docs/fundamentals/",
+        "https://mailchimp.com/developer/marketing/guides/quick-start/",
+        "https://mailchimp.com/developer/marketing/api/"
+      ]
+    },
+    "mcp": {
+      "probed": true,
+      "found": true,
+      "urls": [
+        "https://mailchi.mp/.well-known/mcp"
+      ]
+    },
+    "aiTxt": {
+      "status": 200,
+      "url": "https://mailchi.mp/ai.txt"
+    },
+    "aiFeatures": {
+      "chatWidget": true,
+      "aiSearch": false,
+      "developerConsole": true
+    }
+  },
+  "afr": {
+    "domain": "mailchi.mp",
+    "engineVersion": "afr-1.6.0",
+    "scannerVersion": "scanner-0.3.0",
+    "scannedAt": "2026-12-07T05:38:47.516Z",
+    "score": 58,
+    "grade": "C",
+    "state": "scored",
+    "strategyTag": "AI-Closed",
+    "layers": [
+      {
+        "layer": "L1",
+        "name": "Reachability",
+        "awarded": 10,
+        "max": 35,
+        "checks": [
+          {
+            "id": "l1.robots.ai-policy",
+            "layer": "L1",
+            "name": "robots.txt AI crawler policy (14 UA families)",
+            "awarded": 0,
+            "max": 25,
+            "status": "fail",
+            "evidence": {
+              "source": "robots.txt",
+              "detail": "search-type 0.00/9 · hybrid 0.00/6 · training 0.00/10; strategy tag AI-Closed. Blocked examples: OAI-SearchBot, Claude-SearchBot, PerplexityBot."
+            }
+          },
+          {
+            "id": "l1.no-tech-wall",
+            "layer": "L1",
+            "name": "No technical wall for transparent AI UA",
+            "awarded": 5,
+            "max": 5,
+            "status": "pass",
+            "evidence": {
+              "source": "GET / (transparent AI UA)",
+              "detail": "GET / → 200"
+            }
+          },
+          {
+            "id": "l1.basic-availability",
+            "layer": "L1",
+            "name": "Basic availability",
+            "awarded": 5,
+            "max": 5,
+            "status": "pass",
+            "evidence": {
+              "source": "GET /",
+              "detail": "GET / → 200, full HTML document returned"
+            }
+          }
+        ]
+      },
+      {
+        "layer": "L2",
+        "name": "Legibility",
+        "awarded": 34,
+        "max": 40,
+        "checks": [
+          {
+            "id": "l2.llms-family",
+            "layer": "L2",
+            "name": "llms.txt family",
+            "awarded": 12,
+            "max": 14,
+            "status": "partial",
+            "evidence": {
+              "source": "GET /llms.txt, /llms-full.txt, homepage HTML",
+              "detail": "llms.txt 200 and non-empty; llms-full.txt 200; homepage has no llms.txt link"
+            }
+          },
+          {
+            "id": "l2.structured-data",
+            "layer": "L2",
+            "name": "Structured data (JSON-LD)",
+            "awarded": 8,
+            "max": 8,
+            "status": "pass",
+            "evidence": {
+              "source": "homepage HTML",
+              "detail": "JSON-LD blocks ×2; contains key schema.org type; JSON-LD parsable"
+            }
+          },
+          {
+            "id": "l2.semantic-html",
+            "layer": "L2",
+            "name": "Semantic HTML",
+            "awarded": 7,
+            "max": 8,
+            "status": "partial",
+            "evidence": {
+              "source": "homepage HTML",
+              "detail": "semantic landmarks 4/4; h1 ×6 (multiple); html[lang] present; body text 2788 words"
+            }
+          },
+          {
+            "id": "l2.sitemap",
+            "layer": "L2",
+            "name": "Sitemap",
+            "awarded": 2,
+            "max": 4,
+            "status": "partial",
+            "evidence": {
+              "source": "GET /sitemap.xml + robots.txt",
+              "detail": "GET /sitemap.xml → HTTP 200; robots.txt does not reference a Sitemap; sitemap does not contain this site's URL"
+            }
+          },
+          {
+            "id": "l2.content-signals",
+            "layer": "L2",
+            "name": "Content signals",
+            "awarded": 5,
+            "max": 6,
+            "status": "partial",
+            "evidence": {
+              "source": "homepage HTML",
+              "detail": "title \"Email &amp; SMS Marketing Platform | Mai\"; meta description 126 chars; no date signal; body text 2788 words"
+            }
+          }
+        ]
+      },
+      {
+        "layer": "L3",
+        "name": "Actionability",
+        "awarded": 14,
+        "max": 25,
+        "checks": [
+          {
+            "id": "l3.public-api",
+            "layer": "L3",
+            "name": "Public API",
+            "awarded": 7,
+            "max": 8,
+            "status": "partial",
+            "evidence": {
+              "source": "llms.txt + homepage HTML + OpenAPI probe",
+              "detail": "homepage links API/docs paths; API documentation entry point present; OpenAPI not found"
+            }
+          },
+          {
+            "id": "l3.agent-instructions",
+            "layer": "L3",
+            "name": "Agent instructions",
+            "awarded": 2,
+            "max": 4,
+            "status": "partial",
+            "evidence": {
+              "source": "GET /agents.md + /llms.txt",
+              "detail": "agents.md reachable (2xx); llms.txt has no agent policy section"
+            }
+          },
+          {
+            "id": "l3.mcp",
+            "layer": "L3",
+            "name": "MCP interface",
+            "awarded": 0,
+            "max": 6,
+            "status": "unknown",
+            "evidence": {
+              "source": "MCP probe",
+              "detail": "MCP endpoint discovered: https://mailchi.mp/.well-known/mcp — no verified tools/list handshake"
+            }
+          },
+          {
+            "id": "l3.site-ai-features",
+            "layer": "L3",
+            "name": "In-site AI features",
+            "awarded": 5,
+            "max": 7,
+            "status": "partial",
+            "evidence": {
+              "source": "homepage HTML heuristics",
+              "detail": "in-site chat/assistant ✓; no AI search; developer console ✓"
+            }
+          }
+        ]
+      }
+    ],
+    "breakdown": {
+      "l1.robots.ai-policy": 0,
+      "l1.no-tech-wall": 5,
+      "l1.basic-availability": 5,
+      "l2.llms-family": 12,
+      "l2.structured-data": 8,
+      "l2.semantic-html": 7,
+      "l2.sitemap": 2,
+      "l2.content-signals": 5,
+      "l3.public-api": 7,
+      "l3.agent-instructions": 2,
+      "l3.mcp": 0,
+      "l3.site-ai-features": 5
+    }
+  }
+}
