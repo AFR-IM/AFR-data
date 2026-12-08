@@ -41,7 +41,7 @@
  },
  "afr": {
   "domain": "smartytech.io",
-  "engineVersion": "afr-1.6.0",
+  "engineVersion": "afr-1.2.0",
   "scannerVersion": "scanner-0.1.0",
   "scannedAt": "2026-11-18T03:20:14.632Z",
   "score": 0,
@@ -144,7 +144,7 @@
       "status": "unknown",
       "evidence": {
        "source": "GET /sitemap.xml + robots.txt",
-       "detail": "GET /sitemap.xml network error: TypeError: fetch failed (ERR_TLS_CERT_ALTNAME_INVALID: Hostname/IP does not match certificate's altnames: Host: smartytech.io. is not in the cert's altnames: DNS:bubny.in.ua, DNS:www.bubny.in.ua); robots.txt unavailable or non-2xx; cannot check Sitemap reference"
+       "detail": "GET /sitemap.xml network error: TypeError: fetch failed (ERR_TLS_CERT_ALTNAME_INVALID: Hostname/IP does not match certificate's altnames: Host: smartytech.io. is not in the cert's altnames: DNS:bubny.in.ua, DNS:www.bubny.in.ua); robots.txt unavailable; cannot check Sitemap reference"
       }
      },
      {

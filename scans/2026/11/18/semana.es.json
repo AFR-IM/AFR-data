@@ -57,30 +57,30 @@
  },
  "afr": {
   "domain": "semana.es",
-  "engineVersion": "afr-1.6.0",
+  "engineVersion": "afr-1.2.0",
   "scannerVersion": "scanner-0.1.0",
   "scannedAt": "2026-11-18T02:50:39.092Z",
-  "score": 13,
+  "score": 3,
   "grade": "F",
   "state": "scored",
-  "strategyTag": "Unconfigured",
+  "strategyTag": "AI-Closed",
   "layers": [
    {
     "layer": "L1",
     "name": "Reachability",
-    "awarded": 12.5,
+    "awarded": 3.46,
     "max": 35,
     "checks": [
      {
       "id": "l1.robots.ai-policy",
       "layer": "L1",
       "name": "robots.txt AI crawler policy (14 UA families)",
-      "awarded": 12.5,
+      "awarded": 3.46,
       "max": 25,
       "status": "partial",
       "evidence": {
        "source": "robots.txt",
-       "detail": "search-type 4.50/9 · hybrid 3.00/6 · training 5.00/10; strategy tag Unconfigured. Unconfigured examples: OAI-SearchBot, Claude-SearchBot, PerplexityBot."
+       "detail": "search-type 1.13/9 · hybrid 1.50/6 · training 0.83/10; strategy tag AI-Closed. Blocked examples: OAI-SearchBot, Claude-SearchBot, PerplexityBot. Unconfigured examples: Googlebot, Claude-User, Google-Extended."
       }
      },
      {
@@ -235,7 +235,7 @@
    }
   ],
   "breakdown": {
-   "l1.robots.ai-policy": 12.5,
+   "l1.robots.ai-policy": 3.46,
    "l1.no-tech-wall": 0,
    "l1.basic-availability": 0,
    "l2.llms-family": 0,

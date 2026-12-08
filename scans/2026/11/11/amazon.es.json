@@ -51,30 +51,30 @@
  },
  "afr": {
   "domain": "amazon.es",
-  "engineVersion": "afr-1.6.0",
+  "engineVersion": "afr-1.2.0",
   "scannerVersion": "scanner-0.1.0",
   "scannedAt": "2026-11-11T03:22:25.279Z",
-  "score": 21,
+  "score": 22,
   "grade": "F",
   "state": "scored",
-  "strategyTag": "Unconfigured",
+  "strategyTag": "AI-Closed",
   "layers": [
    {
     "layer": "L1",
     "name": "Reachability",
-    "awarded": 20.5,
+    "awarded": 12.79,
     "max": 35,
     "checks": [
      {
       "id": "l1.robots.ai-policy",
       "layer": "L1",
       "name": "robots.txt AI crawler policy (14 UA families)",
-      "awarded": 12.5,
+      "awarded": 2.79,
       "max": 25,
       "status": "partial",
       "evidence": {
        "source": "robots.txt",
-       "detail": "search-type 4.50/9 · hybrid 3.00/6 · training 5.00/10; strategy tag Unconfigured. Unconfigured examples: OAI-SearchBot, Claude-SearchBot, PerplexityBot."
+       "detail": "search-type 1.13/9 · hybrid 0.00/6 · training 1.67/10; strategy tag AI-Closed. Blocked examples: OAI-SearchBot, Claude-SearchBot, PerplexityBot. Unconfigured examples: Googlebot, Amazonbot, Applebot-Extended."
       }
      },
      {
@@ -93,12 +93,12 @@
       "id": "l1.basic-availability",
       "layer": "L1",
       "name": "Basic availability",
-      "awarded": 3,
+      "awarded": 5,
       "max": 5,
-      "status": "partial",
+      "status": "pass",
       "evidence": {
        "source": "GET /",
-       "detail": "GET / → 200, not a full HTML document or unconverged redirect"
+       "detail": "GET / → 200, full HTML document returned"
       }
      }
     ]
@@ -106,7 +106,7 @@
    {
     "layer": "L2",
     "name": "Legibility",
-    "awarded": 0,
+    "awarded": 9.5,
     "max": 40,
     "checks": [
      {
@@ -137,12 +137,12 @@
       "id": "l2.semantic-html",
       "layer": "L2",
       "name": "Semantic HTML",
-      "awarded": 0,
+      "awarded": 4.5,
       "max": 8,
-      "status": "fail",
+      "status": "partial",
       "evidence": {
        "source": "homepage HTML",
-       "detail": "semantic landmarks 0/4; no h1; missing html[lang]; body text 0 words (too low)"
+       "detail": "semantic landmarks 2/4; no h1; html[lang] present; body text 1088 words"
       }
      },
      {
@@ -161,12 +161,12 @@
       "id": "l2.content-signals",
       "layer": "L2",
       "name": "Content signals",
-      "awarded": 0,
+      "awarded": 5,
       "max": 6,
-      "status": "fail",
+      "status": "partial",
       "evidence": {
        "source": "homepage HTML",
-       "detail": "missing title; missing/too-short meta description; no date signal; body text 0 words (low)"
+       "detail": "title \"Amazon.es: compra online de electrónica,\"; meta description 140 chars; no date signal; body text 1088 words"
       }
      }
     ]
@@ -229,14 +229,14 @@
    }
   ],
   "breakdown": {
-   "l1.robots.ai-policy": 12.5,
+   "l1.robots.ai-policy": 2.79,
    "l1.no-tech-wall": 5,
-   "l1.basic-availability": 3,
+   "l1.basic-availability": 5,
    "l2.llms-family": 0,
    "l2.structured-data": 0,
-   "l2.semantic-html": 0,
+   "l2.semantic-html": 4.5,
    "l2.sitemap": 0,
-   "l2.content-signals": 0,
+   "l2.content-signals": 5,
    "l3.public-api": 0,
    "l3.agent-instructions": 0,
    "l3.mcp": 0,

@@ -48,30 +48,30 @@
  },
  "afr": {
   "domain": "mcusercontent.com",
-  "engineVersion": "afr-1.6.0",
+  "engineVersion": "afr-1.2.0",
   "scannerVersion": "scanner-0.1.0",
   "scannedAt": "2026-11-14T03:01:13.191Z",
-  "score": 13,
+  "score": 0,
   "grade": "F",
   "state": "scored",
-  "strategyTag": "Unconfigured",
+  "strategyTag": "AI-Closed",
   "layers": [
    {
     "layer": "L1",
     "name": "Reachability",
-    "awarded": 12.5,
+    "awarded": 0,
     "max": 35,
     "checks": [
      {
       "id": "l1.robots.ai-policy",
       "layer": "L1",
       "name": "robots.txt AI crawler policy (14 UA families)",
-      "awarded": 12.5,
+      "awarded": 0,
       "max": 25,
-      "status": "partial",
+      "status": "fail",
       "evidence": {
        "source": "robots.txt",
-       "detail": "search-type 4.50/9 · hybrid 3.00/6 · training 5.00/10; strategy tag Unconfigured. Unconfigured examples: OAI-SearchBot, Claude-SearchBot, PerplexityBot."
+       "detail": "search-type 0.00/9 · hybrid 0.00/6 · training 0.00/10; strategy tag AI-Closed. Blocked examples: OAI-SearchBot, Claude-SearchBot, PerplexityBot."
       }
      },
      {
@@ -226,7 +226,7 @@
    }
   ],
   "breakdown": {
-   "l1.robots.ai-policy": 12.5,
+   "l1.robots.ai-policy": 0,
    "l1.no-tech-wall": 0,
    "l1.basic-availability": 0,
    "l2.llms-family": 0,

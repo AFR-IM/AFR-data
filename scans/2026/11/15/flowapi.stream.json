@@ -41,7 +41,7 @@
  },
  "afr": {
   "domain": "flowapi.stream",
-  "engineVersion": "afr-1.6.0",
+  "engineVersion": "afr-1.2.0",
   "scannerVersion": "scanner-0.1.0",
   "scannedAt": "2026-11-15T03:22:04.309Z",
   "score": 0,
@@ -144,7 +144,7 @@
       "status": "unknown",
       "evidence": {
        "source": "GET /sitemap.xml + robots.txt",
-       "detail": "GET /sitemap.xml network error: TypeError: fetch failed (ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE: 00ED0D9FDE7E0000:error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:918:SSL alert number 40\n); robots.txt unavailable or non-2xx; cannot check Sitemap reference"
+       "detail": "GET /sitemap.xml network error: TypeError: fetch failed (ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE: 00ED0D9FDE7E0000:error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:918:SSL alert number 40\n); robots.txt unavailable; cannot check Sitemap reference"
       }
      },
      {

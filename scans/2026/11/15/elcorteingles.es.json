@@ -57,30 +57,30 @@
  },
  "afr": {
   "domain": "elcorteingles.es",
-  "engineVersion": "afr-1.6.0",
+  "engineVersion": "afr-1.2.0",
   "scannerVersion": "scanner-0.1.0",
   "scannedAt": "2026-11-15T02:57:44.097Z",
-  "score": 16,
-  "grade": "F",
+  "score": 25,
+  "grade": "D",
   "state": "scored",
-  "strategyTag": "Unconfigured",
+  "strategyTag": "Middle-Path",
   "layers": [
    {
     "layer": "L1",
     "name": "Reachability",
-    "awarded": 12.5,
+    "awarded": 11.96,
     "max": 35,
     "checks": [
      {
       "id": "l1.robots.ai-policy",
       "layer": "L1",
       "name": "robots.txt AI crawler policy (14 UA families)",
-      "awarded": 12.5,
+      "awarded": 11.96,
       "max": 25,
       "status": "partial",
       "evidence": {
        "source": "robots.txt",
-       "detail": "search-type 4.50/9 · hybrid 3.00/6 · training 5.00/10; strategy tag Unconfigured. Unconfigured examples: OAI-SearchBot, Claude-SearchBot, PerplexityBot."
+       "detail": "search-type 5.63/9 · hybrid 3.00/6 · training 3.33/10; strategy tag Middle-Path. Blocked examples: Bytespider, Amazonbot. Unconfigured examples: OAI-SearchBot, Claude-SearchBot, PerplexityBot."
       }
      },
      {
@@ -112,19 +112,19 @@
    {
     "layer": "L2",
     "name": "Legibility",
-    "awarded": 3,
+    "awarded": 13,
     "max": 40,
     "checks": [
      {
       "id": "l2.llms-family",
       "layer": "L2",
       "name": "llms.txt family",
-      "awarded": 3,
+      "awarded": 12,
       "max": 14,
       "status": "partial",
       "evidence": {
        "source": "GET /llms.txt, /llms-full.txt, homepage HTML",
-       "detail": "llms.txt 200 but empty; llms-full.txt 200; homepage unavailable; cannot check llms.txt link"
+       "detail": "llms.txt 200 and non-empty; llms-full.txt 200; homepage unavailable; cannot check llms.txt link"
       }
      },
      {
@@ -155,12 +155,12 @@
       "id": "l2.sitemap",
       "layer": "L2",
       "name": "Sitemap",
-      "awarded": 0,
+      "awarded": 1,
       "max": 4,
-      "status": "unknown",
+      "status": "partial",
       "evidence": {
        "source": "GET /sitemap.xml + robots.txt",
-       "detail": "GET /sitemap.xml → HTTP 403; robots.txt does not reference a Sitemap"
+       "detail": "GET /sitemap.xml → HTTP 403; robots.txt references a Sitemap"
       }
      },
      {
@@ -235,13 +235,13 @@
    }
   ],
   "breakdown": {
-   "l1.robots.ai-policy": 12.5,
+   "l1.robots.ai-policy": 11.96,
    "l1.no-tech-wall": 0,
    "l1.basic-availability": 0,
-   "l2.llms-family": 3,
+   "l2.llms-family": 12,
    "l2.structured-data": 0,
    "l2.semantic-html": 0,
-   "l2.sitemap": 0,
+   "l2.sitemap": 1,
    "l2.content-signals": 0,
    "l3.public-api": 0,
    "l3.agent-instructions": 0,

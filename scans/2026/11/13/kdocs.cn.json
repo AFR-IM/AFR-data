@@ -53,18 +53,18 @@
  },
  "afr": {
   "domain": "kdocs.cn",
-  "engineVersion": "afr-1.6.0",
+  "engineVersion": "afr-1.2.0",
   "scannerVersion": "scanner-0.1.0",
   "scannedAt": "2026-11-13T03:01:26.760Z",
-  "score": 23,
-  "grade": "F",
+  "score": 25,
+  "grade": "D",
   "state": "scored",
   "strategyTag": "Unconfigured",
   "layers": [
    {
     "layer": "L1",
     "name": "Reachability",
-    "awarded": 20.5,
+    "awarded": 22.5,
     "max": 35,
     "checks": [
      {
@@ -95,12 +95,12 @@
       "id": "l1.basic-availability",
       "layer": "L1",
       "name": "Basic availability",
-      "awarded": 3,
+      "awarded": 5,
       "max": 5,
-      "status": "partial",
+      "status": "pass",
       "evidence": {
        "source": "GET /",
-       "detail": "GET / → 200, not a full HTML document or unconverged redirect"
+       "detail": "GET / → 200, full HTML document returned"
       }
      }
     ]
@@ -233,7 +233,7 @@
   "breakdown": {
    "l1.robots.ai-policy": 12.5,
    "l1.no-tech-wall": 5,
-   "l1.basic-availability": 3,
+   "l1.basic-availability": 5,
    "l2.llms-family": 0,
    "l2.structured-data": 0,
    "l2.semantic-html": 0,

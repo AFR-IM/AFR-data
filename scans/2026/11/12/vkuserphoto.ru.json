@@ -44,10 +44,10 @@
  },
  "afr": {
   "domain": "vkuserphoto.ru",
-  "engineVersion": "afr-1.6.0",
+  "engineVersion": "afr-1.2.0",
   "scannerVersion": "scanner-0.1.0",
   "scannedAt": "2026-11-12T02:54:44.410Z",
-  "score": 0,
+  "score": 25,
   "grade": "Pending",
   "state": "pending",
   "strategyTag": "Unconfigured",
@@ -55,19 +55,19 @@
    {
     "layer": "L1",
     "name": "Reachability",
-    "awarded": 0,
+    "awarded": 25,
     "max": 35,
     "checks": [
      {
       "id": "l1.robots.ai-policy",
       "layer": "L1",
       "name": "robots.txt AI crawler policy (14 UA families)",
-      "awarded": 0,
+      "awarded": 25,
       "max": 25,
-      "status": "unknown",
+      "status": "pass",
       "evidence": {
        "source": "robots.txt",
-       "detail": "Failed to fetch robots.txt: HTTP 418"
+       "detail": "search-type 9.00/9 · hybrid 6.00/6 · training 10.00/10; strategy tag Unconfigured. Unconfigured examples: OAI-SearchBot, Claude-SearchBot, PerplexityBot."
       }
      },
      {
@@ -147,7 +147,7 @@
       "status": "unknown",
       "evidence": {
        "source": "GET /sitemap.xml + robots.txt",
-       "detail": "GET /sitemap.xml → HTTP 418; robots.txt unavailable or non-2xx; cannot check Sitemap reference"
+       "detail": "GET /sitemap.xml → HTTP 418; robots.txt does not reference a Sitemap"
       }
      },
      {
@@ -222,7 +222,7 @@
    }
   ],
   "breakdown": {
-   "l1.robots.ai-policy": 0,
+   "l1.robots.ai-policy": 25,
    "l1.no-tech-wall": 0,
    "l1.basic-availability": 0,
    "l2.llms-family": 0,

@@ -49,7 +49,7 @@
  },
  "afr": {
   "domain": "doh.pub",
-  "engineVersion": "afr-1.6.0",
+  "engineVersion": "afr-1.3.0",
   "scannerVersion": "scanner-0.1.0",
   "scannedAt": "2026-11-19T11:55:05.088Z",
   "score": 0,
@@ -152,7 +152,7 @@
       "status": "unknown",
       "evidence": {
        "source": "GET /sitemap.xml + robots.txt",
-       "detail": "GET /sitemap.xml → HTTP 502; robots.txt unavailable or non-2xx; cannot check Sitemap reference"
+       "detail": "GET /sitemap.xml → HTTP 502; robots.txt does not reference a Sitemap"
       }
      },
      {

@@ -38,7 +38,7 @@
  },
  "afr": {
   "domain": "crwdcntrl.net",
-  "engineVersion": "afr-1.6.0",
+  "engineVersion": "afr-1.2.0",
   "scannerVersion": "scanner-0.1.0",
   "scannedAt": "2026-11-11T03:28:21.126Z",
   "score": 0,
@@ -141,7 +141,7 @@
       "status": "unknown",
       "evidence": {
        "source": "GET /sitemap.xml + robots.txt",
-       "detail": "GET /sitemap.xml network error: TypeError: fetch failed (UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 199.233.57.18:443, 199.233.57.17:443, 199.233.57.19:443, 199.233.57.16:443, 199.233.57.20:443, 199.233.57.21:443, timeout: 10000ms)); robots.txt unavailable or non-2xx; cannot check Sitemap reference"
+       "detail": "GET /sitemap.xml network error: TypeError: fetch failed (UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 199.233.57.18:443, 199.233.57.17:443, 199.233.57.19:443, 199.233.57.16:443, 199.233.57.20:443, 199.233.57.21:443, timeout: 10000ms)); robots.txt unavailable; cannot check Sitemap reference"
       }
      },
      {

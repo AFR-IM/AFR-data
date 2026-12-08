@@ -41,7 +41,7 @@
  },
  "afr": {
   "domain": "htzq.com.cn",
-  "engineVersion": "afr-1.6.0",
+  "engineVersion": "afr-1.2.0",
   "scannerVersion": "scanner-0.1.0",
   "scannedAt": "2026-11-16T03:23:14.123Z",
   "score": 0,
@@ -144,7 +144,7 @@
       "status": "unknown",
       "evidence": {
        "source": "GET /sitemap.xml + robots.txt",
-       "detail": "GET /sitemap.xml network error: TypeError: fetch failed (UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 221.6.6.111:443, 61.132.51.131:443, 112.25.190.232:443, timeout: 10000ms)); robots.txt unavailable or non-2xx; cannot check Sitemap reference"
+       "detail": "GET /sitemap.xml network error: TypeError: fetch failed (UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 221.6.6.111:443, 61.132.51.131:443, 112.25.190.232:443, timeout: 10000ms)); robots.txt unavailable; cannot check Sitemap reference"
       }
      },
      {

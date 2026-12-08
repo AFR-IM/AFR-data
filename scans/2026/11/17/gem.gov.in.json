@@ -41,7 +41,7 @@
  },
  "afr": {
   "domain": "gem.gov.in",
-  "engineVersion": "afr-1.6.0",
+  "engineVersion": "afr-1.2.0",
   "scannerVersion": "scanner-0.1.0",
   "scannedAt": "2026-11-17T03:09:49.400Z",
   "score": 0,
@@ -144,7 +144,7 @@
       "status": "unknown",
       "evidence": {
        "source": "GET /sitemap.xml + robots.txt",
-       "detail": "GET /sitemap.xml network error: TypeError: fetch failed (ECONNREFUSED: connect ECONNREFUSED 160.187.232.12:443); robots.txt unavailable or non-2xx; cannot check Sitemap reference"
+       "detail": "GET /sitemap.xml network error: TypeError: fetch failed (ECONNREFUSED: connect ECONNREFUSED 160.187.232.12:443); robots.txt unavailable; cannot check Sitemap reference"
       }
      },
      {

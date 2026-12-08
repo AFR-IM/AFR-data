@@ -50,10 +50,10 @@
  },
  "afr": {
   "domain": "nexcess.net",
-  "engineVersion": "afr-1.6.0",
+  "engineVersion": "afr-1.3.0",
   "scannerVersion": "scanner-0.1.0",
   "scannedAt": "2026-11-19T03:14:35.106Z",
-  "score": 13,
+  "score": 14,
   "grade": "F",
   "state": "scored",
   "strategyTag": "Unconfigured",
@@ -105,7 +105,7 @@
    {
     "layer": "L2",
     "name": "Legibility",
-    "awarded": 0,
+    "awarded": 1,
     "max": 40,
     "checks": [
      {
@@ -148,12 +148,12 @@
       "id": "l2.sitemap",
       "layer": "L2",
       "name": "Sitemap",
-      "awarded": 0,
+      "awarded": 1,
       "max": 4,
-      "status": "unknown",
+      "status": "partial",
       "evidence": {
        "source": "GET /sitemap.xml + robots.txt",
-       "detail": "GET /sitemap.xml → HTTP 403; robots.txt does not reference a Sitemap"
+       "detail": "GET /sitemap.xml → HTTP 403; robots.txt references a Sitemap"
       }
      },
      {
@@ -234,7 +234,7 @@
    "l2.llms-family": 0,
    "l2.structured-data": 0,
    "l2.semantic-html": 0,
-   "l2.sitemap": 0,
+   "l2.sitemap": 1,
    "l2.content-signals": 0,
    "l3.public-api": 0,
    "l3.agent-instructions": 0,

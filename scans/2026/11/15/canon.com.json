@@ -41,7 +41,7 @@
  },
  "afr": {
   "domain": "canon.com",
-  "engineVersion": "afr-1.6.0",
+  "engineVersion": "afr-1.2.0",
   "scannerVersion": "scanner-0.1.0",
   "scannedAt": "2026-11-15T03:14:39.663Z",
   "score": 0,
@@ -144,7 +144,7 @@
       "status": "unknown",
       "evidence": {
        "source": "GET /sitemap.xml + robots.txt",
-       "detail": "GET /sitemap.xml network error: TypeError: fetch failed (UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 35.74.131.138:443, 54.64.11.17:443, 3.114.173.44:443, 35.76.239.53:443, timeout: 10000ms)); robots.txt unavailable or non-2xx; cannot check Sitemap reference"
+       "detail": "GET /sitemap.xml network error: TypeError: fetch failed (UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 35.74.131.138:443, 54.64.11.17:443, 3.114.173.44:443, 35.76.239.53:443, timeout: 10000ms)); robots.txt unavailable; cannot check Sitemap reference"
       }
      },
      {

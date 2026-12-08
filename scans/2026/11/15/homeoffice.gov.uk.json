@@ -41,7 +41,7 @@
  },
  "afr": {
   "domain": "homeoffice.gov.uk",
-  "engineVersion": "afr-1.6.0",
+  "engineVersion": "afr-1.2.0",
   "scannerVersion": "scanner-0.1.0",
   "scannedAt": "2026-11-15T03:31:33.791Z",
   "score": 0,
@@ -144,7 +144,7 @@
       "status": "unknown",
       "evidence": {
        "source": "GET /sitemap.xml + robots.txt",
-       "detail": "GET /sitemap.xml network error: TypeError: fetch failed (ERR_TLS_CERT_ALTNAME_INVALID: Hostname/IP does not match certificate's altnames: Host: homeoffice.gov.uk. is not in the cert's altnames: DNS:www.gov.uk, DNS:*.businesslink.gov.uk, DNS:*.direct.gov.uk, DNS:*.publishing.service.gov.uk, DNS:*.cabinet-office.gov.uk, DNS:assets.digital.cabinet-office.gov.uk, DNS:service.gov.uk, DNS:data.gov.uk, DNS:dfid.gov.uk, DNS:cabinet-office.gov.uk, DNS:api.gov.uk, DNS:www.data.gov.uk, DNS:gov.uk); robots.txt unavailable or non-2xx; cannot check Sitemap reference"
+       "detail": "GET /sitemap.xml network error: TypeError: fetch failed (ERR_TLS_CERT_ALTNAME_INVALID: Hostname/IP does not match certificate's altnames: Host: homeoffice.gov.uk. is not in the cert's altnames: DNS:www.gov.uk, DNS:*.businesslink.gov.uk, DNS:*.direct.gov.uk, DNS:*.publishing.service.gov.uk, DNS:*.cabinet-office.gov.uk, DNS:assets.digital.cabinet-office.gov.uk, DNS:service.gov.uk, DNS:data.gov.uk, DNS:dfid.gov.uk, DNS:cabinet-office.gov.uk, DNS:api.gov.uk, DNS:www.data.gov.uk, DNS:gov.uk); robots.txt unavailable; cannot check Sitemap reference"
       }
      },
      {

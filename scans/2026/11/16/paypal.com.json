@@ -50,11 +50,11 @@
  },
  "afr": {
   "domain": "paypal.com",
-  "engineVersion": "afr-1.6.0",
+  "engineVersion": "afr-1.2.0",
   "scannerVersion": "scanner-0.1.0",
   "scannedAt": "2026-11-16T05:03:45.110Z",
-  "score": 15,
-  "grade": "F",
+  "score": 32,
+  "grade": "D",
   "state": "scored",
   "strategyTag": "Unconfigured",
   "layers": [
@@ -105,19 +105,19 @@
    {
     "layer": "L2",
     "name": "Legibility",
-    "awarded": 2,
+    "awarded": 12,
     "max": 40,
     "checks": [
      {
       "id": "l2.llms-family",
       "layer": "L2",
       "name": "llms.txt family",
-      "awarded": 0,
+      "awarded": 9,
       "max": 14,
-      "status": "unknown",
+      "status": "partial",
       "evidence": {
        "source": "GET /llms.txt, /llms-full.txt, homepage HTML",
-       "detail": "llms.txt 200 but empty; GET /llms-full.txt → HTTP 404; homepage unavailable; cannot check llms.txt link"
+       "detail": "llms.txt 200 and non-empty; GET /llms-full.txt → HTTP 404; homepage unavailable; cannot check llms.txt link"
       }
      },
      {
@@ -148,12 +148,12 @@
       "id": "l2.sitemap",
       "layer": "L2",
       "name": "Sitemap",
-      "awarded": 2,
+      "awarded": 3,
       "max": 4,
       "status": "partial",
       "evidence": {
        "source": "GET /sitemap.xml + robots.txt",
-       "detail": "GET /sitemap.xml → HTTP 200; robots.txt does not reference a Sitemap; sitemap does not contain this site's URL"
+       "detail": "GET /sitemap.xml → HTTP 200; robots.txt references a Sitemap; sitemap does not contain this site's URL"
       }
      },
      {
@@ -173,19 +173,19 @@
    {
     "layer": "L3",
     "name": "Actionability",
-    "awarded": 0,
+    "awarded": 7,
     "max": 25,
     "checks": [
      {
       "id": "l3.public-api",
       "layer": "L3",
       "name": "Public API",
-      "awarded": 0,
+      "awarded": 7,
       "max": 8,
-      "status": "fail",
+      "status": "partial",
       "evidence": {
        "source": "llms.txt + homepage HTML + OpenAPI probe",
-       "detail": "no public-API evidence; no API documentation entry point; OpenAPI not found"
+       "detail": "llms.txt references an API; API documentation entry point present; OpenAPI not found"
       }
      },
      {
@@ -231,12 +231,12 @@
    "l1.robots.ai-policy": 12.5,
    "l1.no-tech-wall": 0,
    "l1.basic-availability": 0,
-   "l2.llms-family": 0,
+   "l2.llms-family": 9,
    "l2.structured-data": 0,
    "l2.semantic-html": 0,
-   "l2.sitemap": 2,
+   "l2.sitemap": 3,
    "l2.content-signals": 0,
-   "l3.public-api": 0,
+   "l3.public-api": 7,
    "l3.agent-instructions": 0,
    "l3.mcp": 0,
    "l3.site-ai-features": 0

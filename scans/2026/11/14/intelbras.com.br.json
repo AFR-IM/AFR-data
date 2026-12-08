@@ -50,30 +50,30 @@
  },
  "afr": {
   "domain": "intelbras.com.br",
-  "engineVersion": "afr-1.6.0",
+  "engineVersion": "afr-1.2.0",
   "scannerVersion": "scanner-0.1.0",
   "scannedAt": "2026-11-14T03:01:06.576Z",
-  "score": 16,
-  "grade": "F",
+  "score": 25,
+  "grade": "D",
   "state": "scored",
-  "strategyTag": "Unconfigured",
+  "strategyTag": "Middle-Path",
   "layers": [
    {
     "layer": "L1",
     "name": "Reachability",
-    "awarded": 12.5,
+    "awarded": 6.75,
     "max": 35,
     "checks": [
      {
       "id": "l1.robots.ai-policy",
       "layer": "L1",
       "name": "robots.txt AI crawler policy (14 UA families)",
-      "awarded": 12.5,
+      "awarded": 6.75,
       "max": 25,
       "status": "partial",
       "evidence": {
        "source": "robots.txt",
-       "detail": "search-type 4.50/9 · hybrid 3.00/6 · training 5.00/10; strategy tag Unconfigured. Unconfigured examples: OAI-SearchBot, Claude-SearchBot, PerplexityBot."
+       "detail": "search-type 4.50/9 · hybrid 2.25/6 · training 0.00/10; strategy tag Middle-Path. Blocked examples: Google-Extended, GPTBot, ClaudeBot. Unconfigured examples: OAI-SearchBot, Claude-SearchBot, PerplexityBot."
       }
      },
      {
@@ -105,19 +105,19 @@
    {
     "layer": "L2",
     "name": "Legibility",
-    "awarded": 3,
+    "awarded": 13,
     "max": 40,
     "checks": [
      {
       "id": "l2.llms-family",
       "layer": "L2",
       "name": "llms.txt family",
-      "awarded": 3,
+      "awarded": 12,
       "max": 14,
       "status": "partial",
       "evidence": {
        "source": "GET /llms.txt, /llms-full.txt, homepage HTML",
-       "detail": "llms.txt 200 but empty; llms-full.txt 200; homepage unavailable; cannot check llms.txt link"
+       "detail": "llms.txt 200 and non-empty; llms-full.txt 200; homepage unavailable; cannot check llms.txt link"
       }
      },
      {
@@ -148,12 +148,12 @@
       "id": "l2.sitemap",
       "layer": "L2",
       "name": "Sitemap",
-      "awarded": 0,
+      "awarded": 1,
       "max": 4,
-      "status": "unknown",
+      "status": "partial",
       "evidence": {
        "source": "GET /sitemap.xml + robots.txt",
-       "detail": "GET /sitemap.xml → HTTP 403; robots.txt does not reference a Sitemap"
+       "detail": "GET /sitemap.xml → HTTP 403; robots.txt references a Sitemap"
       }
      },
      {
@@ -173,19 +173,19 @@
    {
     "layer": "L3",
     "name": "Actionability",
-    "awarded": 0,
+    "awarded": 5,
     "max": 25,
     "checks": [
      {
       "id": "l3.public-api",
       "layer": "L3",
       "name": "Public API",
-      "awarded": 0,
+      "awarded": 5,
       "max": 8,
-      "status": "fail",
+      "status": "partial",
       "evidence": {
        "source": "llms.txt + homepage HTML + OpenAPI probe",
-       "detail": "no public-API evidence; no API documentation entry point; OpenAPI not found"
+       "detail": "llms.txt references an API; no API documentation entry point; OpenAPI not found"
       }
      },
      {
@@ -228,15 +228,15 @@
    }
   ],
   "breakdown": {
-   "l1.robots.ai-policy": 12.5,
+   "l1.robots.ai-policy": 6.75,
    "l1.no-tech-wall": 0,
    "l1.basic-availability": 0,
-   "l2.llms-family": 3,
+   "l2.llms-family": 12,
    "l2.structured-data": 0,
    "l2.semantic-html": 0,
-   "l2.sitemap": 0,
+   "l2.sitemap": 1,
    "l2.content-signals": 0,
-   "l3.public-api": 0,
+   "l3.public-api": 5,
    "l3.agent-instructions": 0,
    "l3.mcp": 0,
    "l3.site-ai-features": 0

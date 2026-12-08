@@ -41,7 +41,7 @@
  },
  "afr": {
   "domain": "saasexch.com",
-  "engineVersion": "afr-1.6.0",
+  "engineVersion": "afr-1.2.0",
   "scannerVersion": "scanner-0.1.0",
   "scannedAt": "2026-11-18T02:49:58.395Z",
   "score": 0,
@@ -144,7 +144,7 @@
       "status": "unknown",
       "evidence": {
        "source": "GET /sitemap.xml + robots.txt",
-       "detail": "GET /sitemap.xml network error: TypeError: fetch failed (ERR_TLS_CERT_ALTNAME_INVALID: Hostname/IP does not match certificate's altnames: Host: saasexch.com. is not in the cert's altnames: DNS:*.saasexch.com, DNS:*.saasexch.co, DNS:*.saasexch.info, DNS:*.saasexch.me, DNS:*.saasexch.org, DNS:*.saasexch.io, DNS:*.saasexch.net, DNS:*.saasexch.cc); robots.txt unavailable or non-2xx; cannot check Sitemap reference"
+       "detail": "GET /sitemap.xml network error: TypeError: fetch failed (ERR_TLS_CERT_ALTNAME_INVALID: Hostname/IP does not match certificate's altnames: Host: saasexch.com. is not in the cert's altnames: DNS:*.saasexch.com, DNS:*.saasexch.co, DNS:*.saasexch.info, DNS:*.saasexch.me, DNS:*.saasexch.org, DNS:*.saasexch.io, DNS:*.saasexch.net, DNS:*.saasexch.cc); robots.txt unavailable; cannot check Sitemap reference"
       }
      },
      {
