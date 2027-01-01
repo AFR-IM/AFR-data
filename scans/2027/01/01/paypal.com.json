@@ -1,7 +1,7 @@
 {
   "signals": {
     "domain": "paypal.com",
-    "fetchedAt": "2027-01-01T06:56:06.757Z",
+    "fetchedAt": "2027-01-01T11:44:54.017Z",
     "scannerVersion": "scanner-0.3.0",
     "robots": {
       "status": 200,
@@ -15,14 +15,17 @@
       "error": "blocked: www.paypalobjects.com/llms-full.txt"
     },
     "homepage": {
-      "status": 403,
+      "status": 200,
       "url": "https://www.paypal.com/us/home",
-      "title": "paypal.com",
-      "lang": "en"
+      "title": "Pay, Send and Save Money with PayPal | PayPal US",
+      "lang": "en-US",
+      "meta": {
+        "appName": "PayPal",
+        "description": "From paying friends to saving money or getting cash back when you shop, explore what the new PayPal app has to offer."
+      }
     },
     "sitemap": {
-      "status": 200,
-      "url": "https://www.paypal.com/paypal-sitemap-index.xml"
+      "error": "blocked: www.paypalobjects.com/digitalassets/c/website/marketing/global/sitemap/paypal-sitemap-index.xml"
     },
     "agentsMd": {
       "error": "blocked: www.paypalobjects.com/agents.md"
@@ -43,6 +46,11 @@
     },
     "aiTxt": {
       "error": "blocked: www.paypalobjects.com/ai.txt"
+    },
+    "aiFeatures": {
+      "chatWidget": false,
+      "aiSearch": false,
+      "developerConsole": true
     }
   },
   "afr": {
@@ -50,16 +58,16 @@
     "engineVersion": "afr-1.6.0",
     "producedWith": "afr-1.6.0",
     "scannerVersion": "scanner-0.3.0",
-    "scannedAt": "2027-01-01T06:56:06.757Z",
-    "score": 32,
-    "grade": "D",
+    "scannedAt": "2027-01-01T11:44:54.017Z",
+    "score": 60,
+    "grade": "B",
     "state": "scored",
     "strategyTag": "Unconfigured",
     "layers": [
       {
         "layer": "L1",
         "name": "Reachability",
-        "awarded": 12.5,
+        "awarded": 22.5,
         "max": 35,
         "checks": [
           {
@@ -78,24 +86,24 @@
             "id": "l1.no-tech-wall",
             "layer": "L1",
             "name": "No technical wall for transparent AI UA",
-            "awarded": 0,
+            "awarded": 5,
             "max": 5,
-            "status": "fail",
+            "status": "pass",
             "evidence": {
               "source": "GET / (transparent AI UA)",
-              "detail": "GET / → 403 (blocked/challenge page = technical wall)"
+              "detail": "GET / → 200"
             }
           },
           {
             "id": "l1.basic-availability",
             "layer": "L1",
             "name": "Basic availability",
-            "awarded": 0,
+            "awarded": 5,
             "max": 5,
-            "status": "fail",
+            "status": "pass",
             "evidence": {
               "source": "GET /",
-              "detail": "GET / → 403, homepage unavailable"
+              "detail": "GET / → 200, full HTML document returned"
             }
           }
         ]
@@ -103,7 +111,7 @@
       {
         "layer": "L2",
         "name": "Legibility",
-        "awarded": 12,
+        "awarded": 29.25,
         "max": 40,
         "checks": [
           {
@@ -115,55 +123,55 @@
             "status": "partial",
             "evidence": {
               "source": "GET /llms.txt, /llms-full.txt, homepage HTML",
-              "detail": "llms.txt 200 and non-empty; GET /llms-full.txt network error: blocked: www.paypalobjects.com/llms-full.txt; homepage unavailable; cannot check llms.txt link"
+              "detail": "llms.txt 200 and non-empty; GET /llms-full.txt network error: blocked: www.paypalobjects.com/llms-full.txt; homepage has no llms.txt link"
             }
           },
           {
             "id": "l2.structured-data",
             "layer": "L2",
             "name": "Structured data (JSON-LD)",
-            "awarded": 0,
+            "awarded": 8,
             "max": 8,
-            "status": "unknown",
+            "status": "pass",
             "evidence": {
               "source": "homepage HTML",
-              "detail": "homepage unavailable; cannot check JSON-LD"
+              "detail": "JSON-LD blocks ×1; contains key schema.org type; JSON-LD parsable"
             }
           },
           {
             "id": "l2.semantic-html",
             "layer": "L2",
             "name": "Semantic HTML",
-            "awarded": 0,
+            "awarded": 5.25,
             "max": 8,
-            "status": "unknown",
+            "status": "partial",
             "evidence": {
               "source": "homepage HTML",
-              "detail": "homepage unavailable; cannot check semantic HTML"
+              "detail": "semantic landmarks 3/4; no h1; html[lang] present; body text 1787 words"
             }
           },
           {
             "id": "l2.sitemap",
             "layer": "L2",
             "name": "Sitemap",
-            "awarded": 3,
+            "awarded": 1,
             "max": 4,
             "status": "partial",
             "evidence": {
               "source": "GET /sitemap.xml + robots.txt",
-              "detail": "GET /sitemap.xml → HTTP 200; robots.txt references a Sitemap; sitemap does not contain this site's URL"
+              "detail": "GET /sitemap.xml network error: blocked: www.paypalobjects.com/digitalassets/c/website/marketing/global/sitemap/paypal-sitemap-index.xml; robots.txt references a Sitemap"
             }
           },
           {
             "id": "l2.content-signals",
             "layer": "L2",
             "name": "Content signals",
-            "awarded": 0,
+            "awarded": 6,
             "max": 6,
-            "status": "unknown",
+            "status": "pass",
             "evidence": {
               "source": "homepage HTML",
-              "detail": "homepage unavailable; cannot check content signals"
+              "detail": "title \"Pay, Send and Save Money with PayPal | P\"; meta description 117 chars; date signal present; body text 1787 words"
             }
           }
         ]
@@ -171,7 +179,7 @@
       {
         "layer": "L3",
         "name": "Actionability",
-        "awarded": 7,
+        "awarded": 8,
         "max": 25,
         "checks": [
           {
@@ -214,12 +222,12 @@
             "id": "l3.site-ai-features",
             "layer": "L3",
             "name": "In-site AI features",
-            "awarded": 0,
+            "awarded": 1,
             "max": 7,
-            "status": "unknown",
+            "status": "partial",
             "evidence": {
               "source": "homepage HTML heuristics",
-              "detail": "AI features not probed"
+              "detail": "no in-site chat/assistant; no AI search; developer console ✓"
             }
           }
         ]
@@ -227,17 +235,17 @@
     ],
     "breakdown": {
       "l1.robots.ai-policy": 12.5,
-      "l1.no-tech-wall": 0,
-      "l1.basic-availability": 0,
+      "l1.no-tech-wall": 5,
+      "l1.basic-availability": 5,
       "l2.llms-family": 9,
-      "l2.structured-data": 0,
-      "l2.semantic-html": 0,
-      "l2.sitemap": 3,
-      "l2.content-signals": 0,
+      "l2.structured-data": 8,
+      "l2.semantic-html": 5.25,
+      "l2.sitemap": 1,
+      "l2.content-signals": 6,
       "l3.public-api": 7,
       "l3.agent-instructions": 0,
       "l3.mcp": 0,
-      "l3.site-ai-features": 0
+      "l3.site-ai-features": 1
     }
   }
 }

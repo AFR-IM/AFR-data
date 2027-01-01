@@ -1,18 +1,18 @@
 {
   "signals": {
     "domain": "cloudflare.net",
-    "fetchedAt": "2027-01-01T06:52:15.662Z",
+    "fetchedAt": "2027-01-01T11:40:40.340Z",
     "scannerVersion": "scanner-0.3.0",
     "robots": {
-      "status": 403,
+      "status": 200,
       "url": "https://cloudflare.net/robots.txt"
     },
     "llms": {
-      "status": 403,
+      "status": 404,
       "url": "https://cloudflare.net/llms.txt"
     },
     "llmsFull": {
-      "status": 403,
+      "status": 404,
       "url": "https://cloudflare.net/llms-full.txt"
     },
     "homepage": {
@@ -23,7 +23,7 @@
     },
     "sitemap": {
       "status": 403,
-      "url": "https://cloudflare.net/sitemap.xml"
+      "url": "https://cloudflare.net/Sitemap.ashx"
     },
     "agentsMd": {
       "status": 403,
@@ -40,11 +40,13 @@
     },
     "mcp": {
       "probed": true,
-      "found": false,
-      "urls": []
+      "found": true,
+      "urls": [
+        "https://cloudflare.net/.well-known/mcp"
+      ]
     },
     "aiTxt": {
-      "status": 403,
+      "status": 404,
       "url": "https://cloudflare.net/ai.txt"
     }
   },
@@ -53,28 +55,28 @@
     "engineVersion": "afr-1.6.0",
     "producedWith": "afr-1.6.0",
     "scannerVersion": "scanner-0.3.0",
-    "scannedAt": "2027-01-01T06:52:15.662Z",
-    "score": 0,
-    "grade": "Pending",
-    "state": "pending",
+    "scannedAt": "2027-01-01T11:40:40.340Z",
+    "score": 14,
+    "grade": "F",
+    "state": "scored",
     "strategyTag": "Unconfigured",
     "layers": [
       {
         "layer": "L1",
         "name": "Reachability",
-        "awarded": 0,
+        "awarded": 12.5,
         "max": 35,
         "checks": [
           {
             "id": "l1.robots.ai-policy",
             "layer": "L1",
             "name": "robots.txt AI crawler policy (14 UA families)",
-            "awarded": 0,
+            "awarded": 12.5,
             "max": 25,
-            "status": "unknown",
+            "status": "partial",
             "evidence": {
               "source": "robots.txt",
-              "detail": "Failed to fetch robots.txt: HTTP 403"
+              "detail": "search-type 4.50/9 · hybrid 3.00/6 · training 5.00/10; strategy tag Unconfigured. Unconfigured examples: OAI-SearchBot, Claude-SearchBot, PerplexityBot."
             }
           },
           {
@@ -106,7 +108,7 @@
       {
         "layer": "L2",
         "name": "Legibility",
-        "awarded": 0,
+        "awarded": 1,
         "max": 40,
         "checks": [
           {
@@ -118,7 +120,7 @@
             "status": "unknown",
             "evidence": {
               "source": "GET /llms.txt, /llms-full.txt, homepage HTML",
-              "detail": "GET /llms.txt → HTTP 403; GET /llms-full.txt → HTTP 403; homepage unavailable; cannot check llms.txt link"
+              "detail": "GET /llms.txt → HTTP 404; GET /llms-full.txt → HTTP 404; homepage unavailable; cannot check llms.txt link"
             }
           },
           {
@@ -149,12 +151,12 @@
             "id": "l2.sitemap",
             "layer": "L2",
             "name": "Sitemap",
-            "awarded": 0,
+            "awarded": 1,
             "max": 4,
-            "status": "unknown",
+            "status": "partial",
             "evidence": {
               "source": "GET /sitemap.xml + robots.txt",
-              "detail": "GET /sitemap.xml → HTTP 403; robots.txt unavailable or non-2xx; cannot check Sitemap reference"
+              "detail": "GET /sitemap.xml → HTTP 403; robots.txt references a Sitemap"
             }
           },
           {
@@ -198,7 +200,7 @@
             "status": "fail",
             "evidence": {
               "source": "GET /agents.md + /llms.txt",
-              "detail": "agents.md HTTP 403; llms.txt HTTP 403"
+              "detail": "agents.md HTTP 403; llms.txt HTTP 404"
             }
           },
           {
@@ -207,10 +209,10 @@
             "name": "MCP interface",
             "awarded": 0,
             "max": 6,
-            "status": "fail",
+            "status": "unknown",
             "evidence": {
               "source": "MCP probe",
-              "detail": "MCP probed; no endpoint found"
+              "detail": "MCP endpoint discovered: https://cloudflare.net/.well-known/mcp — no verified tools/list handshake"
             }
           },
           {
@@ -229,13 +231,13 @@
       }
     ],
     "breakdown": {
-      "l1.robots.ai-policy": 0,
+      "l1.robots.ai-policy": 12.5,
       "l1.no-tech-wall": 0,
       "l1.basic-availability": 0,
       "l2.llms-family": 0,
       "l2.structured-data": 0,
       "l2.semantic-html": 0,
-      "l2.sitemap": 0,
+      "l2.sitemap": 1,
       "l2.content-signals": 0,
       "l3.public-api": 0,
       "l3.agent-instructions": 0,

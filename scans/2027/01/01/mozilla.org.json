@@ -1,37 +1,31 @@
 {
   "signals": {
     "domain": "mozilla.org",
-    "fetchedAt": "2027-01-01T06:52:54.519Z",
+    "fetchedAt": "2027-01-01T11:41:28.392Z",
     "scannerVersion": "scanner-0.3.0",
     "robots": {
-      "status": 200,
-      "url": "https://www.mozilla.org/robots.txt"
+      "status": 503,
+      "url": "https://mozilla.org/robots.txt"
     },
     "llms": {
-      "status": 404,
-      "url": "https://www.mozilla.org/en-US/llms.txt"
+      "status": 503,
+      "url": "https://mozilla.org/llms.txt"
     },
     "llmsFull": {
       "status": 404,
       "url": "https://www.mozilla.org/en-US/llms-full.txt"
     },
     "homepage": {
-      "status": 200,
-      "url": "https://www.mozilla.org/en-US/",
-      "title": "Mozilla - Internet for people, not profit (US)",
-      "lang": "en",
-      "meta": {
-        "ogSiteName": "Mozilla",
-        "description": "We’re working to put control of the internet back in the hands of the people using it."
-      }
+      "status": 503,
+      "url": "https://mozilla.org/"
     },
     "sitemap": {
-      "status": 404,
-      "url": "https://www.mozilla.org/en-US/sitemap.xml"
+      "status": 503,
+      "url": "https://mozilla.org/sitemap.xml"
     },
     "agentsMd": {
-      "status": 404,
-      "url": "https://www.mozilla.org/en-US/AGENTS.md"
+      "status": 503,
+      "url": "https://mozilla.org/agents.md"
     },
     "openapi": {
       "probed": true,
@@ -48,13 +42,8 @@
       "urls": []
     },
     "aiTxt": {
-      "status": 404,
-      "url": "https://www.mozilla.org/en-US/ai.txt"
-    },
-    "aiFeatures": {
-      "chatWidget": false,
-      "aiSearch": false,
-      "developerConsole": true
+      "status": 503,
+      "url": "https://mozilla.org/ai.txt"
     }
   },
   "afr": {
@@ -62,52 +51,52 @@
     "engineVersion": "afr-1.6.0",
     "producedWith": "afr-1.6.0",
     "scannerVersion": "scanner-0.3.0",
-    "scannedAt": "2027-01-01T06:52:54.519Z",
-    "score": 37,
-    "grade": "D",
-    "state": "scored",
+    "scannedAt": "2027-01-01T11:41:28.392Z",
+    "score": 0,
+    "grade": "Pending",
+    "state": "pending",
     "strategyTag": "Unconfigured",
     "layers": [
       {
         "layer": "L1",
         "name": "Reachability",
-        "awarded": 22.5,
+        "awarded": 0,
         "max": 35,
         "checks": [
           {
             "id": "l1.robots.ai-policy",
             "layer": "L1",
             "name": "robots.txt AI crawler policy (14 UA families)",
-            "awarded": 12.5,
+            "awarded": 0,
             "max": 25,
-            "status": "partial",
+            "status": "unknown",
             "evidence": {
               "source": "robots.txt",
-              "detail": "search-type 4.50/9 · hybrid 3.00/6 · training 5.00/10; strategy tag Unconfigured. Unconfigured examples: OAI-SearchBot, Claude-SearchBot, PerplexityBot."
+              "detail": "Failed to fetch robots.txt: HTTP 503"
             }
           },
           {
             "id": "l1.no-tech-wall",
             "layer": "L1",
             "name": "No technical wall for transparent AI UA",
-            "awarded": 5,
+            "awarded": 0,
             "max": 5,
-            "status": "pass",
+            "status": "fail",
             "evidence": {
               "source": "GET / (transparent AI UA)",
-              "detail": "GET / → 200"
+              "detail": "GET / → 503 (blocked/challenge page = technical wall)"
             }
           },
           {
             "id": "l1.basic-availability",
             "layer": "L1",
             "name": "Basic availability",
-            "awarded": 5,
+            "awarded": 0,
             "max": 5,
-            "status": "pass",
+            "status": "fail",
             "evidence": {
               "source": "GET /",
-              "detail": "GET / → 200, full HTML document returned"
+              "detail": "GET / → 503, homepage unavailable"
             }
           }
         ]
@@ -115,7 +104,7 @@
       {
         "layer": "L2",
         "name": "Legibility",
-        "awarded": 13,
+        "awarded": 0,
         "max": 40,
         "checks": [
           {
@@ -124,10 +113,10 @@
             "name": "llms.txt family",
             "awarded": 0,
             "max": 14,
-            "status": "fail",
+            "status": "unknown",
             "evidence": {
               "source": "GET /llms.txt, /llms-full.txt, homepage HTML",
-              "detail": "GET /llms.txt → HTTP 404; GET /llms-full.txt → HTTP 404; homepage has no llms.txt link"
+              "detail": "GET /llms.txt → HTTP 503; GET /llms-full.txt → HTTP 404; homepage unavailable; cannot check llms.txt link"
             }
           },
           {
@@ -136,22 +125,22 @@
             "name": "Structured data (JSON-LD)",
             "awarded": 0,
             "max": 8,
-            "status": "fail",
+            "status": "unknown",
             "evidence": {
               "source": "homepage HTML",
-              "detail": "no JSON-LD blocks"
+              "detail": "homepage unavailable; cannot check JSON-LD"
             }
           },
           {
             "id": "l2.semantic-html",
             "layer": "L2",
             "name": "Semantic HTML",
-            "awarded": 8,
+            "awarded": 0,
             "max": 8,
-            "status": "pass",
+            "status": "unknown",
             "evidence": {
               "source": "homepage HTML",
-              "detail": "semantic landmarks 4/4; single h1; html[lang] present; body text 1545 words"
+              "detail": "homepage unavailable; cannot check semantic HTML"
             }
           },
           {
@@ -163,19 +152,19 @@
             "status": "unknown",
             "evidence": {
               "source": "GET /sitemap.xml + robots.txt",
-              "detail": "GET /sitemap.xml → HTTP 404; robots.txt does not reference a Sitemap"
+              "detail": "GET /sitemap.xml → HTTP 503; robots.txt unavailable or non-2xx; cannot check Sitemap reference"
             }
           },
           {
             "id": "l2.content-signals",
             "layer": "L2",
             "name": "Content signals",
-            "awarded": 5,
+            "awarded": 0,
             "max": 6,
-            "status": "partial",
+            "status": "unknown",
             "evidence": {
               "source": "homepage HTML",
-              "detail": "title \"Mozilla - Internet for people, not profi\"; meta description 86 chars; no date signal; body text 1545 words"
+              "detail": "homepage unavailable; cannot check content signals"
             }
           }
         ]
@@ -183,7 +172,7 @@
       {
         "layer": "L3",
         "name": "Actionability",
-        "awarded": 1,
+        "awarded": 0,
         "max": 25,
         "checks": [
           {
@@ -207,7 +196,7 @@
             "status": "fail",
             "evidence": {
               "source": "GET /agents.md + /llms.txt",
-              "detail": "agents.md HTTP 404; llms.txt HTTP 404"
+              "detail": "agents.md HTTP 503; llms.txt HTTP 503"
             }
           },
           {
@@ -226,30 +215,30 @@
             "id": "l3.site-ai-features",
             "layer": "L3",
             "name": "In-site AI features",
-            "awarded": 1,
+            "awarded": 0,
             "max": 7,
-            "status": "partial",
+            "status": "unknown",
             "evidence": {
               "source": "homepage HTML heuristics",
-              "detail": "no in-site chat/assistant; no AI search; developer console ✓"
+              "detail": "AI features not probed"
             }
           }
         ]
       }
     ],
     "breakdown": {
-      "l1.robots.ai-policy": 12.5,
-      "l1.no-tech-wall": 5,
-      "l1.basic-availability": 5,
+      "l1.robots.ai-policy": 0,
+      "l1.no-tech-wall": 0,
+      "l1.basic-availability": 0,
       "l2.llms-family": 0,
       "l2.structured-data": 0,
-      "l2.semantic-html": 8,
+      "l2.semantic-html": 0,
       "l2.sitemap": 0,
-      "l2.content-signals": 5,
+      "l2.content-signals": 0,
       "l3.public-api": 0,
       "l3.agent-instructions": 0,
       "l3.mcp": 0,
-      "l3.site-ai-features": 1
+      "l3.site-ai-features": 0
     }
   }
 }

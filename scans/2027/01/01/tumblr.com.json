@@ -1,7 +1,7 @@
 {
   "signals": {
     "domain": "tumblr.com",
-    "fetchedAt": "2027-01-01T06:55:16.968Z",
+    "fetchedAt": "2027-01-01T11:44:14.817Z",
     "scannerVersion": "scanner-0.3.0",
     "robots": {
       "status": 200,
@@ -62,8 +62,8 @@
     "engineVersion": "afr-1.6.0",
     "producedWith": "afr-1.6.0",
     "scannerVersion": "scanner-0.3.0",
-    "scannedAt": "2027-01-01T06:55:16.968Z",
-    "score": 46,
+    "scannedAt": "2027-01-01T11:44:14.817Z",
+    "score": 47,
     "grade": "C",
     "state": "scored",
     "strategyTag": "Middle-Path",
@@ -115,7 +115,7 @@
       {
         "layer": "L2",
         "name": "Legibility",
-        "awarded": 19.25,
+        "awarded": 20.25,
         "max": 40,
         "checks": [
           {
@@ -146,12 +146,12 @@
             "id": "l2.semantic-html",
             "layer": "L2",
             "name": "Semantic HTML",
-            "awarded": 3.25,
+            "awarded": 4.25,
             "max": 8,
             "status": "partial",
             "evidence": {
               "source": "homepage HTML",
-              "detail": "semantic landmarks 3/4; no h1; html[lang] present; body text 19 words (too low)"
+              "detail": "semantic landmarks 3/4; no h1; html[lang] present; body text 56 words (low)"
             }
           },
           {
@@ -175,7 +175,7 @@
             "status": "partial",
             "evidence": {
               "source": "homepage HTML",
-              "detail": "title \"Tumblr\"; meta description 126 chars; no date signal; body text 19 words (low)"
+              "detail": "title \"Tumblr\"; meta description 126 chars; no date signal; body text 56 words (low)"
             }
           }
         ]
@@ -243,7 +243,7 @@
       "l1.basic-availability": 5,
       "l2.llms-family": 9,
       "l2.structured-data": 0,
-      "l2.semantic-html": 3.25,
+      "l2.semantic-html": 4.25,
       "l2.sitemap": 4,
       "l2.content-signals": 3,
       "l3.public-api": 7,

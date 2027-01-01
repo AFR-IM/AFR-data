@@ -1,7 +1,7 @@
 {
   "signals": {
     "domain": "amazon.com",
-    "fetchedAt": "2027-01-01T06:51:50.864Z",
+    "fetchedAt": "2027-01-01T11:39:48.659Z",
     "scannerVersion": "scanner-0.3.0",
     "robots": {
       "status": 200,
@@ -24,7 +24,7 @@
       "url": "https://www.amazon.com/",
       "challengedStatus": 503,
       "uaFallback": true,
-      "title": "Amazon.com",
+      "title": "Amazon.com. Spend less. Smile more.",
       "lang": "en-us"
     },
     "sitemap": {
@@ -68,8 +68,8 @@
     "engineVersion": "afr-1.6.0",
     "producedWith": "afr-1.6.0",
     "scannerVersion": "scanner-0.3.0",
-    "scannedAt": "2027-01-01T06:51:50.864Z",
-    "score": 10,
+    "scannedAt": "2027-01-01T11:39:48.659Z",
+    "score": 16,
     "grade": "F",
     "state": "scored",
     "strategyTag": "AI-Closed",
@@ -121,7 +121,7 @@
       {
         "layer": "L2",
         "name": "Legibility",
-        "awarded": 2,
+        "awarded": 8.5,
         "max": 40,
         "checks": [
           {
@@ -152,12 +152,12 @@
             "id": "l2.semantic-html",
             "layer": "L2",
             "name": "Semantic HTML",
-            "awarded": 1,
+            "awarded": 4.5,
             "max": 8,
             "status": "partial",
             "evidence": {
               "source": "homepage HTML",
-              "detail": "semantic landmarks 0/4; no h1; html[lang] present; body text 21 words (too low)"
+              "detail": "semantic landmarks 2/4; no h1; html[lang] present; body text 380 words"
             }
           },
           {
@@ -176,12 +176,12 @@
             "id": "l2.content-signals",
             "layer": "L2",
             "name": "Content signals",
-            "awarded": 1,
+            "awarded": 4,
             "max": 6,
             "status": "partial",
             "evidence": {
               "source": "homepage HTML",
-              "detail": "title \"Amazon.com\"; missing/too-short meta description; no date signal; body text 21 words (low)"
+              "detail": "title \"Amazon.com. Spend less. Smile more.\"; meta description 366 chars; no date signal; body text 380 words (moderate)"
             }
           }
         ]
@@ -249,9 +249,9 @@
       "l1.basic-availability": 5,
       "l2.llms-family": 0,
       "l2.structured-data": 0,
-      "l2.semantic-html": 1,
+      "l2.semantic-html": 4.5,
       "l2.sitemap": 0,
-      "l2.content-signals": 1,
+      "l2.content-signals": 4,
       "l3.public-api": 0,
       "l3.agent-instructions": 0,
       "l3.mcp": 0,
